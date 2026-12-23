@@ -36,7 +36,7 @@ A reference for the database (MariaDB) of the open source ERPNext, organized by 
 
 - [List of all tables](https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables, basic concepts and code lists](guide/tables.md)
-- [Reports](reports/README.md): aging, party balances, trial balance, stock, open orders, monthly sales, slow-moving stock, work orders, taxes, cost centers and more
+- [Reports](reports/README.md): aging, party balances, trial balance, stock, open orders, monthly sales, slow-moving stock, work orders, taxes, cost centers, profitability, inventory turnover, purchasing performance, VAT check and more
 - [Version differences: 15 and 16](guide/version-differences.md)
 - [Table relations](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md)

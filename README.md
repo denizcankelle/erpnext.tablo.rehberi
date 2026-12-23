@@ -36,7 +36,7 @@ Açık kaynaklı ERPNext programının veritabanı (MariaDB) için modüllere ay
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar, temel kavramlar ve kod listeleri](erpnext/tablolar.md)
-- [Hazır raporlar](erpnext/raporlar/README.md): yaşlandırma, cari bakiye, mizan, stok, açık siparişler, aylık satış, hareketsiz stok, iş emirleri, vergi, masraf merkezi ve diğerleri
+- [Hazır raporlar](erpnext/raporlar/README.md): yaşlandırma, cari bakiye, mizan, stok, açık siparişler, aylık satış, hareketsiz stok, iş emirleri, vergi, masraf merkezi, kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü ve diğerleri
 - [Sürüm farkları: 15 ve 16](erpnext/surum-farklari.md)
 - [Tablo ilişki şeması](erpnext/iliski-semasi.md)
 - [Sık yapılan hatalar](erpnext/sik-yapilan-hatalar.md)

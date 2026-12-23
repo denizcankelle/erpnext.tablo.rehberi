@@ -22,6 +22,10 @@
 | [Invoice and payment matching](16-fatura-tahsilat.sql) | Which payment or return settled which invoice |
 | [Expiry dates](17-son-kullanma.sql) | Batches that have expired or will expire soon |
 | [Project hours](18-zaman-cizelgesi.sql) | Hours, cost and billing amount by project and employee |
+| [Item profitability](19-urun-karliligi.sql) | Net sales, cost, profit and margin by item |
+| [Inventory turnover](20-stok-devir-hizi.sql) | Issues divided by average stock, and days on hand |
+| [Purchasing performance](21-satinalma-performansi.sql) | On-time delivery, delay and fill rate by vendor |
+| [VAT check](22-kdv-kontrolu.sql) | Differences between recorded VAT and VAT calculated from the rate |
 
 ## Before you run them
 

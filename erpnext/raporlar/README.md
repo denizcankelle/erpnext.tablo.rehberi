@@ -22,6 +22,10 @@
 | [Fatura ve tahsilat eşleşmesi](16-fatura-tahsilat.sql) | Hangi ödeme veya iade hangi faturayı kapattı |
 | [Son kullanma tarihi](17-son-kullanma.sql) | Tarihi geçmiş veya yaklaşan partiler |
 | [Proje çalışma saatleri](18-zaman-cizelgesi.sql) | Proje ve çalışan bazında saat, maliyet ve fatura tutarı |
+| [Ürün kârlılığı](19-urun-karliligi.sql) | Ürün bazında net satış, maliyet, kâr ve kâr yüzdesi |
+| [Stok devir hızı](20-stok-devir-hizi.sql) | Dönem çıkışının ortalama stoka oranı ve stokta kalma günü |
+| [Satınalma performansı](21-satinalma-performansi.sql) | Satıcı bazında zamanında teslim, gecikme ve karşılama oranı |
+| [KDV kontrolü](22-kdv-kontrolu.sql) | Kayıtlı KDV ile orandan hesaplanan KDV arasındaki farklar |
 
 ## Çalıştırmadan önce
 
