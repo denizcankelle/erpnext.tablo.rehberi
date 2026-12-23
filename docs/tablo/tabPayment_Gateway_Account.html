@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPayment Gateway Account tablosu: Çevrim içi ödeme sağlayıcısı hesapları | ERPNext</title>
+<meta name="description" content="ERPNext tabPayment Gateway Account tablosu: Çevrim içi ödeme sağlayıcısı hesapları. 8 alanın Türkçe açıklaması ve tipi: name, payment_gateway, is_default, payment_account, currency, message.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Gateway_Account.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Gateway_Account.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPayment_Gateway_Account.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPayment Gateway Account", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Gateway_Account.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m2">Ödeme ve Banka</a></nav>
+<h1><code>tabPayment Gateway Account</code> tablosu</h1>
+<p>Çevrim içi ödeme sağlayıcısı hesapları. ERPNext veritabanında, Ödeme ve Banka modülünde yer alır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_gateway</code></td><td>Ödeme sağlayıcısı</td><td>varchar (140)</td></tr>
+<tr><td><code>is_default</code></td><td>Varsayılan mı?</td><td>tinyint</td></tr>
+<tr><td><code>payment_account</code></td><td>Ödeme hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>message</code></td><td>Varsayılan ödeme talebi mesajı</td><td>text</td></tr>
+<tr><td><code>payment_channel</code></td><td>Ödeme kanalı (<code>Email</code> E-posta, <code>Phone</code> Telefon, <code>Other</code> Diğer)</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>payment_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSubscription_Plan.html"><code>tabSubscription Plan</code></a>, <a href="tabPayment_Request.html"><code>tabPayment Request</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/03-odeme-banka.md#tabpayment-gateway-account">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabPayment_Gateway_Account.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

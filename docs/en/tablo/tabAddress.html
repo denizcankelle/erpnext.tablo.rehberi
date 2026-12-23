@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAddress table: Addresses | ERPNext</title>
+<meta name="description" content="ERPNext table tabAddress: Addresses. Descriptions and types of its 16 fields: name, address_title, address_type, address_line1, address_line2, city.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAddress.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAddress.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAddress.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAddress", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAddress.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m17">Addresses, Contacts and Communication</a></nav>
+<h1><code>tabAddress</code> table</h1>
+<p>Addresses. Part of the Addresses, Contacts and Communication module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>address_title</code></td><td>Address Title</td><td>varchar (140)</td></tr>
+<tr><td><code>address_type</code></td><td>Address Type (<code>Billing</code>, <code>Shipping</code>, <code>Office</code>, <code>Personal</code>, <code>Plant</code>, <code>Postal</code>, <code>Shop</code>, <code>Subsidiary</code>, <code>Warehouse</code>, <code>Current</code>, <code>Permanent</code>, <code>Other</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>address_line1</code></td><td>Address Line 1</td><td>varchar (240)</td></tr>
+<tr><td><code>address_line2</code></td><td>Address Line 2</td><td>varchar (240)</td></tr>
+<tr><td><code>city</code></td><td>City/Town</td><td>varchar (140)</td></tr>
+<tr><td><code>county</code></td><td>County</td><td>varchar (140)</td></tr>
+<tr><td><code>state</code></td><td>State/Province</td><td>varchar (140)</td></tr>
+<tr><td><code>country</code></td><td>Country</td><td>varchar (140)</td></tr>
+<tr><td><code>pincode</code></td><td>Postal Code</td><td>varchar (140)</td></tr>
+<tr><td><code>email_id</code></td><td>Email Address</td><td>varchar (140)</td></tr>
+<tr><td><code>phone</code></td><td>Phone</td><td>varchar (140)</td></tr>
+<tr><td><code>fax</code></td><td>Fax</td><td>varchar (140)</td></tr>
+<tr><td><code>is_primary_address</code></td><td>Preferred Billing Address</td><td>tinyint</td></tr>
+<tr><td><code>is_shipping_address</code></td><td>Preferred Shipping Address</td><td>tinyint</td></tr>
+<tr><td><code>disabled</code></td><td>Disabled</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>country</code></td><td><a href="tabCountry.html"><code>tabCountry</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabDynamic_Link.html"><code>tabDynamic Link</code></a></td><td>matches parent, parentfield = &#x27;links&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a>, <a href="tabDunning.html"><code>tabDunning</code></a>, <a href="tabPOS_Profile.html"><code>tabPOS Profile</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabCustomer.html"><code>tabCustomer</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabInstallation_Note.html"><code>tabInstallation Note</code></a>, <a href="tabOpportunity.html"><code>tabOpportunity</code></a>, <a href="tabSupplier.html"><code>tabSupplier</code></a>, <a href="tabRequest_for_Quotation.html"><code>tabRequest for Quotation</code></a>, <a href="tabSupplier_Quotation.html"><code>tabSupplier Quotation</code></a>, <a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabShipment.html"><code>tabShipment</code></a>, <a href="tabDelivery_Trip.html"><code>tabDelivery Trip</code></a>, <a href="tabDelivery_Stop.html"><code>tabDelivery Stop</code></a>, <a href="tabDriver.html"><code>tabDriver</code></a>, <a href="tabSubcontracting_Order.html"><code>tabSubcontracting Order</code></a>, <a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a>, <a href="tabWarranty_Claim.html"><code>tabWarranty Claim</code></a>, <a href="tabMaintenance_Schedule.html"><code>tabMaintenance Schedule</code></a>, <a href="tabMaintenance_Visit.html"><code>tabMaintenance Visit</code></a>, <a href="tabContact.html"><code>tabContact</code></a>, <a href="tabDynamic_Link.html"><code>tabDynamic Link</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/18-adres-iletisim.md#tabaddress">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabAddress.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

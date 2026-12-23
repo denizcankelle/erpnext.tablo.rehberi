@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAsset Value Adjustment table: Asset value adjustment | ERPNext</title>
+<meta name="description" content="ERPNext table tabAsset Value Adjustment: Asset value adjustment. Descriptions and types of its 14 fields: name, docstatus, company, asset, asset_category, finance_book.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset_Value_Adjustment.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAsset_Value_Adjustment.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset_Value_Adjustment.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAsset Value Adjustment", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset_Value_Adjustment.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m13">Fixed Assets</a></nav>
+<h1><code>tabAsset Value Adjustment</code> table</h1>
+<p>Asset value adjustment. Part of the Fixed Assets module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>asset</code></td><td>Asset</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_category</code></td><td>Asset Category</td><td>varchar (140)</td></tr>
+<tr><td><code>finance_book</code></td><td>Finance Book</td><td>varchar (140)</td></tr>
+<tr><td><code>journal_entry</code></td><td>Journal Entry</td><td>varchar (140)</td></tr>
+<tr><td><code>date</code></td><td>Date</td><td>date</td></tr>
+<tr><td><code>current_asset_value</code></td><td>Current Asset Value</td><td>decimal (21,9)</td></tr>
+<tr><td><code>new_asset_value</code></td><td>New Asset Value</td><td>decimal (21,9)</td></tr>
+<tr><td><code>difference_amount</code></td><td>Difference Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>difference_account</code></td><td>Difference Account</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>asset</code></td><td><a href="tabAsset.html"><code>tabAsset</code></a></td><td>matches name</td></tr>
+<tr><td><code>finance_book</code></td><td><a href="tabFinance_Book.html"><code>tabFinance Book</code></a></td><td>matches name</td></tr>
+<tr><td><code>journal_entry</code></td><td><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabAsset_Value_Adjustment.html"><code>tabAsset Value Adjustment</code></a></td><td>matches name</td></tr>
+<tr><td><code>difference_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/14-duran-varlik.md#tabasset-value-adjustment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabAsset_Value_Adjustment.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

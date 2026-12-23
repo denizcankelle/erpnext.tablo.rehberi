@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabStock Reservation Entry tablosu: Stok rezervasyonları | ERPNext</title>
+<meta name="description" content="ERPNext tabStock Reservation Entry tablosu: Stok rezervasyonları. 24 alanın Türkçe açıklaması ve tipi: name, docstatus, item_code, warehouse, voucher_type, voucher_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabStock_Reservation_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabStock_Reservation_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabStock_Reservation_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabStock Reservation Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabStock_Reservation_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
+<h1><code>tabStock Reservation Entry</code> tablosu</h1>
+<p>Stok rezervasyonları. ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>MAT-SRE-.YYYY.-.#####</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>consumed_qty</code>, <code>transferred_qty</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>item_code</code></td><td>Stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Depo</td><td>varchar (140)</td></tr>
+<tr><td><code>voucher_type</code></td><td>Fiş türü (<code>Sales Order</code> Satış siparişi, <code>Work Order</code> İş emri, <code>Subcontracting Inward Order</code> Fason giriş siparişi, <code>Production Plan</code> Üretim planı, <code>Subcontracting Order</code> Fason siparişi)</td><td>varchar (140)</td></tr>
+<tr><td><code>voucher_no</code></td><td>Fiş numarası; belge türü <code>voucher_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>voucher_detail_no</code></td><td>Fiş satırının numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>stock_uom</code></td><td>Stok birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>reserved_qty</code></td><td>Rezerve miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Partially Reserved</code> Kısmen rezerve edildi, <code>Reserved</code> Rezerve edildi, <code>Partially Delivered</code> Kısmen teslim edildi, <code>Partially Used</code> Kısmen kullanıldı, <code>Delivered</code> Teslim edildi, <code>Cancelled</code> İptal edildi, <code>Closed</code> Kapatıldı)</td><td>varchar (140)</td></tr>
+<tr><td><code>delivered_qty</code></td><td>Teslim edilen miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>available_qty</code></td><td>Rezerve edilebilecek miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>voucher_qty</code></td><td>Fiş miktarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>has_serial_no</code></td><td>Seri numarası takibi var</td><td>tinyint</td></tr>
+<tr><td><code>has_batch_no</code></td><td>Parti takibi var</td><td>tinyint</td></tr>
+<tr><td><code>reservation_based_on</code></td><td>Rezervasyonun esası (<code>Qty</code> Miktar, <code>Serial and Batch</code> Seri ve parti)</td><td>varchar (140)</td></tr>
+<tr><td><code>from_voucher_type</code></td><td>Kaynak fişin türü (<code>Pick List</code> Toplama listesi, <code>Purchase Receipt</code> Alış irsaliyesi, <code>Stock Entry</code> Stok fişi, <code>Work Order</code> İş emri, <code>Production Plan</code> Üretim planı, <code>Subcontracting Inward Order</code> Fason giriş siparişi)</td><td>varchar (140)</td></tr>
+<tr><td><code>from_voucher_detail_no</code></td><td>Kaynak fişin satır numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>from_voucher_no</code></td><td>Kaynak fişin numarası; belge türü <code>from_voucher_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>consumed_qty</code></td><td>Tüketilen miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>transferred_qty</code></td><td>Aktarılan miktar</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>stock_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabStock_Reservation_Entry.html"><code>tabStock Reservation Entry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSerial_and_Batch_Entry.html"><code>tabSerial and Batch Entry</code></a></td><td>parent ile eşleşir, parentfield = &#x27;sb_entries&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSerial_and_Batch_Entry.html"><code>tabSerial and Batch Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tabstock-reservation-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabStock_Reservation_Entry.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

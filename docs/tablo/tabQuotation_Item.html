@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabQuotation Item tablosu: Satış teklifinin stok satırları | ERPNext</title>
+<meta name="description" content="ERPNext tabQuotation Item tablosu: Satış teklifinin stok satırları. 59 alanın Türkçe açıklaması ve tipi: name, parent, parenttype, parentfield, idx, item_code.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabQuotation_Item.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabQuotation_Item.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabQuotation_Item.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabQuotation Item", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabQuotation_Item.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış</a></nav>
+<h1><code>tabQuotation Item</code> tablosu</h1>
+<p>Satış teklifinin stok satırları. ERPNext veritabanında, Satış modülünde yer alır.</p>
+<p class="not">Satır tablosudur; üst belgeye <code>parent</code> alanıyla bağlanır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Bağlı olduğu kaydın adı</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Bağlı olduğu belge türü</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Üst belgedeki satır alanının adı</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Satır sırası</td><td>int</td></tr>
+<tr><td><code>item_code</code></td><td>Stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_item_code</code></td><td>Müşterinin stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Stok adı</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>longtext</td></tr>
+<tr><td><code>image</code></td><td>Resim</td><td>text</td></tr>
+<tr><td><code>qty</code></td><td>Toplam miktar değeri</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_uom</code></td><td>Stok birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>uom</code></td><td>Birim</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_factor</code></td><td>Birim çevrim katsayısı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_qty</code></td><td>Stok birimiyle miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>price_list_rate</code></td><td>Liste fiyatı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_price_list_rate</code></td><td>Liste fiyatı (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>margin_type</code></td><td>Marj türü (<code>Percentage</code> Yüzde, <code>Amount</code> Tutar)</td><td>varchar (140)</td></tr>
+<tr><td><code>margin_rate_or_amount</code></td><td>Marj oranı veya tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>rate_with_margin</code></td><td>Marjlı fiyat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>discount_percentage</code></td><td>Marjlı liste fiyatına uygulanan indirim yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>discount_amount</code></td><td>İndirim tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_rate_with_margin</code></td><td>Marjlı fiyat (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>rate</code></td><td>Birim fiyat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>net_rate</code></td><td>Net fiyat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amount</code></td><td>Tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>net_amount</code></td><td>Net tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_rate</code></td><td>Birim fiyat (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_net_rate</code></td><td>Net fiyat (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_amount</code></td><td>Tutar (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_net_amount</code></td><td>Net tutar (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>pricing_rules</code></td><td>Fiyat kuralları</td><td>text</td></tr>
+<tr><td><code>is_free_item</code></td><td>Bedelsiz mi?</td><td>tinyint</td></tr>
+<tr><td><code>weight_per_unit</code></td><td>Birim başına ağırlık</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_weight</code></td><td>Toplam ağırlık</td><td>decimal (21,9)</td></tr>
+<tr><td><code>weight_uom</code></td><td>Ağırlık birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Depo</td><td>varchar (140)</td></tr>
+<tr><td><code>projected_qty</code></td><td>Öngörülen miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>actual_qty</code></td><td>Miktar (depo)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>prevdoc_doctype</code></td><td>Bağlı belgenin türü</td><td>varchar (140)</td></tr>
+<tr><td><code>prevdoc_docname</code></td><td>Bağlı belgenin adı; belge türü <code>prevdoc_doctype</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>item_tax_rate</code></td><td>Stokun vergi oranı</td><td>longtext</td></tr>
+<tr><td><code>item_tax_template</code></td><td>Stok vergi şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>page_break</code></td><td>Sayfa sonu</td><td>tinyint</td></tr>
+<tr><td><code>item_group</code></td><td>Stok grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>brand</code></td><td>Marka</td><td>varchar (140)</td></tr>
+<tr><td><code>additional_notes</code></td><td>Ek notlar</td><td>text</td></tr>
+<tr><td><code>blanket_order</code></td><td>Çerçeve sipariş</td><td>varchar (140)</td></tr>
+<tr><td><code>blanket_order_rate</code></td><td>Çerçeve sipariş fiyatı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>against_blanket_order</code></td><td>Çerçeve siparişe bağlı</td><td>tinyint</td></tr>
+<tr><td><code>valuation_rate</code></td><td>Değerleme fiyatı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>gross_profit</code></td><td>Brüt kazanç</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_uom_rate</code></td><td>Stok birimi fiyatı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_alternative</code></td><td>Alternatif mi?</td><td>tinyint</td></tr>
+<tr><td><code>has_alternative_item</code></td><td>Alternatif stoku var</td><td>tinyint</td></tr>
+<tr><td><code>distributed_discount_amount</code></td><td>Satıra dağıtılan indirim</td><td>decimal (21,9)</td></tr>
+<tr><td><code>mapped_additional_discount_amount</code></td><td>Stok birimi başına ek indirim</td><td>decimal (21,9)</td></tr>
+<tr><td><code>company_total_stock</code></td><td>Miktar (şirket)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>ordered_qty</code></td><td>Sipariş edilen miktar</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabQuotation.html"><code>tabQuotation</code></a></td><td>name ile eşleşir, parenttype = &#x27;Quotation&#x27;</td></tr>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>stock_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>weight_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>prevdoc_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item_tax_template</code></td><td><a href="tabItem_Tax_Template.html"><code>tabItem Tax Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item_group</code></td><td><a href="tabItem_Group.html"><code>tabItem Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>brand</code></td><td><a href="tabBrand.html"><code>tabBrand</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>blanket_order</code></td><td><a href="tabBlanket_Order.html"><code>tabBlanket Order</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabQuotation.html"><code>tabQuotation</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/06-satis.md#tabquotation-item">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabQuotation_Item.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

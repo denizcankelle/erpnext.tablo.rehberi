@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ERPNext tables: list of 531 tables with descriptions</title>
+<meta name="description" content="List of 531 ERPNext database tables with English descriptions, grouped by module.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./../sayfa.css">
+</head>
+<body>
+<main>
+<nav><a href="./">ERPNext Table Guide</a></nav>
+<h1>ERPNext tables</h1>
+<p>531 tables with field lists, grouped by module. Open a table to see its fields with English descriptions.</p>
+<p><a href="#m0">General Ledger</a>, <a href="#m1">Invoicing and Taxes</a>, <a href="#m2">Payments and Banking</a>, <a href="#m3">Point of Sale</a>, <a href="#m4">Pricing and Discounts</a>, <a href="#m5">Selling</a>, <a href="#m6">CRM</a>, <a href="#m7">Buying</a>, <a href="#m8">Item Master</a>, <a href="#m9">Stock Transactions and Warehouse</a>, <a href="#m10">Quality</a>, <a href="#m11">Manufacturing</a>, <a href="#m12">Subcontracting</a>, <a href="#m13">Fixed Assets</a>, <a href="#m14">Projects and Timesheets</a>, <a href="#m15">Support and Maintenance</a>, <a href="#m16">Company and Employees</a>, <a href="#m17">Addresses, Contacts and Communication</a>, <a href="#m18">System, Permissions and Workflow</a></p>
+<h2 id="m0">General Ledger</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabAccount.html"><code>tabAccount</code></a></td><td>Chart of accounts</td></tr>
+<tr><td><a href="tablo/tabAccount_Category.html"><code>tabAccount Category</code></a></td><td>Account categories used in financial statements</td></tr>
+<tr><td><a href="tablo/tabGL_Entry.html"><code>tabGL Entry</code></a></td><td>General ledger entries (debit and credit movements)</td></tr>
+<tr><td><a href="tablo/tabJournal_Entry.html"><code>tabJournal Entry</code></a></td><td>Journal entry (accounting voucher)</td></tr>
+<tr><td><a href="tablo/tabJournal_Entry_Account.html"><code>tabJournal Entry Account</code></a></td><td>Account lines of a journal entry</td></tr>
+<tr><td><a href="tablo/tabJournal_Entry_Template.html"><code>tabJournal Entry Template</code></a></td><td>Journal entry templates</td></tr>
+<tr><td><a href="tablo/tabJournal_Entry_Template_Account.html"><code>tabJournal Entry Template Account</code></a></td><td>Accounts in a journal entry template</td></tr>
+<tr><td><a href="tablo/tabPayment_Ledger_Entry.html"><code>tabPayment Ledger Entry</code></a></td><td>Receivable and payable ledger; outstanding amounts are calculated from it</td></tr>
+<tr><td><a href="tablo/tabAdvance_Payment_Ledger_Entry.html"><code>tabAdvance Payment Ledger Entry</code></a></td><td>Movements of advances paid against orders</td></tr>
+<tr><td><a href="tablo/tabAccount_Closing_Balance.html"><code>tabAccount Closing Balance</code></a></td><td>Account balances at period closing</td></tr>
+<tr><td><a href="tablo/tabPeriod_Closing_Voucher.html"><code>tabPeriod Closing Voucher</code></a></td><td>Period (year-end) closing voucher</td></tr>
+<tr><td><a href="tablo/tabProcess_Period_Closing_Voucher.html"><code>tabProcess Period Closing Voucher</code></a></td><td>Background run of a period closing</td></tr>
+<tr><td><a href="tablo/tabProcess_Period_Closing_Voucher_Detail.html"><code>tabProcess Period Closing Voucher Detail</code></a></td><td>Daily steps of a period closing run</td></tr>
+<tr><td><a href="tablo/tabAccounting_Period.html"><code>tabAccounting Period</code></a></td><td>Accounting periods that can be closed for posting</td></tr>
+<tr><td><a href="tablo/tabClosed_Document.html"><code>tabClosed Document</code></a></td><td>Document types closed in an accounting period</td></tr>
+<tr><td><a href="tablo/tabFiscal_Year.html"><code>tabFiscal Year</code></a></td><td>Fiscal years</td></tr>
+<tr><td><a href="tablo/tabFiscal_Year_Company.html"><code>tabFiscal Year Company</code></a></td><td>Companies a fiscal year applies to</td></tr>
+<tr><td><a href="tablo/tabFinance_Book.html"><code>tabFinance Book</code></a></td><td>Parallel finance books for one company</td></tr>
+<tr><td><a href="tablo/tabCost_Center.html"><code>tabCost Center</code></a></td><td>Cost centers</td></tr>
+<tr><td><a href="tablo/tabCost_Center_Allocation.html"><code>tabCost Center Allocation</code></a></td><td>Cost center allocation rule</td></tr>
+<tr><td><a href="tablo/tabCost_Center_Allocation_Percentage.html"><code>tabCost Center Allocation Percentage</code></a></td><td>Allocation percentages by cost center</td></tr>
+<tr><td><a href="tablo/tabAccounting_Dimension.html"><code>tabAccounting Dimension</code></a></td><td>User-defined accounting dimensions</td></tr>
+<tr><td><a href="tablo/tabAccounting_Dimension_Detail.html"><code>tabAccounting Dimension Detail</code></a></td><td>Company defaults of a dimension</td></tr>
+<tr><td><a href="tablo/tabAccounting_Dimension_Filter.html"><code>tabAccounting Dimension Filter</code></a></td><td>Restriction of dimension values by account</td></tr>
+<tr><td><a href="tablo/tabAllowed_Dimension.html"><code>tabAllowed Dimension</code></a></td><td>Dimension values allowed in a filter</td></tr>
+<tr><td><a href="tablo/tabApplicable_On_Account.html"><code>tabApplicable On Account</code></a></td><td>Accounts a dimension filter applies to</td></tr>
+<tr><td><a href="tablo/tabExchange_Rate_Revaluation.html"><code>tabExchange Rate Revaluation</code></a></td><td>Exchange rate revaluation</td></tr>
+<tr><td><a href="tablo/tabExchange_Rate_Revaluation_Account.html"><code>tabExchange Rate Revaluation Account</code></a></td><td>Accounts in an exchange rate revaluation</td></tr>
+<tr><td><a href="tablo/tabProcess_Deferred_Accounting.html"><code>tabProcess Deferred Accounting</code></a></td><td>Posting of deferred revenue and expense</td></tr>
+<tr><td><a href="tablo/tabLedger_Merge.html"><code>tabLedger Merge</code></a></td><td>Merging of accounts into one</td></tr>
+<tr><td><a href="tablo/tabLedger_Merge_Accounts.html"><code>tabLedger Merge Accounts</code></a></td><td>Accounts being merged</td></tr>
+<tr><td><a href="tablo/tabLedger_Health.html"><code>tabLedger Health</code></a></td><td>Inconsistencies found in ledger entries</td></tr>
+<tr><td><a href="tablo/tabLedger_Health_Monitor_Company.html"><code>tabLedger Health Monitor Company</code></a></td><td>Companies monitored for ledger inconsistencies</td></tr>
+<tr><td><a href="tablo/tabBisect_Nodes.html"><code>tabBisect Nodes</code></a></td><td>Steps for locating a ledger difference by splitting the date range</td></tr>
+<tr><td><a href="tablo/tabRepost_Accounting_Ledger.html"><code>tabRepost Accounting Ledger</code></a></td><td>Reposting of accounting entries of documents</td></tr>
+<tr><td><a href="tablo/tabRepost_Accounting_Ledger_Items.html"><code>tabRepost Accounting Ledger Items</code></a></td><td>Documents whose accounting entries are reposted</td></tr>
+<tr><td><a href="tablo/tabRepost_Allowed_Types.html"><code>tabRepost Allowed Types</code></a></td><td>Document types allowed for reposting</td></tr>
+<tr><td><a href="tablo/tabRepost_Payment_Ledger.html"><code>tabRepost Payment Ledger</code></a></td><td>Reposting of the payment ledger</td></tr>
+<tr><td><a href="tablo/tabRepost_Payment_Ledger_Items.html"><code>tabRepost Payment Ledger Items</code></a></td><td>Documents whose payment ledger is reposted</td></tr>
+<tr><td><a href="tablo/tabFinancial_Report_Template.html"><code>tabFinancial Report Template</code></a></td><td>Financial statement templates</td></tr>
+<tr><td><a href="tablo/tabFinancial_Report_Row.html"><code>tabFinancial Report Row</code></a></td><td>Rows of a financial statement template</td></tr>
+<tr><td><a href="tablo/tabBudget.html"><code>tabBudget</code></a></td><td>Budget</td></tr>
+<tr><td><a href="tablo/tabBudget_Account.html"><code>tabBudget Account</code></a></td><td>Account lines of a budget</td></tr>
+<tr><td><a href="tablo/tabBudget_Distribution.html"><code>tabBudget Distribution</code></a></td><td>Distribution of a budget over periods</td></tr>
+<tr><td><a href="tablo/tabMonthly_Distribution.html"><code>tabMonthly Distribution</code></a></td><td>Monthly distribution (seasonality) definition</td></tr>
+<tr><td><a href="tablo/tabMonthly_Distribution_Percentage.html"><code>tabMonthly Distribution Percentage</code></a></td><td>Percentages by month</td></tr>
+<tr><td><a href="tablo/tabShare_Type.html"><code>tabShare Type</code></a></td><td>Share types</td></tr>
+<tr><td><a href="tablo/tabShareholder.html"><code>tabShareholder</code></a></td><td>Shareholders</td></tr>
+<tr><td><a href="tablo/tabShare_Balance.html"><code>tabShare Balance</code></a></td><td>Share balances of shareholders</td></tr>
+<tr><td><a href="tablo/tabShare_Transfer.html"><code>tabShare Transfer</code></a></td><td>Issue, transfer and purchase of shares</td></tr>
+</tbody></table>
+<h2 id="m1">Invoicing and Taxes</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>Sales invoice</td></tr>
+<tr><td><a href="tablo/tabSales_Invoice_Item.html"><code>tabSales Invoice Item</code></a></td><td>Item lines of a sales invoice</td></tr>
+<tr><td><a href="tablo/tabSales_Invoice_Advance.html"><code>tabSales Invoice Advance</code></a></td><td>Advances allocated to a sales invoice</td></tr>
+<tr><td><a href="tablo/tabSales_Invoice_Payment.html"><code>tabSales Invoice Payment</code></a></td><td>Payments received on a sales invoice (POS)</td></tr>
+<tr><td><a href="tablo/tabSales_Invoice_Timesheet.html"><code>tabSales Invoice Timesheet</code></a></td><td>Timesheets billed on a sales invoice</td></tr>
+<tr><td><a href="tablo/tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a></td><td>Purchase invoice</td></tr>
+<tr><td><a href="tablo/tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a></td><td>Item lines of a purchase invoice</td></tr>
+<tr><td><a href="tablo/tabPurchase_Invoice_Advance.html"><code>tabPurchase Invoice Advance</code></a></td><td>Advances allocated to a purchase invoice</td></tr>
+<tr><td><a href="tablo/tabSales_Taxes_and_Charges.html"><code>tabSales Taxes and Charges</code></a></td><td>Tax and charge lines of selling documents</td></tr>
+<tr><td><a href="tablo/tabPurchase_Taxes_and_Charges.html"><code>tabPurchase Taxes and Charges</code></a></td><td>Tax and charge lines of buying documents</td></tr>
+<tr><td><a href="tablo/tabAdvance_Taxes_and_Charges.html"><code>tabAdvance Taxes and Charges</code></a></td><td>Tax and charge lines of a payment entry</td></tr>
+<tr><td><a href="tablo/tabSales_Taxes_and_Charges_Template.html"><code>tabSales Taxes and Charges Template</code></a></td><td>Sales tax and charge templates</td></tr>
+<tr><td><a href="tablo/tabPurchase_Taxes_and_Charges_Template.html"><code>tabPurchase Taxes and Charges Template</code></a></td><td>Purchase tax and charge templates</td></tr>
+<tr><td><a href="tablo/tabItem_Tax_Template.html"><code>tabItem Tax Template</code></a></td><td>Item-specific tax templates</td></tr>
+<tr><td><a href="tablo/tabItem_Tax_Template_Detail.html"><code>tabItem Tax Template Detail</code></a></td><td>Accounts and rates of an item tax template</td></tr>
+<tr><td><a href="tablo/tabItem_Wise_Tax_Detail.html"><code>tabItem Wise Tax Detail</code></a></td><td>Tax amounts broken down by item line</td></tr>
+<tr><td><a href="tablo/tabTax_Category.html"><code>tabTax Category</code></a></td><td>Tax categories</td></tr>
+<tr><td><a href="tablo/tabTax_Rule.html"><code>tabTax Rule</code></a></td><td>Rules that pick the tax template</td></tr>
+<tr><td><a href="tablo/tabTax_Withholding_Category.html"><code>tabTax Withholding Category</code></a></td><td>Withholding tax categories</td></tr>
+<tr><td><a href="tablo/tabTax_Withholding_Rate.html"><code>tabTax Withholding Rate</code></a></td><td>Withholding tax rates and thresholds</td></tr>
+<tr><td><a href="tablo/tabTax_Withholding_Account.html"><code>tabTax Withholding Account</code></a></td><td>Withholding tax accounts by company</td></tr>
+<tr><td><a href="tablo/tabTax_Withholding_Group.html"><code>tabTax Withholding Group</code></a></td><td>Withholding tax groups</td></tr>
+<tr><td><a href="tablo/tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a></td><td>Withholding tax entries of documents</td></tr>
+<tr><td><a href="tablo/tabSouth_Africa_VAT_Account.html"><code>tabSouth Africa VAT Account</code></a></td><td>South Africa VAT accounts</td></tr>
+<tr><td><a href="tablo/tabOpening_Invoice_Creation_Tool_Item.html"><code>tabOpening Invoice Creation Tool Item</code></a></td><td>Lines of the opening invoice creation tool</td></tr>
+<tr><td><a href="tablo/tabInvoice_Discounting.html"><code>tabInvoice Discounting</code></a></td><td>Discounting of invoices with a bank</td></tr>
+<tr><td><a href="tablo/tabDiscounted_Invoice.html"><code>tabDiscounted Invoice</code></a></td><td>Discounted invoices</td></tr>
+<tr><td><a href="tablo/tabDunning.html"><code>tabDunning</code></a></td><td>Dunning notice for overdue receivables</td></tr>
+<tr><td><a href="tablo/tabDunning_Type.html"><code>tabDunning Type</code></a></td><td>Dunning types</td></tr>
+<tr><td><a href="tablo/tabDunning_Letter_Text.html"><code>tabDunning Letter Text</code></a></td><td>Dunning letter texts by language</td></tr>
+<tr><td><a href="tablo/tabOverdue_Payment.html"><code>tabOverdue Payment</code></a></td><td>Overdue payments in a dunning</td></tr>
+<tr><td><a href="tablo/tabProcess_Statement_Of_Accounts.html"><code>tabProcess Statement Of Accounts</code></a></td><td>Bulk sending of customer account statements</td></tr>
+<tr><td><a href="tablo/tabProcess_Statement_Of_Accounts_Customer.html"><code>tabProcess Statement Of Accounts Customer</code></a></td><td>Customers receiving the statement</td></tr>
+<tr><td><a href="tablo/tabProcess_Statement_Of_Accounts_CC.html"><code>tabProcess Statement Of Accounts CC</code></a></td><td>Users copied on the statement</td></tr>
+<tr><td><a href="tablo/tabPSOA_Cost_Center.html"><code>tabPSOA Cost Center</code></a></td><td>Cost centers in the statement filter</td></tr>
+<tr><td><a href="tablo/tabPSOA_Project.html"><code>tabPSOA Project</code></a></td><td>Projects in the statement filter</td></tr>
+<tr><td><a href="tablo/tabSubscription.html"><code>tabSubscription</code></a></td><td>Subscriptions for recurring invoicing</td></tr>
+<tr><td><a href="tablo/tabSubscription_Plan.html"><code>tabSubscription Plan</code></a></td><td>Subscription plans</td></tr>
+<tr><td><a href="tablo/tabSubscription_Plan_Detail.html"><code>tabSubscription Plan Detail</code></a></td><td>Plans attached to a subscription</td></tr>
+<tr><td><a href="tablo/tabSubscription_Invoice.html"><code>tabSubscription Invoice</code></a></td><td>Invoices created from a subscription</td></tr>
+<tr><td><a href="tablo/tabProcess_Subscription.html"><code>tabProcess Subscription</code></a></td><td>Batch processing of subscriptions</td></tr>
+</tbody></table>
+<h2 id="m2">Payments and Banking</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabPayment_Entry.html"><code>tabPayment Entry</code></a></td><td>Receipt, payment and internal transfer entry</td></tr>
+<tr><td><a href="tablo/tabPayment_Entry_Reference.html"><code>tabPayment Entry Reference</code></a></td><td>Documents settled by a payment entry</td></tr>
+<tr><td><a href="tablo/tabPayment_Entry_Deduction.html"><code>tabPayment Entry Deduction</code></a></td><td>Deductions and differences on a payment entry</td></tr>
+<tr><td><a href="tablo/tabPayment_Request.html"><code>tabPayment Request</code></a></td><td>Payment Request</td></tr>
+<tr><td><a href="tablo/tabPayment_Reference.html"><code>tabPayment Reference</code></a></td><td>Payment schedule lines of a payment request</td></tr>
+<tr><td><a href="tablo/tabPayment_Order.html"><code>tabPayment Order</code></a></td><td>Payment order sent to the bank</td></tr>
+<tr><td><a href="tablo/tabPayment_Order_Reference.html"><code>tabPayment Order Reference</code></a></td><td>Documents in a payment order</td></tr>
+<tr><td><a href="tablo/tabPayment_Schedule.html"><code>tabPayment Schedule</code></a></td><td>Payment schedule of a document (instalments and due dates)</td></tr>
+<tr><td><a href="tablo/tabPayment_Term.html"><code>tabPayment Term</code></a></td><td>Payment terms</td></tr>
+<tr><td><a href="tablo/tabPayment_Terms_Template.html"><code>tabPayment Terms Template</code></a></td><td>Payment terms templates</td></tr>
+<tr><td><a href="tablo/tabPayment_Terms_Template_Detail.html"><code>tabPayment Terms Template Detail</code></a></td><td>Lines of a payment terms template</td></tr>
+<tr><td><a href="tablo/tabMode_of_Payment.html"><code>tabMode of Payment</code></a></td><td>Modes of payment</td></tr>
+<tr><td><a href="tablo/tabMode_of_Payment_Account.html"><code>tabMode of Payment Account</code></a></td><td>Accounts of a mode of payment by company</td></tr>
+<tr><td><a href="tablo/tabUnreconcile_Payment.html"><code>tabUnreconcile Payment</code></a></td><td>Undoing of a payment reconciliation</td></tr>
+<tr><td><a href="tablo/tabUnreconcile_Payment_Entries.html"><code>tabUnreconcile Payment Entries</code></a></td><td>Documents being unreconciled</td></tr>
+<tr><td><a href="tablo/tabProcess_Payment_Reconciliation.html"><code>tabProcess Payment Reconciliation</code></a></td><td>Background reconciliation of payments with invoices</td></tr>
+<tr><td><a href="tablo/tabProcess_Payment_Reconciliation_Log.html"><code>tabProcess Payment Reconciliation Log</code></a></td><td>Log of a payment reconciliation run</td></tr>
+<tr><td><a href="tablo/tabProcess_Payment_Reconciliation_Log_Allocations.html"><code>tabProcess Payment Reconciliation Log Allocations</code></a></td><td>Amounts allocated in a reconciliation run</td></tr>
+<tr><td><a href="tablo/tabBank.html"><code>tabBank</code></a></td><td>Banks</td></tr>
+<tr><td><a href="tablo/tabBank_Account.html"><code>tabBank Account</code></a></td><td>Bank accounts of the company and parties</td></tr>
+<tr><td><a href="tablo/tabBank_Account_Type.html"><code>tabBank Account Type</code></a></td><td>Bank account types</td></tr>
+<tr><td><a href="tablo/tabBank_Account_Subtype.html"><code>tabBank Account Subtype</code></a></td><td>Bank account subtypes</td></tr>
+<tr><td><a href="tablo/tabBank_Account_Balance.html"><code>tabBank Account Balance</code></a></td><td>Daily balances of bank accounts</td></tr>
+<tr><td><a href="tablo/tabBank_Transaction.html"><code>tabBank Transaction</code></a></td><td>Bank statement transactions</td></tr>
+<tr><td><a href="tablo/tabBank_Transaction_Payments.html"><code>tabBank Transaction Payments</code></a></td><td>Vouchers matched with a bank transaction</td></tr>
+<tr><td><a href="tablo/tabBank_Transaction_Mapping.html"><code>tabBank Transaction Mapping</code></a></td><td>Mapping of bank file columns to fields</td></tr>
+<tr><td><a href="tablo/tabBank_Transaction_Rule.html"><code>tabBank Transaction Rule</code></a></td><td>Rules that classify bank transactions</td></tr>
+<tr><td><a href="tablo/tabBank_Transaction_Rule_Accounts.html"><code>tabBank Transaction Rule Accounts</code></a></td><td>Account lines of a bank transaction rule</td></tr>
+<tr><td><a href="tablo/tabBank_Transaction_Rule_Description_Conditions.html"><code>tabBank Transaction Rule Description Conditions</code></a></td><td>Description conditions of a rule</td></tr>
+<tr><td><a href="tablo/tabBank_Statement_Import.html"><code>tabBank Statement Import</code></a></td><td>Bank statement import</td></tr>
+<tr><td><a href="tablo/tabBank_Statement_Import_Log.html"><code>tabBank Statement Import Log</code></a></td><td>Bank statement import log</td></tr>
+<tr><td><a href="tablo/tabBank_Statement_Import_Log_Column_Map.html"><code>tabBank Statement Import Log Column Map</code></a></td><td>Column mapping of an imported statement</td></tr>
+<tr><td><a href="tablo/tabBank_Clearance_Detail.html"><code>tabBank Clearance Detail</code></a></td><td>Vouchers given a bank clearance date</td></tr>
+<tr><td><a href="tablo/tabBank_Guarantee.html"><code>tabBank Guarantee</code></a></td><td>Bank guarantees</td></tr>
+<tr><td><a href="tablo/tabCheque_Print_Template.html"><code>tabCheque Print Template</code></a></td><td>Cheque print templates</td></tr>
+<tr><td><a href="tablo/tabParty_Link.html"><code>tabParty Link</code></a></td><td>Link between the customer and supplier record of the same party</td></tr>
+<tr><td><a href="tablo/tabParty_Account.html"><code>tabParty Account</code></a></td><td>Accounting accounts of a party by company</td></tr>
+<tr><td><a href="tablo/tabParty_Type.html"><code>tabParty Type</code></a></td><td>Party types</td></tr>
+<tr><td><a href="tablo/tabCurrency_Exchange.html"><code>tabCurrency Exchange</code></a></td><td>Exchange rates</td></tr>
+<tr><td><a href="tablo/tabCurrency_Exchange_Settings_Details.html"><code>tabCurrency Exchange Settings Details</code></a></td><td>Parameters sent to the exchange rate service</td></tr>
+<tr><td><a href="tablo/tabCurrency_Exchange_Settings_Result.html"><code>tabCurrency Exchange Settings Result</code></a></td><td>Keys read from the exchange rate service response</td></tr>
+<tr><td><a href="tablo/tabPegged_Currency_Details.html"><code>tabPegged Currency Details</code></a></td><td>Pegged currencies</td></tr>
+<tr><td><a href="tablo/tabCurrency.html"><code>tabCurrency</code></a></td><td>Currencies</td></tr>
+<tr><td><a href="tablo/tabPayment_Gateway_Account.html"><code>tabPayment Gateway Account</code></a></td><td>Online payment gateway accounts</td></tr>
+</tbody></table>
+<h2 id="m3">Point of Sale</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabPOS_Profile.html"><code>tabPOS Profile</code></a></td><td>POS profiles</td></tr>
+<tr><td><a href="tablo/tabPOS_Profile_User.html"><code>tabPOS Profile User</code></a></td><td>Users allowed to use a POS profile</td></tr>
+<tr><td><a href="tablo/tabPOS_Payment_Method.html"><code>tabPOS Payment Method</code></a></td><td>Payment methods in a POS profile</td></tr>
+<tr><td><a href="tablo/tabPOS_Item_Group.html"><code>tabPOS Item Group</code></a></td><td>Item groups shown in the POS</td></tr>
+<tr><td><a href="tablo/tabPOS_Customer_Group.html"><code>tabPOS Customer Group</code></a></td><td>Customer groups shown in the POS</td></tr>
+<tr><td><a href="tablo/tabPOS_Field.html"><code>tabPOS Field</code></a></td><td>Extra invoice fields on the POS screen</td></tr>
+<tr><td><a href="tablo/tabPOS_Search_Fields.html"><code>tabPOS Search Fields</code></a></td><td>Fields used in the POS item search</td></tr>
+<tr><td><a href="tablo/tabPOS_Invoice.html"><code>tabPOS Invoice</code></a></td><td>POS Invoice</td></tr>
+<tr><td><a href="tablo/tabPOS_Invoice_Item.html"><code>tabPOS Invoice Item</code></a></td><td>Item lines of a POS invoice</td></tr>
+<tr><td><a href="tablo/tabPOS_Invoice_Reference.html"><code>tabPOS Invoice Reference</code></a></td><td>POS invoices in a closing or merge</td></tr>
+<tr><td><a href="tablo/tabSales_Invoice_Reference.html"><code>tabSales Invoice Reference</code></a></td><td>Sales invoices in a POS closing</td></tr>
+<tr><td><a href="tablo/tabPOS_Invoice_Merge_Log.html"><code>tabPOS Invoice Merge Log</code></a></td><td>Merging of POS invoices into a sales invoice</td></tr>
+<tr><td><a href="tablo/tabPOS_Opening_Entry.html"><code>tabPOS Opening Entry</code></a></td><td>POS shift opening</td></tr>
+<tr><td><a href="tablo/tabPOS_Opening_Entry_Detail.html"><code>tabPOS Opening Entry Detail</code></a></td><td>Opening amounts by payment method</td></tr>
+<tr><td><a href="tablo/tabPOS_Closing_Entry.html"><code>tabPOS Closing Entry</code></a></td><td>POS shift closing</td></tr>
+<tr><td><a href="tablo/tabPOS_Closing_Entry_Detail.html"><code>tabPOS Closing Entry Detail</code></a></td><td>Closing amounts by payment method</td></tr>
+<tr><td><a href="tablo/tabPOS_Closing_Entry_Taxes.html"><code>tabPOS Closing Entry Taxes</code></a></td><td>Tax totals at closing</td></tr>
+<tr><td><a href="tablo/tabCashier_Closing.html"><code>tabCashier Closing</code></a></td><td>Cashier closing</td></tr>
+<tr><td><a href="tablo/tabCashier_Closing_Payments.html"><code>tabCashier Closing Payments</code></a></td><td>Payments in a cashier closing</td></tr>
+<tr><td><a href="tablo/tabLoyalty_Program.html"><code>tabLoyalty Program</code></a></td><td>Loyalty programs</td></tr>
+<tr><td><a href="tablo/tabLoyalty_Program_Collection.html"><code>tabLoyalty Program Collection</code></a></td><td>Tiers and collection factors of a loyalty program</td></tr>
+<tr><td><a href="tablo/tabLoyalty_Point_Entry.html"><code>tabLoyalty Point Entry</code></a></td><td>Loyalty point movements of customers</td></tr>
+<tr><td><a href="tablo/tabLoyalty_Point_Entry_Redemption.html"><code>tabLoyalty Point Entry Redemption</code></a></td><td>Matching of redeemed points</td></tr>
+</tbody></table>
+<h2 id="m4">Pricing and Discounts</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabPrice_List.html"><code>tabPrice List</code></a></td><td>Price lists</td></tr>
+<tr><td><a href="tablo/tabPrice_List_Country.html"><code>tabPrice List Country</code></a></td><td>Countries a price list applies to</td></tr>
+<tr><td><a href="tablo/tabItem_Price.html"><code>tabItem Price</code></a></td><td>Item prices</td></tr>
+<tr><td><a href="tablo/tabPricing_Rule.html"><code>tabPricing Rule</code></a></td><td>Pricing and discount rules</td></tr>
+<tr><td><a href="tablo/tabPricing_Rule_Detail.html"><code>tabPricing Rule Detail</code></a></td><td>Pricing rules applied to a document</td></tr>
+<tr><td><a href="tablo/tabPricing_Rule_Item_Code.html"><code>tabPricing Rule Item Code</code></a></td><td>Items a pricing rule applies to</td></tr>
+<tr><td><a href="tablo/tabPricing_Rule_Item_Group.html"><code>tabPricing Rule Item Group</code></a></td><td>Item groups a pricing rule applies to</td></tr>
+<tr><td><a href="tablo/tabPricing_Rule_Brand.html"><code>tabPricing Rule Brand</code></a></td><td>Brands a pricing rule applies to</td></tr>
+<tr><td><a href="tablo/tabPromotional_Scheme.html"><code>tabPromotional Scheme</code></a></td><td>Promotional schemes</td></tr>
+<tr><td><a href="tablo/tabPromotional_Scheme_Price_Discount.html"><code>tabPromotional Scheme Price Discount</code></a></td><td>Price discount slabs of a promotion</td></tr>
+<tr><td><a href="tablo/tabPromotional_Scheme_Product_Discount.html"><code>tabPromotional Scheme Product Discount</code></a></td><td>Free product slabs of a promotion</td></tr>
+<tr><td><a href="tablo/tabCustomer_Item.html"><code>tabCustomer Item</code></a></td><td>Customers a promotion applies to</td></tr>
+<tr><td><a href="tablo/tabCustomer_Group_Item.html"><code>tabCustomer Group Item</code></a></td><td>Customer groups a promotion applies to</td></tr>
+<tr><td><a href="tablo/tabTerritory_Item.html"><code>tabTerritory Item</code></a></td><td>Territories a promotion applies to</td></tr>
+<tr><td><a href="tablo/tabSales_Partner_Item.html"><code>tabSales Partner Item</code></a></td><td>Sales partners a promotion applies to</td></tr>
+<tr><td><a href="tablo/tabCampaign_Item.html"><code>tabCampaign Item</code></a></td><td>Campaigns a promotion applies to</td></tr>
+<tr><td><a href="tablo/tabSupplier_Item.html"><code>tabSupplier Item</code></a></td><td>Suppliers a promotion applies to</td></tr>
+<tr><td><a href="tablo/tabSupplier_Group_Item.html"><code>tabSupplier Group Item</code></a></td><td>Supplier groups a promotion applies to</td></tr>
+<tr><td><a href="tablo/tabCoupon_Code.html"><code>tabCoupon Code</code></a></td><td>Coupon codes</td></tr>
+<tr><td><a href="tablo/tabShipping_Rule.html"><code>tabShipping Rule</code></a></td><td>Shipping charge rules</td></tr>
+<tr><td><a href="tablo/tabShipping_Rule_Condition.html"><code>tabShipping Rule Condition</code></a></td><td>Amount or weight slabs of a shipping rule</td></tr>
+<tr><td><a href="tablo/tabShipping_Rule_Country.html"><code>tabShipping Rule Country</code></a></td><td>Countries a shipping rule applies to</td></tr>
+</tbody></table>
+<h2 id="m5">Selling</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabCustomer.html"><code>tabCustomer</code></a></td><td>Customers</td></tr>
+<tr><td><a href="tablo/tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>Customer groups</td></tr>
+<tr><td><a href="tablo/tabCustomer_Credit_Limit.html"><code>tabCustomer Credit Limit</code></a></td><td>Credit limits of a customer by company</td></tr>
+<tr><td><a href="tablo/tabSupplier_Number_At_Customer.html"><code>tabSupplier Number At Customer</code></a></td><td>Our supplier numbers at the customer</td></tr>
+<tr><td><a href="tablo/tabAllowed_To_Transact_With.html"><code>tabAllowed To Transact With</code></a></td><td>Companies an internal party may transact with</td></tr>
+<tr><td><a href="tablo/tabParty_Specific_Item.html"><code>tabParty Specific Item</code></a></td><td>Item restrictions by party</td></tr>
+<tr><td><a href="tablo/tabQuotation.html"><code>tabQuotation</code></a></td><td>Sales quotation</td></tr>
+<tr><td><a href="tablo/tabQuotation_Item.html"><code>tabQuotation Item</code></a></td><td>Item lines of a quotation</td></tr>
+<tr><td><a href="tablo/tabQuotation_Lost_Reason.html"><code>tabQuotation Lost Reason</code></a></td><td>Reasons for losing quotations</td></tr>
+<tr><td><a href="tablo/tabQuotation_Lost_Reason_Detail.html"><code>tabQuotation Lost Reason Detail</code></a></td><td>Lost reasons selected on a quotation</td></tr>
+<tr><td><a href="tablo/tabSales_Order.html"><code>tabSales Order</code></a></td><td>Sales Order</td></tr>
+<tr><td><a href="tablo/tabSales_Order_Item.html"><code>tabSales Order Item</code></a></td><td>Item lines of a sales order</td></tr>
+<tr><td><a href="tablo/tabDelivery_Schedule_Item.html"><code>tabDelivery Schedule Item</code></a></td><td>Delivery schedule of a sales order</td></tr>
+<tr><td><a href="tablo/tabProforma_Invoice.html"><code>tabProforma Invoice</code></a></td><td>Proforma invoice</td></tr>
+<tr><td><a href="tablo/tabProforma_Invoice_Item.html"><code>tabProforma Invoice Item</code></a></td><td>Item lines of a proforma invoice</td></tr>
+<tr><td><a href="tablo/tabProduct_Bundle.html"><code>tabProduct Bundle</code></a></td><td>Product bundles</td></tr>
+<tr><td><a href="tablo/tabProduct_Bundle_Item.html"><code>tabProduct Bundle Item</code></a></td><td>Items in a product bundle</td></tr>
+<tr><td><a href="tablo/tabInstallation_Note.html"><code>tabInstallation Note</code></a></td><td>Installation note</td></tr>
+<tr><td><a href="tablo/tabInstallation_Note_Item.html"><code>tabInstallation Note Item</code></a></td><td>Items installed</td></tr>
+<tr><td><a href="tablo/tabSales_Person.html"><code>tabSales Person</code></a></td><td>Sales persons</td></tr>
+<tr><td><a href="tablo/tabSales_Team.html"><code>tabSales Team</code></a></td><td>Sales team and contribution on a document</td></tr>
+<tr><td><a href="tablo/tabSales_Partner.html"><code>tabSales Partner</code></a></td><td>Sales partners (dealers, commission agents)</td></tr>
+<tr><td><a href="tablo/tabSales_Partner_Type.html"><code>tabSales Partner Type</code></a></td><td>Sales partner types</td></tr>
+<tr><td><a href="tablo/tabTarget_Detail.html"><code>tabTarget Detail</code></a></td><td>Sales targets</td></tr>
+<tr><td><a href="tablo/tabTerritory.html"><code>tabTerritory</code></a></td><td>Sales territories</td></tr>
+<tr><td><a href="tablo/tabIndustry_Type.html"><code>tabIndustry Type</code></a></td><td>Industries</td></tr>
+<tr><td><a href="tablo/tabBlanket_Order.html"><code>tabBlanket Order</code></a></td><td>Blanket order (selling or buying)</td></tr>
+<tr><td><a href="tablo/tabBlanket_Order_Item.html"><code>tabBlanket Order Item</code></a></td><td>Item lines of a blanket order</td></tr>
+<tr><td><a href="tablo/tabAuthorization_Rule.html"><code>tabAuthorization Rule</code></a></td><td>Approval authorities by amount or discount</td></tr>
+<tr><td><a href="tablo/tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>Terms and conditions texts</td></tr>
+</tbody></table>
+<h2 id="m6">CRM</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabLead.html"><code>tabLead</code></a></td><td>Leads</td></tr>
+<tr><td><a href="tablo/tabProspect.html"><code>tabProspect</code></a></td><td>Prospects</td></tr>
+<tr><td><a href="tablo/tabProspect_Lead.html"><code>tabProspect Lead</code></a></td><td>Leads linked to a prospect</td></tr>
+<tr><td><a href="tablo/tabProspect_Opportunity.html"><code>tabProspect Opportunity</code></a></td><td>Opportunities of a prospect</td></tr>
+<tr><td><a href="tablo/tabOpportunity.html"><code>tabOpportunity</code></a></td><td>Opportunities</td></tr>
+<tr><td><a href="tablo/tabOpportunity_Item.html"><code>tabOpportunity Item</code></a></td><td>Item lines of an opportunity</td></tr>
+<tr><td><a href="tablo/tabOpportunity_Type.html"><code>tabOpportunity Type</code></a></td><td>Opportunity types</td></tr>
+<tr><td><a href="tablo/tabOpportunity_Lost_Reason.html"><code>tabOpportunity Lost Reason</code></a></td><td>Reasons for losing opportunities</td></tr>
+<tr><td><a href="tablo/tabOpportunity_Lost_Reason_Detail.html"><code>tabOpportunity Lost Reason Detail</code></a></td><td>Lost reason detail lines</td></tr>
+<tr><td><a href="tablo/tabLost_Reason_Detail.html"><code>tabLost Reason Detail</code></a></td><td>Lost reasons selected on an opportunity</td></tr>
+<tr><td><a href="tablo/tabSales_Stage.html"><code>tabSales Stage</code></a></td><td>Sales stages</td></tr>
+<tr><td><a href="tablo/tabMarket_Segment.html"><code>tabMarket Segment</code></a></td><td>Market segments</td></tr>
+<tr><td><a href="tablo/tabCompetitor.html"><code>tabCompetitor</code></a></td><td>Competitors</td></tr>
+<tr><td><a href="tablo/tabCompetitor_Detail.html"><code>tabCompetitor Detail</code></a></td><td>Competitors selected on a document</td></tr>
+<tr><td><a href="tablo/tabCRM_Note.html"><code>tabCRM Note</code></a></td><td>Notes on leads, prospects and opportunities</td></tr>
+<tr><td><a href="tablo/tabCampaign.html"><code>tabCampaign</code></a></td><td>Marketing campaigns</td></tr>
+<tr><td><a href="tablo/tabCampaign_Email_Schedule.html"><code>tabCampaign Email Schedule</code></a></td><td>Email schedule of a campaign</td></tr>
+<tr><td><a href="tablo/tabEmail_Campaign.html"><code>tabEmail Campaign</code></a></td><td>Email campaigns assigned to recipients</td></tr>
+<tr><td><a href="tablo/tabAppointment.html"><code>tabAppointment</code></a></td><td>Customer appointments</td></tr>
+<tr><td><a href="tablo/tabAppointment_Booking_Slots.html"><code>tabAppointment Booking Slots</code></a></td><td>Bookable appointment slots</td></tr>
+<tr><td><a href="tablo/tabAvailability_Of_Slots.html"><code>tabAvailability Of Slots</code></a></td><td>Available appointment times by day</td></tr>
+<tr><td><a href="tablo/tabContract.html"><code>tabContract</code></a></td><td>Contracts</td></tr>
+<tr><td><a href="tablo/tabContract_Fulfilment_Checklist.html"><code>tabContract Fulfilment Checklist</code></a></td><td>Fulfilment checklist of a contract</td></tr>
+<tr><td><a href="tablo/tabContract_Template.html"><code>tabContract Template</code></a></td><td>Contract templates</td></tr>
+<tr><td><a href="tablo/tabContract_Template_Fulfilment_Terms.html"><code>tabContract Template Fulfilment Terms</code></a></td><td>Fulfilment terms of a contract template</td></tr>
+<tr><td><a href="tablo/tabFrappe_CRM_Allowed_User.html"><code>tabFrappe CRM Allowed User</code></a></td><td>Users allowed in the Frappe CRM integration</td></tr>
+</tbody></table>
+<h2 id="m7">Buying</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabSupplier.html"><code>tabSupplier</code></a></td><td>Suppliers</td></tr>
+<tr><td><a href="tablo/tabSupplier_Group.html"><code>tabSupplier Group</code></a></td><td>Supplier groups</td></tr>
+<tr><td><a href="tablo/tabCustomer_Number_At_Supplier.html"><code>tabCustomer Number At Supplier</code></a></td><td>Our customer numbers at the supplier</td></tr>
+<tr><td><a href="tablo/tabRequest_for_Quotation.html"><code>tabRequest for Quotation</code></a></td><td>Request for quotation</td></tr>
+<tr><td><a href="tablo/tabRequest_for_Quotation_Item.html"><code>tabRequest for Quotation Item</code></a></td><td>Item lines of a request for quotation</td></tr>
+<tr><td><a href="tablo/tabRequest_for_Quotation_Supplier.html"><code>tabRequest for Quotation Supplier</code></a></td><td>Suppliers asked for a quotation</td></tr>
+<tr><td><a href="tablo/tabSupplier_Quotation.html"><code>tabSupplier Quotation</code></a></td><td>Supplier quotation document</td></tr>
+<tr><td><a href="tablo/tabSupplier_Quotation_Item.html"><code>tabSupplier Quotation Item</code></a></td><td>Item lines of a supplier quotation</td></tr>
+<tr><td><a href="tablo/tabPurchase_Order.html"><code>tabPurchase Order</code></a></td><td>Purchase order document</td></tr>
+<tr><td><a href="tablo/tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a></td><td>Item lines of a purchase order</td></tr>
+<tr><td><a href="tablo/tabPurchase_Receipt_Item_Supplied.html"><code>tabPurchase Receipt Item Supplied</code></a></td><td>Materials consumed in subcontracted receipts (old flow)</td></tr>
+<tr><td><a href="tablo/tabSupplier_Scorecard.html"><code>tabSupplier Scorecard</code></a></td><td>Supplier scorecard</td></tr>
+<tr><td><a href="tablo/tabSupplier_Scorecard_Period.html"><code>tabSupplier Scorecard Period</code></a></td><td>Supplier evaluation by period</td></tr>
+<tr><td><a href="tablo/tabSupplier_Scorecard_Criteria.html"><code>tabSupplier Scorecard Criteria</code></a></td><td>Supplier evaluation criteria</td></tr>
+<tr><td><a href="tablo/tabSupplier_Scorecard_Scoring_Criteria.html"><code>tabSupplier Scorecard Scoring Criteria</code></a></td><td>Criteria and scores in a scorecard</td></tr>
+<tr><td><a href="tablo/tabSupplier_Scorecard_Variable.html"><code>tabSupplier Scorecard Variable</code></a></td><td>Variables used in scoring formulas</td></tr>
+<tr><td><a href="tablo/tabSupplier_Scorecard_Scoring_Variable.html"><code>tabSupplier Scorecard Scoring Variable</code></a></td><td>Variable values in a period evaluation</td></tr>
+<tr><td><a href="tablo/tabSupplier_Scorecard_Standing.html"><code>tabSupplier Scorecard Standing</code></a></td><td>Supplier standings</td></tr>
+<tr><td><a href="tablo/tabSupplier_Scorecard_Scoring_Standing.html"><code>tabSupplier Scorecard Scoring Standing</code></a></td><td>Standing ranges in a scorecard</td></tr>
+<tr><td><a href="tablo/tabPurchase_Order_Item_Supplied.html"><code>tabPurchase Order Item Supplied</code></a></td><td>Materials to supply for a subcontracted order (old flow)</td></tr>
+</tbody></table>
+<h2 id="m8">Item Master</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabItem.html"><code>tabItem</code></a></td><td>Item master</td></tr>
+<tr><td><a href="tablo/tabItem_Group.html"><code>tabItem Group</code></a></td><td>Item groups</td></tr>
+<tr><td><a href="tablo/tabItem_Default.html"><code>tabItem Default</code></a></td><td>Company defaults of an item (warehouse, accounts)</td></tr>
+<tr><td><a href="tablo/tabItem_Barcode.html"><code>tabItem Barcode</code></a></td><td>Item barcodes</td></tr>
+<tr><td><a href="tablo/tabItem_Supplier.html"><code>tabItem Supplier</code></a></td><td>Suppliers of an item</td></tr>
+<tr><td><a href="tablo/tabItem_Customer_Detail.html"><code>tabItem Customer Detail</code></a></td><td>Item codes used by customers</td></tr>
+<tr><td><a href="tablo/tabItem_Manufacturer.html"><code>tabItem Manufacturer</code></a></td><td>Manufacturers and part numbers of an item</td></tr>
+<tr><td><a href="tablo/tabItem_Alternative.html"><code>tabItem Alternative</code></a></td><td>Alternative items</td></tr>
+<tr><td><a href="tablo/tabItem_Reorder.html"><code>tabItem Reorder</code></a></td><td>Reorder levels by warehouse</td></tr>
+<tr><td><a href="tablo/tabItem_Tax.html"><code>tabItem Tax</code></a></td><td>Tax templates of an item</td></tr>
+<tr><td><a href="tablo/tabItem_Attribute.html"><code>tabItem Attribute</code></a></td><td>Variant attributes (colour, size)</td></tr>
+<tr><td><a href="tablo/tabItem_Attribute_Value.html"><code>tabItem Attribute Value</code></a></td><td>Values of a variant attribute</td></tr>
+<tr><td><a href="tablo/tabItem_Variant.html"><code>tabItem Variant</code></a></td><td>Lines for creating several variants</td></tr>
+<tr><td><a href="tablo/tabItem_Variant_Attribute.html"><code>tabItem Variant Attribute</code></a></td><td>Attribute values of a variant item</td></tr>
+<tr><td><a href="tablo/tabVariant_Field.html"><code>tabVariant Field</code></a></td><td>Fields copied from the template to variants</td></tr>
+<tr><td><a href="tablo/tabItem_Website_Specification.html"><code>tabItem Website Specification</code></a></td><td>Item specifications shown on the website</td></tr>
+<tr><td><a href="tablo/tabItem_Lead_Time.html"><code>tabItem Lead Time</code></a></td><td>Lead times of an item</td></tr>
+<tr><td><a href="tablo/tabItem_Standard_Cost.html"><code>tabItem Standard Cost</code></a></td><td>Standard costs of an item</td></tr>
+<tr><td><a href="tablo/tabItem_Quality_Inspection_Parameter.html"><code>tabItem Quality Inspection Parameter</code></a></td><td>Measurement parameters in a quality template</td></tr>
+<tr><td><a href="tablo/tabCompany_Restriction.html"><code>tabCompany Restriction</code></a></td><td>Companies a record is restricted to</td></tr>
+<tr><td><a href="tablo/tabBrand.html"><code>tabBrand</code></a></td><td>Brands</td></tr>
+<tr><td><a href="tablo/tabManufacturer.html"><code>tabManufacturer</code></a></td><td>Manufacturers</td></tr>
+<tr><td><a href="tablo/tabCustoms_Tariff_Number.html"><code>tabCustoms Tariff Number</code></a></td><td>Customs tariff numbers</td></tr>
+<tr><td><a href="tablo/tabUOM.html"><code>tabUOM</code></a></td><td>Units of measure</td></tr>
+<tr><td><a href="tablo/tabUOM_Category.html"><code>tabUOM Category</code></a></td><td>Unit of measure categories</td></tr>
+<tr><td><a href="tablo/tabUOM_Conversion_Factor.html"><code>tabUOM Conversion Factor</code></a></td><td>General unit conversion factors</td></tr>
+<tr><td><a href="tablo/tabUOM_Conversion_Detail.html"><code>tabUOM Conversion Detail</code></a></td><td>Unit conversion factors of an item</td></tr>
+<tr><td><a href="tablo/tabWarehouse.html"><code>tabWarehouse</code></a></td><td>Warehouses</td></tr>
+<tr><td><a href="tablo/tabWarehouse_Type.html"><code>tabWarehouse Type</code></a></td><td>Warehouse types</td></tr>
+<tr><td><a href="tablo/tabInventory_Dimension.html"><code>tabInventory Dimension</code></a></td><td>Dimensions added to stock movements</td></tr>
+</tbody></table>
+<h2 id="m9">Stock Transactions and Warehouse</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabStock_Ledger_Entry.html"><code>tabStock Ledger Entry</code></a></td><td>Stock ledger (receipts, issues, balance and cost)</td></tr>
+<tr><td><a href="tablo/tabBin.html"><code>tabBin</code></a></td><td>Current quantities by item and warehouse</td></tr>
+<tr><td><a href="tablo/tabStock_Entry.html"><code>tabStock Entry</code></a></td><td>Stock entry (receipt, issue, transfer, manufacture)</td></tr>
+<tr><td><a href="tablo/tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a></td><td>Lines of a stock entry</td></tr>
+<tr><td><a href="tablo/tabStock_Entry_Type.html"><code>tabStock Entry Type</code></a></td><td>Stock entry types</td></tr>
+<tr><td><a href="tablo/tabMaterial_Request.html"><code>tabMaterial Request</code></a></td><td>Material request (purchase, transfer, manufacture)</td></tr>
+<tr><td><a href="tablo/tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a></td><td>Item lines of a material request</td></tr>
+<tr><td><a href="tablo/tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a></td><td>Purchase receipt (goods receipt)</td></tr>
+<tr><td><a href="tablo/tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a></td><td>Item lines of a purchase receipt</td></tr>
+<tr><td><a href="tablo/tabDelivery_Note.html"><code>tabDelivery Note</code></a></td><td>Delivery note</td></tr>
+<tr><td><a href="tablo/tabDelivery_Note_Item.html"><code>tabDelivery Note Item</code></a></td><td>Item lines of a delivery note</td></tr>
+<tr><td><a href="tablo/tabPacked_Item.html"><code>tabPacked Item</code></a></td><td>Components of product bundles on selling documents</td></tr>
+<tr><td><a href="tablo/tabStock_Reconciliation.html"><code>tabStock Reconciliation</code></a></td><td>Stock count and adjustment</td></tr>
+<tr><td><a href="tablo/tabStock_Reconciliation_Item.html"><code>tabStock Reconciliation Item</code></a></td><td>Lines of a stock reconciliation</td></tr>
+<tr><td><a href="tablo/tabStock_Reservation_Entry.html"><code>tabStock Reservation Entry</code></a></td><td>Stock reservations</td></tr>
+<tr><td><a href="tablo/tabBatch.html"><code>tabBatch</code></a></td><td>Batches (lots)</td></tr>
+<tr><td><a href="tablo/tabSerial_No.html"><code>tabSerial No</code></a></td><td>Serial numbers</td></tr>
+<tr><td><a href="tablo/tabSerial_and_Batch_Bundle.html"><code>tabSerial and Batch Bundle</code></a></td><td>Serial and batch bundle of a document line</td></tr>
+<tr><td><a href="tablo/tabSerial_and_Batch_Entry.html"><code>tabSerial and Batch Entry</code></a></td><td>Serial and batch lines in a bundle</td></tr>
+<tr><td><a href="tablo/tabPick_List.html"><code>tabPick List</code></a></td><td>Warehouse pick list</td></tr>
+<tr><td><a href="tablo/tabPick_List_Item.html"><code>tabPick List Item</code></a></td><td>Item and location lines of a pick list</td></tr>
+<tr><td><a href="tablo/tabPutaway_Rule.html"><code>tabPutaway Rule</code></a></td><td>Putaway rules</td></tr>
+<tr><td><a href="tablo/tabPacking_Slip.html"><code>tabPacking Slip</code></a></td><td>Packing slip</td></tr>
+<tr><td><a href="tablo/tabPacking_Slip_Item.html"><code>tabPacking Slip Item</code></a></td><td>Item lines of a packing slip</td></tr>
+<tr><td><a href="tablo/tabShipment.html"><code>tabShipment</code></a></td><td>Shipment</td></tr>
+<tr><td><a href="tablo/tabShipment_Delivery_Note.html"><code>tabShipment Delivery Note</code></a></td><td>Delivery notes in a shipment</td></tr>
+<tr><td><a href="tablo/tabShipment_Parcel.html"><code>tabShipment Parcel</code></a></td><td>Parcels in a shipment</td></tr>
+<tr><td><a href="tablo/tabShipment_Parcel_Template.html"><code>tabShipment Parcel Template</code></a></td><td>Parcel size templates</td></tr>
+<tr><td><a href="tablo/tabDelivery_Trip.html"><code>tabDelivery Trip</code></a></td><td>Delivery trip by vehicle</td></tr>
+<tr><td><a href="tablo/tabDelivery_Stop.html"><code>tabDelivery Stop</code></a></td><td>Stops of a delivery trip</td></tr>
+<tr><td><a href="tablo/tabLanded_Cost_Voucher.html"><code>tabLanded Cost Voucher</code></a></td><td>Landed cost voucher (freight, customs)</td></tr>
+<tr><td><a href="tablo/tabLanded_Cost_Item.html"><code>tabLanded Cost Item</code></a></td><td>Items the landed cost is allocated to</td></tr>
+<tr><td><a href="tablo/tabLanded_Cost_Purchase_Receipt.html"><code>tabLanded Cost Purchase Receipt</code></a></td><td>Purchase documents in a landed cost voucher</td></tr>
+<tr><td><a href="tablo/tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a></td><td>Landed cost charges</td></tr>
+<tr><td><a href="tablo/tabLanded_Cost_Vendor_Invoice.html"><code>tabLanded Cost Vendor Invoice</code></a></td><td>Vendor invoices of a landed cost voucher</td></tr>
+<tr><td><a href="tablo/tabRepost_Item_Valuation.html"><code>tabRepost Item Valuation</code></a></td><td>Reposting of item valuation</td></tr>
+<tr><td><a href="tablo/tabStock_Closing_Entry.html"><code>tabStock Closing Entry</code></a></td><td>Stock closing entry</td></tr>
+<tr><td><a href="tablo/tabStock_Closing_Balance.html"><code>tabStock Closing Balance</code></a></td><td>Stock balances at closing</td></tr>
+<tr><td><a href="tablo/tabDriver.html"><code>tabDriver</code></a></td><td>Drivers</td></tr>
+<tr><td><a href="tablo/tabDriving_License_Category.html"><code>tabDriving License Category</code></a></td><td>Licence categories of a driver</td></tr>
+<tr><td><a href="tablo/tabVehicle.html"><code>tabVehicle</code></a></td><td>Vehicles</td></tr>
+<tr><td><a href="tablo/tabIncoterm.html"><code>tabIncoterm</code></a></td><td>International delivery terms</td></tr>
+</tbody></table>
+<h2 id="m10">Quality</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabQuality_Inspection.html"><code>tabQuality Inspection</code></a></td><td>Quality inspection</td></tr>
+<tr><td><a href="tablo/tabQuality_Inspection_Reading.html"><code>tabQuality Inspection Reading</code></a></td><td>Readings of a quality inspection</td></tr>
+<tr><td><a href="tablo/tabQuality_Inspection_Template.html"><code>tabQuality Inspection Template</code></a></td><td>Quality inspection templates</td></tr>
+<tr><td><a href="tablo/tabQuality_Inspection_Parameter.html"><code>tabQuality Inspection Parameter</code></a></td><td>Quality parameters</td></tr>
+<tr><td><a href="tablo/tabQuality_Inspection_Parameter_Group.html"><code>tabQuality Inspection Parameter Group</code></a></td><td>Quality parameter groups</td></tr>
+<tr><td><a href="tablo/tabQuality_Goal.html"><code>tabQuality Goal</code></a></td><td>Quality goals</td></tr>
+<tr><td><a href="tablo/tabQuality_Goal_Objective.html"><code>tabQuality Goal Objective</code></a></td><td>Measurable objectives of a quality goal</td></tr>
+<tr><td><a href="tablo/tabQuality_Procedure.html"><code>tabQuality Procedure</code></a></td><td>Quality procedures</td></tr>
+<tr><td><a href="tablo/tabQuality_Procedure_Process.html"><code>tabQuality Procedure Process</code></a></td><td>Steps of a quality procedure</td></tr>
+<tr><td><a href="tablo/tabQuality_Review.html"><code>tabQuality Review</code></a></td><td>Quality reviews</td></tr>
+<tr><td><a href="tablo/tabQuality_Review_Objective.html"><code>tabQuality Review Objective</code></a></td><td>Objectives reviewed</td></tr>
+<tr><td><a href="tablo/tabQuality_Action.html"><code>tabQuality Action</code></a></td><td>Quality actions (corrective and preventive)</td></tr>
+<tr><td><a href="tablo/tabQuality_Action_Resolution.html"><code>tabQuality Action Resolution</code></a></td><td>Resolution steps of a quality action</td></tr>
+<tr><td><a href="tablo/tabQuality_Meeting.html"><code>tabQuality Meeting</code></a></td><td>Quality meetings</td></tr>
+<tr><td><a href="tablo/tabQuality_Meeting_Agenda.html"><code>tabQuality Meeting Agenda</code></a></td><td>Agenda of a quality meeting</td></tr>
+<tr><td><a href="tablo/tabQuality_Meeting_Minutes.html"><code>tabQuality Meeting Minutes</code></a></td><td>Minutes of a quality meeting</td></tr>
+<tr><td><a href="tablo/tabQuality_Feedback.html"><code>tabQuality Feedback</code></a></td><td>Quality feedback</td></tr>
+<tr><td><a href="tablo/tabQuality_Feedback_Parameter.html"><code>tabQuality Feedback Parameter</code></a></td><td>Ratings given in the feedback</td></tr>
+<tr><td><a href="tablo/tabQuality_Feedback_Template.html"><code>tabQuality Feedback Template</code></a></td><td>Feedback templates</td></tr>
+<tr><td><a href="tablo/tabQuality_Feedback_Template_Parameter.html"><code>tabQuality Feedback Template Parameter</code></a></td><td>Parameters of a feedback template</td></tr>
+<tr><td><a href="tablo/tabNon_Conformance.html"><code>tabNon Conformance</code></a></td><td>Non-conformance records</td></tr>
+</tbody></table>
+<h2 id="m11">Manufacturing</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabBOM.html"><code>tabBOM</code></a></td><td>Bill of materials</td></tr>
+<tr><td><a href="tablo/tabBOM_Item.html"><code>tabBOM Item</code></a></td><td>Materials of a BOM</td></tr>
+<tr><td><a href="tablo/tabBOM_Operation.html"><code>tabBOM Operation</code></a></td><td>Operations of a BOM</td></tr>
+<tr><td><a href="tablo/tabBOM_Explosion_Item.html"><code>tabBOM Explosion Item</code></a></td><td>Exploded raw material list of a BOM</td></tr>
+<tr><td><a href="tablo/tabBOM_Secondary_Item.html"><code>tabBOM Secondary Item</code></a></td><td>By-products, co-products and scrap of a BOM</td></tr>
+<tr><td><a href="tablo/tabBOM_Website_Item.html"><code>tabBOM Website Item</code></a></td><td>BOM materials shown on the website</td></tr>
+<tr><td><a href="tablo/tabBOM_Website_Operation.html"><code>tabBOM Website Operation</code></a></td><td>BOM operations shown on the website</td></tr>
+<tr><td><a href="tablo/tabBOM_Creator.html"><code>tabBOM Creator</code></a></td><td>Multi-level BOM creator</td></tr>
+<tr><td><a href="tablo/tabBOM_Creator_Item.html"><code>tabBOM Creator Item</code></a></td><td>Item lines in a BOM creator</td></tr>
+<tr><td><a href="tablo/tabBOM_Creator_Material.html"><code>tabBOM Creator Material</code></a></td><td>Raw material selection in a BOM creator</td></tr>
+<tr><td><a href="tablo/tabBOM_Creator_Operation.html"><code>tabBOM Creator Operation</code></a></td><td>Operations in a BOM creator</td></tr>
+<tr><td><a href="tablo/tabBOM_Update_Log.html"><code>tabBOM Update Log</code></a></td><td>Log of bulk BOM updates</td></tr>
+<tr><td><a href="tablo/tabBOM_Update_Batch.html"><code>tabBOM Update Batch</code></a></td><td>Batches of a bulk BOM update</td></tr>
+<tr><td><a href="tablo/tabRouting.html"><code>tabRouting</code></a></td><td>Routings</td></tr>
+<tr><td><a href="tablo/tabOperation.html"><code>tabOperation</code></a></td><td>Manufacturing operations</td></tr>
+<tr><td><a href="tablo/tabSub_Operation.html"><code>tabSub Operation</code></a></td><td>Sub-operations</td></tr>
+<tr><td><a href="tablo/tabWorkstation.html"><code>tabWorkstation</code></a></td><td>Workstations (machines)</td></tr>
+<tr><td><a href="tablo/tabWorkstation_Type.html"><code>tabWorkstation Type</code></a></td><td>Workstation types</td></tr>
+<tr><td><a href="tablo/tabWorkstation_Working_Hour.html"><code>tabWorkstation Working Hour</code></a></td><td>Working hours of a workstation</td></tr>
+<tr><td><a href="tablo/tabWorkstation_Cost.html"><code>tabWorkstation Cost</code></a></td><td>Hourly cost components of a workstation</td></tr>
+<tr><td><a href="tablo/tabWorkstation_Operating_Component.html"><code>tabWorkstation Operating Component</code></a></td><td>Workstation operating cost components</td></tr>
+<tr><td><a href="tablo/tabWorkstation_Operating_Component_Account.html"><code>tabWorkstation Operating Component Account</code></a></td><td>Expense accounts of a cost component</td></tr>
+<tr><td><a href="tablo/tabPlant_Floor.html"><code>tabPlant Floor</code></a></td><td>Plant floors</td></tr>
+<tr><td><a href="tablo/tabWork_Order.html"><code>tabWork Order</code></a></td><td>Manufacturing work order</td></tr>
+<tr><td><a href="tablo/tabWork_Order_Item.html"><code>tabWork Order Item</code></a></td><td>Materials of a work order</td></tr>
+<tr><td><a href="tablo/tabWork_Order_Operation.html"><code>tabWork Order Operation</code></a></td><td>Operations of a work order</td></tr>
+<tr><td><a href="tablo/tabJob_Card.html"><code>tabJob Card</code></a></td><td>Job card of an operation</td></tr>
+<tr><td><a href="tablo/tabJob_Card_Item.html"><code>tabJob Card Item</code></a></td><td>Materials of a job card</td></tr>
+<tr><td><a href="tablo/tabJob_Card_Operation.html"><code>tabJob Card Operation</code></a></td><td>Sub-operations of a job card</td></tr>
+<tr><td><a href="tablo/tabJob_Card_Time_Log.html"><code>tabJob Card Time Log</code></a></td><td>Time logs of a job card</td></tr>
+<tr><td><a href="tablo/tabJob_Card_Scheduled_Time.html"><code>tabJob Card Scheduled Time</code></a></td><td>Scheduled times of a job card</td></tr>
+<tr><td><a href="tablo/tabJob_Card_Secondary_Item.html"><code>tabJob Card Secondary Item</code></a></td><td>By-products and scrap on a job card</td></tr>
+<tr><td><a href="tablo/tabDowntime_Entry.html"><code>tabDowntime Entry</code></a></td><td>Machine downtime records</td></tr>
+<tr><td><a href="tablo/tabProduction_Plan.html"><code>tabProduction Plan</code></a></td><td>Production plan</td></tr>
+<tr><td><a href="tablo/tabProduction_Plan_Item.html"><code>tabProduction Plan Item</code></a></td><td>Finished goods in a production plan</td></tr>
+<tr><td><a href="tablo/tabProduction_Plan_Item_Reference.html"><code>tabProduction Plan Item Reference</code></a></td><td>Sales order link of a plan line</td></tr>
+<tr><td><a href="tablo/tabProduction_Plan_Sub_Assembly_Item.html"><code>tabProduction Plan Sub Assembly Item</code></a></td><td>Sub-assemblies in a production plan</td></tr>
+<tr><td><a href="tablo/tabProduction_Plan_Sales_Order.html"><code>tabProduction Plan Sales Order</code></a></td><td>Sales orders in a production plan</td></tr>
+<tr><td><a href="tablo/tabProduction_Plan_Material_Request.html"><code>tabProduction Plan Material Request</code></a></td><td>Material requests in a production plan</td></tr>
+<tr><td><a href="tablo/tabProduction_Plan_Material_Request_Warehouse.html"><code>tabProduction Plan Material Request Warehouse</code></a></td><td>Warehouses checked for material requirements</td></tr>
+<tr><td><a href="tablo/tabMaterial_Request_Plan_Item.html"><code>tabMaterial Request Plan Item</code></a></td><td>Raw material requirements of a production plan</td></tr>
+<tr><td><a href="tablo/tabSales_Forecast.html"><code>tabSales Forecast</code></a></td><td>Sales forecasts</td></tr>
+<tr><td><a href="tablo/tabSales_Forecast_Item.html"><code>tabSales Forecast Item</code></a></td><td>Item lines of a sales forecast</td></tr>
+<tr><td><a href="tablo/tabMaster_Production_Schedule.html"><code>tabMaster Production Schedule</code></a></td><td>Master production schedule</td></tr>
+<tr><td><a href="tablo/tabMaster_Production_Schedule_Item.html"><code>tabMaster Production Schedule Item</code></a></td><td>Lines of a master production schedule</td></tr>
+</tbody></table>
+<h2 id="m12">Subcontracting</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabSubcontracting_BOM.html"><code>tabSubcontracting BOM</code></a></td><td>Mapping of finished goods to service items</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Order.html"><code>tabSubcontracting Order</code></a></td><td>Order given to a subcontractor</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Order_Item.html"><code>tabSubcontracting Order Item</code></a></td><td>Finished goods in a subcontracting order</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Order_Service_Item.html"><code>tabSubcontracting Order Service Item</code></a></td><td>Service items in a subcontracting order</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Order_Supplied_Item.html"><code>tabSubcontracting Order Supplied Item</code></a></td><td>Materials to be supplied to the subcontractor</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a></td><td>Receipt from a subcontractor</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a></td><td>Finished goods received from a subcontractor</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Receipt_Supplied_Item.html"><code>tabSubcontracting Receipt Supplied Item</code></a></td><td>Materials consumed in a subcontracting receipt</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Inward_Order.html"><code>tabSubcontracting Inward Order</code></a></td><td>Order for subcontracting work done for a customer</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Inward_Order_Item.html"><code>tabSubcontracting Inward Order Item</code></a></td><td>Finished goods to produce for the customer</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Inward_Order_Received_Item.html"><code>tabSubcontracting Inward Order Received Item</code></a></td><td>Materials received from the customer</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Inward_Order_Secondary_Item.html"><code>tabSubcontracting Inward Order Secondary Item</code></a></td><td>By-products and scrap of the customer job</td></tr>
+<tr><td><a href="tablo/tabSubcontracting_Inward_Order_Service_Item.html"><code>tabSubcontracting Inward Order Service Item</code></a></td><td>Service items of the customer job</td></tr>
+</tbody></table>
+<h2 id="m13">Fixed Assets</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabAsset.html"><code>tabAsset</code></a></td><td>Fixed asset master</td></tr>
+<tr><td><a href="tablo/tabAsset_Category.html"><code>tabAsset Category</code></a></td><td>Fixed asset categories</td></tr>
+<tr><td><a href="tablo/tabAsset_Category_Account.html"><code>tabAsset Category Account</code></a></td><td>Accounting accounts of an asset category</td></tr>
+<tr><td><a href="tablo/tabAsset_Finance_Book.html"><code>tabAsset Finance Book</code></a></td><td>Depreciation settings of an asset by finance book</td></tr>
+<tr><td><a href="tablo/tabAsset_Depreciation_Schedule.html"><code>tabAsset Depreciation Schedule</code></a></td><td>Depreciation schedule of an asset</td></tr>
+<tr><td><a href="tablo/tabDepreciation_Schedule.html"><code>tabDepreciation Schedule</code></a></td><td>Period lines of a depreciation schedule</td></tr>
+<tr><td><a href="tablo/tabAsset_Shift_Factor.html"><code>tabAsset Shift Factor</code></a></td><td>Depreciation factors by shift</td></tr>
+<tr><td><a href="tablo/tabAsset_Shift_Allocation.html"><code>tabAsset Shift Allocation</code></a></td><td>Shifts of an asset by period</td></tr>
+<tr><td><a href="tablo/tabAsset_Movement.html"><code>tabAsset Movement</code></a></td><td>Location and custodian movement of assets</td></tr>
+<tr><td><a href="tablo/tabAsset_Movement_Item.html"><code>tabAsset Movement Item</code></a></td><td>Assets in a movement</td></tr>
+<tr><td><a href="tablo/tabAsset_Value_Adjustment.html"><code>tabAsset Value Adjustment</code></a></td><td>Asset value adjustment</td></tr>
+<tr><td><a href="tablo/tabAsset_Capitalization.html"><code>tabAsset Capitalization</code></a></td><td>Capitalization of costs into an asset</td></tr>
+<tr><td><a href="tablo/tabAsset_Capitalization_Asset_Item.html"><code>tabAsset Capitalization Asset Item</code></a></td><td>Assets consumed in a capitalization</td></tr>
+<tr><td><a href="tablo/tabAsset_Capitalization_Service_Item.html"><code>tabAsset Capitalization Service Item</code></a></td><td>Services included in a capitalization</td></tr>
+<tr><td><a href="tablo/tabAsset_Capitalization_Stock_Item.html"><code>tabAsset Capitalization Stock Item</code></a></td><td>Stock items consumed in a capitalization</td></tr>
+<tr><td><a href="tablo/tabAsset_Repair.html"><code>tabAsset Repair</code></a></td><td>Asset repairs</td></tr>
+<tr><td><a href="tablo/tabAsset_Repair_Consumed_Item.html"><code>tabAsset Repair Consumed Item</code></a></td><td>Stock items used in a repair</td></tr>
+<tr><td><a href="tablo/tabAsset_Repair_Purchase_Invoice.html"><code>tabAsset Repair Purchase Invoice</code></a></td><td>Purchase invoices of a repair</td></tr>
+<tr><td><a href="tablo/tabAsset_Maintenance.html"><code>tabAsset Maintenance</code></a></td><td>Asset maintenance plan</td></tr>
+<tr><td><a href="tablo/tabAsset_Maintenance_Task.html"><code>tabAsset Maintenance Task</code></a></td><td>Tasks in a maintenance plan</td></tr>
+<tr><td><a href="tablo/tabAsset_Maintenance_Log.html"><code>tabAsset Maintenance Log</code></a></td><td>Asset maintenance performed</td></tr>
+<tr><td><a href="tablo/tabAsset_Maintenance_Team.html"><code>tabAsset Maintenance Team</code></a></td><td>Maintenance teams</td></tr>
+<tr><td><a href="tablo/tabMaintenance_Team_Member.html"><code>tabMaintenance Team Member</code></a></td><td>Members of a maintenance team</td></tr>
+<tr><td><a href="tablo/tabAsset_Activity.html"><code>tabAsset Activity</code></a></td><td>Activity log of an asset</td></tr>
+<tr><td><a href="tablo/tabLocation.html"><code>tabLocation</code></a></td><td>Locations of assets</td></tr>
+<tr><td><a href="tablo/tabLinked_Location.html"><code>tabLinked Location</code></a></td><td>Linked locations</td></tr>
+</tbody></table>
+<h2 id="m14">Projects and Timesheets</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabProject.html"><code>tabProject</code></a></td><td>Projects</td></tr>
+<tr><td><a href="tablo/tabProject_Type.html"><code>tabProject Type</code></a></td><td>Project types</td></tr>
+<tr><td><a href="tablo/tabProject_User.html"><code>tabProject User</code></a></td><td>Users of a project</td></tr>
+<tr><td><a href="tablo/tabProject_Update.html"><code>tabProject Update</code></a></td><td>Project progress updates</td></tr>
+<tr><td><a href="tablo/tabProject_Template.html"><code>tabProject Template</code></a></td><td>Project templates</td></tr>
+<tr><td><a href="tablo/tabProject_Template_Task.html"><code>tabProject Template Task</code></a></td><td>Tasks of a project template</td></tr>
+<tr><td><a href="tablo/tabTask.html"><code>tabTask</code></a></td><td>Tasks</td></tr>
+<tr><td><a href="tablo/tabTask_Type.html"><code>tabTask Type</code></a></td><td>Task types</td></tr>
+<tr><td><a href="tablo/tabTask_Depends_On.html"><code>tabTask Depends On</code></a></td><td>Tasks a task depends on</td></tr>
+<tr><td><a href="tablo/tabDependent_Task.html"><code>tabDependent Task</code></a></td><td>Tasks waiting on a task</td></tr>
+<tr><td><a href="tablo/tabTimesheet.html"><code>tabTimesheet</code></a></td><td>Time Sheet</td></tr>
+<tr><td><a href="tablo/tabTimesheet_Detail.html"><code>tabTimesheet Detail</code></a></td><td>Lines of a timesheet</td></tr>
+<tr><td><a href="tablo/tabActivity_Type.html"><code>tabActivity Type</code></a></td><td>Activity types</td></tr>
+<tr><td><a href="tablo/tabActivity_Cost.html"><code>tabActivity Cost</code></a></td><td>Activity cost by employee</td></tr>
+</tbody></table>
+<h2 id="m15">Support and Maintenance</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabIssue.html"><code>tabIssue</code></a></td><td>Support issues</td></tr>
+<tr><td><a href="tablo/tabIssue_Type.html"><code>tabIssue Type</code></a></td><td>Issue types</td></tr>
+<tr><td><a href="tablo/tabIssue_Priority.html"><code>tabIssue Priority</code></a></td><td>Issue priorities</td></tr>
+<tr><td><a href="tablo/tabService_Level_Agreement.html"><code>tabService Level Agreement</code></a></td><td>Service level agreements (SLA)</td></tr>
+<tr><td><a href="tablo/tabService_Level_Priority.html"><code>tabService Level Priority</code></a></td><td>Response and resolution times by priority</td></tr>
+<tr><td><a href="tablo/tabService_Day.html"><code>tabService Day</code></a></td><td>Support days and hours</td></tr>
+<tr><td><a href="tablo/tabPause_SLA_On_Status.html"><code>tabPause SLA On Status</code></a></td><td>Statuses that pause the SLA clock</td></tr>
+<tr><td><a href="tablo/tabSLA_Fulfilled_On_Status.html"><code>tabSLA Fulfilled On Status</code></a></td><td>Statuses on which the SLA is fulfilled</td></tr>
+<tr><td><a href="tablo/tabSupport_Search_Source.html"><code>tabSupport Search Source</code></a></td><td>Sources of the support search</td></tr>
+<tr><td><a href="tablo/tabWarranty_Claim.html"><code>tabWarranty Claim</code></a></td><td>Warranty claims</td></tr>
+<tr><td><a href="tablo/tabMaintenance_Schedule.html"><code>tabMaintenance Schedule</code></a></td><td>Customer maintenance schedule</td></tr>
+<tr><td><a href="tablo/tabMaintenance_Schedule_Item.html"><code>tabMaintenance Schedule Item</code></a></td><td>Items in a maintenance schedule</td></tr>
+<tr><td><a href="tablo/tabMaintenance_Schedule_Detail.html"><code>tabMaintenance Schedule Detail</code></a></td><td>Planned maintenance dates</td></tr>
+<tr><td><a href="tablo/tabMaintenance_Visit.html"><code>tabMaintenance Visit</code></a></td><td>Maintenance visit</td></tr>
+<tr><td><a href="tablo/tabMaintenance_Visit_Purpose.html"><code>tabMaintenance Visit Purpose</code></a></td><td>Work done during a visit</td></tr>
+<tr><td><a href="tablo/tabCommunication_Medium.html"><code>tabCommunication Medium</code></a></td><td>Support communication channels</td></tr>
+<tr><td><a href="tablo/tabCommunication_Medium_Timeslot.html"><code>tabCommunication Medium Timeslot</code></a></td><td>Working hours of a channel by day</td></tr>
+<tr><td><a href="tablo/tabVideo.html"><code>tabVideo</code></a></td><td>Video records</td></tr>
+</tbody></table>
+<h2 id="m16">Company and Employees</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabCompany.html"><code>tabCompany</code></a></td><td>Companies and their default accounts</td></tr>
+<tr><td><a href="tablo/tabBranch.html"><code>tabBranch</code></a></td><td>Branches</td></tr>
+<tr><td><a href="tablo/tabDepartment.html"><code>tabDepartment</code></a></td><td>Departments</td></tr>
+<tr><td><a href="tablo/tabDesignation.html"><code>tabDesignation</code></a></td><td>Designations</td></tr>
+<tr><td><a href="tablo/tabEmployee.html"><code>tabEmployee</code></a></td><td>Employees</td></tr>
+<tr><td><a href="tablo/tabEmployee_Education.html"><code>tabEmployee Education</code></a></td><td>Education of an employee</td></tr>
+<tr><td><a href="tablo/tabEmployee_External_Work_History.html"><code>tabEmployee External Work History</code></a></td><td>Previous work experience of an employee</td></tr>
+<tr><td><a href="tablo/tabEmployee_Internal_Work_History.html"><code>tabEmployee Internal Work History</code></a></td><td>Internal work history of an employee</td></tr>
+<tr><td><a href="tablo/tabEmployee_Group.html"><code>tabEmployee Group</code></a></td><td>Employee groups</td></tr>
+<tr><td><a href="tablo/tabEmployee_Group_Table.html"><code>tabEmployee Group Table</code></a></td><td>Members of an employee group</td></tr>
+<tr><td><a href="tablo/tabHoliday_List.html"><code>tabHoliday List</code></a></td><td>Holiday lists</td></tr>
+<tr><td><a href="tablo/tabHoliday.html"><code>tabHoliday</code></a></td><td>Days in a holiday list</td></tr>
+<tr><td><a href="tablo/tabEmail_Digest.html"><code>tabEmail Digest</code></a></td><td>Email digest settings</td></tr>
+<tr><td><a href="tablo/tabEmail_Digest_Recipient.html"><code>tabEmail Digest Recipient</code></a></td><td>Recipients of an email digest</td></tr>
+<tr><td><a href="tablo/tabWebsite_Item_Group.html"><code>tabWebsite Item Group</code></a></td><td>Item groups shown on the website</td></tr>
+<tr><td><a href="tablo/tabTransaction_Deletion_Record.html"><code>tabTransaction Deletion Record</code></a></td><td>Bulk deletion of company transactions</td></tr>
+<tr><td><a href="tablo/tabTransaction_Deletion_Record_Details.html"><code>tabTransaction Deletion Record Details</code></a></td><td>Deleted document types and counts</td></tr>
+<tr><td><a href="tablo/tabTransaction_Deletion_Record_Item.html"><code>tabTransaction Deletion Record Item</code></a></td><td>Document types excluded from deletion</td></tr>
+<tr><td><a href="tablo/tabTransaction_Deletion_Record_To_Delete.html"><code>tabTransaction Deletion Record To Delete</code></a></td><td>Document types to be deleted</td></tr>
+</tbody></table>
+<h2 id="m17">Addresses, Contacts and Communication</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabAddress.html"><code>tabAddress</code></a></td><td>Addresses</td></tr>
+<tr><td><a href="tablo/tabContact.html"><code>tabContact</code></a></td><td>Contacts</td></tr>
+<tr><td><a href="tablo/tabContact_Email.html"><code>tabContact Email</code></a></td><td>Email addresses of a contact</td></tr>
+<tr><td><a href="tablo/tabContact_Phone.html"><code>tabContact Phone</code></a></td><td>Phone numbers of a contact</td></tr>
+<tr><td><a href="tablo/tabDynamic_Link.html"><code>tabDynamic Link</code></a></td><td>Links addresses and contacts to parties and other records</td></tr>
+<tr><td><a href="tablo/tabGender.html"><code>tabGender</code></a></td><td>Genders</td></tr>
+<tr><td><a href="tablo/tabSalutation.html"><code>tabSalutation</code></a></td><td>Salutations</td></tr>
+<tr><td><a href="tablo/tabCountry.html"><code>tabCountry</code></a></td><td>Countries</td></tr>
+<tr><td><a href="tablo/tabLanguage.html"><code>tabLanguage</code></a></td><td>Languages</td></tr>
+<tr><td><a href="tablo/tabCommunication.html"><code>tabCommunication</code></a></td><td>Communications (email and others)</td></tr>
+<tr><td><a href="tablo/tabCommunication_Link.html"><code>tabCommunication Link</code></a></td><td>Records a communication is linked to</td></tr>
+<tr><td><a href="tablo/tabEmail_Queue.html"><code>tabEmail Queue</code></a></td><td>Queued and sent emails</td></tr>
+<tr><td><a href="tablo/tabEmail_Queue_Recipient.html"><code>tabEmail Queue Recipient</code></a></td><td>Recipients of an email</td></tr>
+<tr><td><a href="tablo/tabEmail_Template.html"><code>tabEmail Template</code></a></td><td>Email templates</td></tr>
+<tr><td><a href="tablo/tabEvent.html"><code>tabEvent</code></a></td><td>Calendar events</td></tr>
+<tr><td><a href="tablo/tabEvent_Participants.html"><code>tabEvent Participants</code></a></td><td>Participants of an event</td></tr>
+<tr><td><a href="tablo/tabToDo.html"><code>tabToDo</code></a></td><td>To-dos and assignments</td></tr>
+<tr><td><a href="tablo/tabNote.html"><code>tabNote</code></a></td><td>User notes</td></tr>
+<tr><td><a href="tablo/tabComment.html"><code>tabComment</code></a></td><td>Document comments and timeline entries</td></tr>
+<tr><td><a href="tablo/tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>Letter heads</td></tr>
+</tbody></table>
+<h2 id="m18">System, Permissions and Workflow</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/tabDocType.html"><code>tabDocType</code></a></td><td>DocType definitions (data dictionary)</td></tr>
+<tr><td><a href="tablo/tabModule_Def.html"><code>tabModule Def</code></a></td><td>Modules</td></tr>
+<tr><td><a href="tablo/tabUser.html"><code>tabUser</code></a></td><td>Users</td></tr>
+<tr><td><a href="tablo/tabRole.html"><code>tabRole</code></a></td><td>Roles</td></tr>
+<tr><td><a href="tablo/tabHas_Role.html"><code>tabHas Role</code></a></td><td>Roles assigned to users and other records</td></tr>
+<tr><td><a href="tablo/tabRole_Profile.html"><code>tabRole Profile</code></a></td><td>Role profiles</td></tr>
+<tr><td><a href="tablo/tabUser_Permission.html"><code>tabUser Permission</code></a></td><td>Record-level user restrictions</td></tr>
+<tr><td><a href="tablo/tabUser_Group.html"><code>tabUser Group</code></a></td><td>User groups</td></tr>
+<tr><td><a href="tablo/tabUser_Group_Member.html"><code>tabUser Group Member</code></a></td><td>Members of a user group</td></tr>
+<tr><td><a href="tablo/tabDocShare.html"><code>tabDocShare</code></a></td><td>Document shares</td></tr>
+<tr><td><a href="tablo/tabFile.html"><code>tabFile</code></a></td><td>File attachments</td></tr>
+<tr><td><a href="tablo/tabVersion.html"><code>tabVersion</code></a></td><td>Document change history</td></tr>
+<tr><td><a href="tablo/tabDeleted_Document.html"><code>tabDeleted Document</code></a></td><td>Copies of deleted documents</td></tr>
+<tr><td><a href="tablo/tabTag_Link.html"><code>tabTag Link</code></a></td><td>Tags on documents</td></tr>
+<tr><td><a href="tablo/tabWorkflow.html"><code>tabWorkflow</code></a></td><td>Workflow definitions</td></tr>
+<tr><td><a href="tablo/tabWorkflow_State.html"><code>tabWorkflow State</code></a></td><td>Workflow states</td></tr>
+<tr><td><a href="tablo/tabWorkflow_Document_State.html"><code>tabWorkflow Document State</code></a></td><td>Document states in a workflow</td></tr>
+<tr><td><a href="tablo/tabWorkflow_Transition.html"><code>tabWorkflow Transition</code></a></td><td>Workflow transitions and allowed roles</td></tr>
+<tr><td><a href="tablo/tabWorkflow_Action.html"><code>tabWorkflow Action</code></a></td><td>Workflow actions awaiting approval</td></tr>
+<tr><td><a href="tablo/tabAuto_Repeat.html"><code>tabAuto Repeat</code></a></td><td>Automatic repetition of documents</td></tr>
+<tr><td><a href="tablo/tabNotification_Log.html"><code>tabNotification Log</code></a></td><td>User notifications</td></tr>
+<tr><td><a href="tablo/tabScheduled_Job_Type.html"><code>tabScheduled Job Type</code></a></td><td>Scheduled job definitions</td></tr>
+<tr><td><a href="tablo/tabScheduled_Job_Log.html"><code>tabScheduled Job Log</code></a></td><td>Execution log of scheduled jobs</td></tr>
+<tr><td><a href="tablo/tabWebhook_Request_Log.html"><code>tabWebhook Request Log</code></a></td><td>Log of webhook requests</td></tr>
+<tr><td><a href="tablo/tabActivity_Log.html"><code>tabActivity Log</code></a></td><td>User logins and system activity</td></tr>
+<tr><td><a href="tablo/tabAccess_Log.html"><code>tabAccess Log</code></a></td><td>Log of exports and report access</td></tr>
+<tr><td><a href="tablo/tabError_Log.html"><code>tabError Log</code></a></td><td>Error log</td></tr>
+</tbody></table>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="./">Search tables and fields</a>, <a href="./tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="./../tablolar.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBisect Nodes tablosu: Muhasebe farkını tarih aralığını bölerek arama adımları | ERPNext</title>
+<meta name="description" content="ERPNext tabBisect Nodes tablosu: Muhasebe farkını tarih aralığını bölerek arama adımları. 10 alanın Türkçe açıklaması ve tipi: name, root, left_child, right_child, period_from_date, period_to_date.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBisect_Nodes.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBisect_Nodes.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBisect_Nodes.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBisect Nodes", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBisect_Nodes.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>tabBisect Nodes</code> tablosu</h1>
+<p>Muhasebe farkını tarih aralığını bölerek arama adımları. ERPNext veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>bigint</td></tr>
+<tr><td><code>root</code></td><td>Kök düğüm</td><td>varchar (140)</td></tr>
+<tr><td><code>left_child</code></td><td>Sol alt düğüm</td><td>varchar (140)</td></tr>
+<tr><td><code>right_child</code></td><td>Sağ alt düğüm</td><td>varchar (140)</td></tr>
+<tr><td><code>period_from_date</code></td><td>Dönem başı</td><td>datetime (6)</td></tr>
+<tr><td><code>period_to_date</code></td><td>Dönem sonu</td><td>datetime (6)</td></tr>
+<tr><td><code>difference</code></td><td>Fark</td><td>decimal (21,9)</td></tr>
+<tr><td><code>balance_sheet_summary</code></td><td>Bilanço özeti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>profit_loss_summary</code></td><td>Gelir tablosu özeti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>generated</code></td><td>Üretildi</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>root</code></td><td><a href="tabBisect_Nodes.html"><code>tabBisect Nodes</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>left_child</code></td><td><a href="tabBisect_Nodes.html"><code>tabBisect Nodes</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>right_child</code></td><td><a href="tabBisect_Nodes.html"><code>tabBisect Nodes</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#tabbisect-nodes">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabBisect_Nodes.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

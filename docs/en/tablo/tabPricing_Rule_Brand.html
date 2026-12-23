@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPricing Rule Brand table: Brands a pricing rule applies to | ERPNext</title>
+<meta name="description" content="ERPNext table tabPricing Rule Brand: Brands a pricing rule applies to. Descriptions and types of its 7 fields: name, parent, parenttype, parentfield, idx, brand.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPricing_Rule_Brand.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPricing_Rule_Brand.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPricing_Rule_Brand.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPricing Rule Brand", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPricing_Rule_Brand.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m4">Pricing and Discounts</a></nav>
+<h1><code>tabPricing Rule Brand</code> table</h1>
+<p>Brands a pricing rule applies to. Part of the Pricing and Discounts module in the ERPNext database.</p>
+<p class="not">Child table; it is linked to its parent document by the <code>parent</code> field.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Name of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Document type of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Name of the child table field on the parent</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>brand</code></td><td>Brand</td><td>varchar (140)</td></tr>
+<tr><td><code>uom</code></td><td>UOM</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabPricing_Rule.html"><code>tabPricing Rule</code></a></td><td>matches name, parenttype = &#x27;Pricing Rule&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabPromotional_Scheme.html"><code>tabPromotional Scheme</code></a></td><td>matches name, parenttype = &#x27;Promotional Scheme&#x27;</td></tr>
+<tr><td><code>brand</code></td><td><a href="tabBrand.html"><code>tabBrand</code></a></td><td>matches name</td></tr>
+<tr><td><code>uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabPricing_Rule.html"><code>tabPricing Rule</code></a>, <a href="tabPromotional_Scheme.html"><code>tabPromotional Scheme</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/05-fiyat-iskonto.md#tabpricing-rule-brand">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabPricing_Rule_Brand.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

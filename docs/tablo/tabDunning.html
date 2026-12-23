@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabDunning tablosu: Gecikmiş alacak ihtarı | ERPNext</title>
+<meta name="description" content="ERPNext tabDunning tablosu: Gecikmiş alacak ihtarı. 36 alanın Türkçe açıklaması ve tipi: name, docstatus, company, naming_series, customer_name, posting_date.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDunning.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDunning.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDunning.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabDunning", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDunning.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m1">Fatura ve Vergi</a></nav>
+<h1><code>tabDunning</code> tablosu</h1>
+<p>Gecikmiş alacak ihtarı. ERPNext veritabanında, Fatura ve Vergi modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>DUNN-.MM.-.YY.-</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_name</code></td><td>Müşteri adı</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Tarih</td><td>date</td></tr>
+<tr><td><code>dunning_type</code></td><td>İhtar türü</td><td>varchar (140)</td></tr>
+<tr><td><code>dunning_fee</code></td><td>İhtar masrafı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>language</code></td><td>Baskı dili</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head</code></td><td>Antet</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>body_text</code></td><td>Gövde metni</td><td>longtext</td></tr>
+<tr><td><code>closing_text</code></td><td>Kapanış metni</td><td>longtext</td></tr>
+<tr><td><code>posting_time</code></td><td>Kayıt saati</td><td>time (6)</td></tr>
+<tr><td><code>rate_of_interest</code></td><td>Yıllık faiz oranı (%)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>address_display</code></td><td>Adres</td><td>longtext</td></tr>
+<tr><td><code>contact_display</code></td><td>İlgili kişi</td><td>text</td></tr>
+<tr><td><code>contact_mobile</code></td><td>Cep numarası</td><td>text</td></tr>
+<tr><td><code>company_address_display</code></td><td>Şirket adresinin metni</td><td>longtext</td></tr>
+<tr><td><code>contact_email</code></td><td>İlgili kişinin e-postası</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Müşteri</td><td>varchar (140)</td></tr>
+<tr><td><code>grand_total</code></td><td>Genel toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Resolved</code> Çözüldü, <code>Unresolved</code> Çözülmedi, <code>Cancelled</code> İptal edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>superseded_by</code></td><td>Yerine geçen kayıt</td><td>varchar (140)</td></tr>
+<tr><td><code>income_account</code></td><td>Gelir hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>total_interest</code></td><td>Toplam faiz</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_outstanding</code></td><td>Toplam açık tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>customer_address</code></td><td>Müşteri adresi</td><td>varchar (140)</td></tr>
+<tr><td><code>contact_person</code></td><td>İlgili kişi (görünen ad)</td><td>varchar (140)</td></tr>
+<tr><td><code>dunning_amount</code></td><td>İhtar tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>spacer</code></td><td>Boşluk satırı</td><td>varchar (140)</td></tr>
+<tr><td><code>company_address</code></td><td>Şirket adresi</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_rate</code></td><td>Çevrim kuru</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_dunning_amount</code></td><td>İhtar tutarı (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>dunning_type</code></td><td><a href="tabDunning_Type.html"><code>tabDunning Type</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>language</code></td><td><a href="tabLanguage.html"><code>tabLanguage</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabDunning.html"><code>tabDunning</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>superseded_by</code></td><td><a href="tabDunning.html"><code>tabDunning</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>income_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>contact_person</code></td><td><a href="tabContact.html"><code>tabContact</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabOverdue_Payment.html"><code>tabOverdue Payment</code></a></td><td>parent ile eşleşir, parentfield = &#x27;overdue_payments&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabOverdue_Payment.html"><code>tabOverdue Payment</code></a>, <a href="tabPayment_Entry_Deduction.html"><code>tabPayment Entry Deduction</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/02-fatura-vergi.md#tabdunning">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabDunning.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

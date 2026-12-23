@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBank Guarantee table: Bank guarantees | ERPNext</title>
+<meta name="description" content="ERPNext table tabBank Guarantee: Bank guarantees. Descriptions and types of its 26 fields: name, docstatus, bg_type, reference_doctype, reference_docname, customer.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Guarantee.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Guarantee.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Guarantee.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBank Guarantee", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Guarantee.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m2">Payments and Banking</a></nav>
+<h1><code>tabBank Guarantee</code> table</h1>
+<p>Bank guarantees. Part of the Payments and Banking module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>ACC-BG-.YYYY.-.#####</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>bg_type</code></td><td>Bank Guarantee Type (<code>Receiving</code>, <code>Providing</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Reference Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_docname</code></td><td>Reference Document Name; document type is in <code>reference_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier</code></td><td>Supplier</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>amount</code></td><td>Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>start_date</code></td><td>Start Date</td><td>date</td></tr>
+<tr><td><code>validity</code></td><td>Validity in Days</td><td>int</td></tr>
+<tr><td><code>end_date</code></td><td>End Date</td><td>date</td></tr>
+<tr><td><code>bank</code></td><td>Bank</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account</code></td><td>Bank Account</td><td>varchar (140)</td></tr>
+<tr><td><code>account</code></td><td>Account</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account_no</code></td><td>Bank Account No</td><td>varchar (140)</td></tr>
+<tr><td><code>iban</code></td><td>IBAN</td><td>varchar (140)</td></tr>
+<tr><td><code>branch_code</code></td><td>Branch Code</td><td>varchar (140)</td></tr>
+<tr><td><code>swift_number</code></td><td>SWIFT number</td><td>varchar (140)</td></tr>
+<tr><td><code>more_information</code></td><td>Clauses and Conditions</td><td>longtext</td></tr>
+<tr><td><code>bank_guarantee_number</code></td><td>Bank Guarantee Number</td><td>varchar (140)</td></tr>
+<tr><td><code>name_of_beneficiary</code></td><td>Name of Beneficiary</td><td>varchar (140)</td></tr>
+<tr><td><code>margin_money</code></td><td>Margin Money</td><td>decimal (21,9)</td></tr>
+<tr><td><code>charges</code></td><td>Charges Incurred</td><td>decimal (21,9)</td></tr>
+<tr><td><code>fixed_deposit_number</code></td><td>Fixed Deposit Number</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>bank</code></td><td><a href="tabBank.html"><code>tabBank</code></a></td><td>matches name</td></tr>
+<tr><td><code>bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>matches name</td></tr>
+<tr><td><code>account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabBank_Guarantee.html"><code>tabBank Guarantee</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/03-odeme-banka.md#tabbank-guarantee">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabBank_Guarantee.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

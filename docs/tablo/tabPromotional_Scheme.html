@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPromotional Scheme tablosu: Promosyon şemaları | ERPNext</title>
+<meta name="description" content="ERPNext tabPromotional Scheme tablosu: Promosyon şemaları. 16 alanın Türkçe açıklaması ve tipi: name, apply_on, disable, mixed_conditions, is_cumulative, apply_rule_on_other.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPromotional_Scheme.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPromotional_Scheme.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPromotional_Scheme.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPromotional Scheme", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPromotional_Scheme.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m4">Fiyat ve İskonto</a></nav>
+<h1><code>tabPromotional Scheme</code> tablosu</h1>
+<p>Promosyon şemaları. ERPNext veritabanında, Fiyat ve İskonto modülünde yer alır.</p>
+<p class="not"><code>name</code> değerini kullanıcı yazar.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>apply_on</code></td><td>Uygulandığı alan (<code>Item Code</code> Stok kodu, <code>Item Group</code> Stok grubu, <code>Brand</code> Marka, <code>Transaction</code> İşlem)</td><td>varchar (140)</td></tr>
+<tr><td><code>disable</code></td><td>Devre dışı bırak</td><td>tinyint</td></tr>
+<tr><td><code>mixed_conditions</code></td><td>Karma koşullar</td><td>tinyint</td></tr>
+<tr><td><code>is_cumulative</code></td><td>Birikimli mi?</td><td>tinyint</td></tr>
+<tr><td><code>apply_rule_on_other</code></td><td>Kuralı başka alana uygula (<code>Item Code</code> Stok kodu, <code>Item Group</code> Stok grubu, <code>Brand</code> Marka)</td><td>varchar (140)</td></tr>
+<tr><td><code>other_item_code</code></td><td>Stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>other_item_group</code></td><td>Stok grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>other_brand</code></td><td>Marka</td><td>varchar (140)</td></tr>
+<tr><td><code>selling</code></td><td>Satış</td><td>tinyint</td></tr>
+<tr><td><code>buying</code></td><td>Alış</td><td>tinyint</td></tr>
+<tr><td><code>applicable_for</code></td><td>Geçerli olduğu taraf (<code>Customer</code> Müşteri, <code>Customer Group</code> Müşteri grubu, <code>Territory</code> Bölge, <code>Sales Partner</code> Satış ortağı, <code>Campaign</code> Kampanya, <code>Supplier</code> Tedarikçi, <code>Supplier Group</code> Tedarikçi grubu)</td><td>varchar (140)</td></tr>
+<tr><td><code>valid_from</code></td><td>Geçerlilik başlangıcı</td><td>date</td></tr>
+<tr><td><code>valid_upto</code></td><td>Geçerli olduğu son tarih</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>other_item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>other_item_group</code></td><td><a href="tabItem_Group.html"><code>tabItem Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>other_brand</code></td><td><a href="tabBrand.html"><code>tabBrand</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPricing_Rule_Item_Code.html"><code>tabPricing Rule Item Code</code></a></td><td>parent ile eşleşir, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPricing_Rule_Item_Group.html"><code>tabPricing Rule Item Group</code></a></td><td>parent ile eşleşir, parentfield = &#x27;item_groups&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPricing_Rule_Brand.html"><code>tabPricing Rule Brand</code></a></td><td>parent ile eşleşir, parentfield = &#x27;brands&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCustomer_Item.html"><code>tabCustomer Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;customer&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCustomer_Group_Item.html"><code>tabCustomer Group Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;customer_group&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTerritory_Item.html"><code>tabTerritory Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;territory&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSales_Partner_Item.html"><code>tabSales Partner Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;sales_partner&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCampaign_Item.html"><code>tabCampaign Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;campaign&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSupplier_Item.html"><code>tabSupplier Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;supplier&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSupplier_Group_Item.html"><code>tabSupplier Group Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;supplier_group&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPromotional_Scheme_Price_Discount.html"><code>tabPromotional Scheme Price Discount</code></a></td><td>parent ile eşleşir, parentfield = &#x27;price_discount_slabs&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPromotional_Scheme_Product_Discount.html"><code>tabPromotional Scheme Product Discount</code></a></td><td>parent ile eşleşir, parentfield = &#x27;product_discount_slabs&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabPricing_Rule.html"><code>tabPricing Rule</code></a>, <a href="tabPricing_Rule_Item_Code.html"><code>tabPricing Rule Item Code</code></a>, <a href="tabPricing_Rule_Item_Group.html"><code>tabPricing Rule Item Group</code></a>, <a href="tabPricing_Rule_Brand.html"><code>tabPricing Rule Brand</code></a>, <a href="tabPromotional_Scheme_Price_Discount.html"><code>tabPromotional Scheme Price Discount</code></a>, <a href="tabPromotional_Scheme_Product_Discount.html"><code>tabPromotional Scheme Product Discount</code></a>, <a href="tabCustomer_Item.html"><code>tabCustomer Item</code></a>, <a href="tabCustomer_Group_Item.html"><code>tabCustomer Group Item</code></a>, <a href="tabTerritory_Item.html"><code>tabTerritory Item</code></a>, <a href="tabSales_Partner_Item.html"><code>tabSales Partner Item</code></a>, <a href="tabCampaign_Item.html"><code>tabCampaign Item</code></a>, <a href="tabSupplier_Item.html"><code>tabSupplier Item</code></a>, <a href="tabSupplier_Group_Item.html"><code>tabSupplier Group Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/05-fiyat-iskonto.md#tabpromotional-scheme">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabPromotional_Scheme.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabEvent table: Calendar events | ERPNext</title>
+<meta name="description" content="ERPNext table tabEvent: Calendar events. Descriptions and types of its 33 fields: name, subject, event_category, event_type, send_reminder, repeat_this_event.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEvent.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabEvent.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEvent.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabEvent", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEvent.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m17">Addresses, Contacts and Communication</a></nav>
+<h1><code>tabEvent</code> table</h1>
+<p>Calendar events. Part of the Addresses, Contacts and Communication module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>EV.#####</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>text</td></tr>
+<tr><td><code>event_category</code></td><td>Event Category (<code>Event</code>, <code>Meeting</code>, <code>Call</code>, <code>Sent/Received Email</code>, <code>Other</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>event_type</code></td><td>Event Type (<code>Private</code>, <code>Public</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>send_reminder</code></td><td>Send an email reminder in the morning</td><td>tinyint</td></tr>
+<tr><td><code>repeat_this_event</code></td><td>Repeat this Event</td><td>tinyint</td></tr>
+<tr><td><code>starts_on</code></td><td>Starts on</td><td>datetime (6)</td></tr>
+<tr><td><code>ends_on</code></td><td>Ends on</td><td>datetime (6)</td></tr>
+<tr><td><code>all_day</code></td><td>All Day</td><td>tinyint</td></tr>
+<tr><td><code>repeat_on</code></td><td>Repeat On (<code>Daily</code>, <code>Weekly</code>, <code>Monthly</code>, <code>Quarterly</code>, <code>Half Yearly</code>, <code>Yearly</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>repeat_till</code></td><td>Repeat Till</td><td>date</td></tr>
+<tr><td><code>monday</code></td><td>Monday</td><td>tinyint</td></tr>
+<tr><td><code>tuesday</code></td><td>Tuesday</td><td>tinyint</td></tr>
+<tr><td><code>wednesday</code></td><td>Wednesday</td><td>tinyint</td></tr>
+<tr><td><code>thursday</code></td><td>Thursday</td><td>tinyint</td></tr>
+<tr><td><code>friday</code></td><td>Friday</td><td>tinyint</td></tr>
+<tr><td><code>saturday</code></td><td>Saturday</td><td>tinyint</td></tr>
+<tr><td><code>sunday</code></td><td>Sunday</td><td>tinyint</td></tr>
+<tr><td><code>color</code></td><td>Color</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>longtext</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Open</code>, <code>Completed</code>, <code>Closed</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>google_calendar_id</code></td><td>Google Calendar ID</td><td>varchar (140)</td></tr>
+<tr><td><code>google_calendar_event_id</code></td><td>Google Calendar Event ID</td><td>varchar (320)</td></tr>
+<tr><td><code>sync_with_google_calendar</code></td><td>Sync with Google Calendar</td><td>tinyint</td></tr>
+<tr><td><code>google_calendar</code></td><td>Google Calendar</td><td>varchar (140)</td></tr>
+<tr><td><code>pulled_from_google_calendar</code></td><td>Pulled from Google Calendar</td><td>tinyint</td></tr>
+<tr><td><code>sender</code></td><td>Sender</td><td>varchar (140)</td></tr>
+<tr><td><code>add_video_conferencing</code></td><td>Add Video Conferencing</td><td>tinyint</td></tr>
+<tr><td><code>google_meet_link</code></td><td>Google Meet Link</td><td>text</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Reference Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_docname</code></td><td>Reference Doc; document type is in <code>reference_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>location</code></td><td>Location</td><td>varchar (140)</td></tr>
+<tr><td><code>attending</code></td><td>Attending (<code>Yes</code>, <code>No</code>, <code>Maybe</code>)</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabEvent_Participants.html"><code>tabEvent Participants</code></a></td><td>matches parent, parentfield = &#x27;event_participants&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabDynamic_Link.html"><code>tabDynamic Link</code></a></td><td>matches parent, parentfield = &#x27;links&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabAppointment.html"><code>tabAppointment</code></a>, <a href="tabDynamic_Link.html"><code>tabDynamic Link</code></a>, <a href="tabEvent_Participants.html"><code>tabEvent Participants</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/18-adres-iletisim.md#tabevent">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabEvent.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

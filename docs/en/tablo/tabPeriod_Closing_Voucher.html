@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPeriod Closing Voucher table: Period (year-end) closing voucher | ERPNext</title>
+<meta name="description" content="ERPNext table tabPeriod Closing Voucher: Period (year-end) closing voucher. Descriptions and types of its 13 fields: name, docstatus, transaction_date, fiscal_year, amended_from, company.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPeriod_Closing_Voucher.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPeriod_Closing_Voucher.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPeriod_Closing_Voucher.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPeriod Closing Voucher", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPeriod_Closing_Voucher.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
+<h1><code>tabPeriod Closing Voucher</code> table</h1>
+<p>Period (year-end) closing voucher. Part of the General Ledger module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>ACC-PCV-.YYYY.-.#####</code></p>
+<p class="not">Fields not in version 15: <code>stock_value_difference</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>transaction_date</code></td><td>Transaction Date</td><td>date</td></tr>
+<tr><td><code>fiscal_year</code></td><td>Fiscal Year</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>closing_account_head</code></td><td>Closing Account Head</td><td>varchar (140)</td></tr>
+<tr><td><code>stock_value_difference</code></td><td>Accepted Stock Value Difference</td><td>decimal (21,9)</td></tr>
+<tr><td><code>remarks</code></td><td>Remarks</td><td>text</td></tr>
+<tr><td><code>gle_processing_status</code></td><td>GL Entry Processing Status (<code>In Progress</code>, <code>Completed</code>, <code>Failed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>error_message</code></td><td>Error Message</td><td>text</td></tr>
+<tr><td><code>period_end_date</code></td><td>Period End Date</td><td>date</td></tr>
+<tr><td><code>period_start_date</code></td><td>Period Start Date</td><td>date</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fiscal_year</code></td><td><a href="tabFiscal_Year.html"><code>tabFiscal Year</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPeriod_Closing_Voucher.html"><code>tabPeriod Closing Voucher</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>closing_account_head</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabAccount_Closing_Balance.html"><code>tabAccount Closing Balance</code></a>, <a href="tabProcess_Period_Closing_Voucher.html"><code>tabProcess Period Closing Voucher</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#tabperiod-closing-voucher">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabPeriod_Closing_Voucher.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

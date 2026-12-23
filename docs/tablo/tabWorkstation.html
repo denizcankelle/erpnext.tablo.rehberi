@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabWorkstation tablosu: İş istasyonları (makineler) | ERPNext</title>
+<meta name="description" content="ERPNext tabWorkstation tablosu: İş istasyonları (makineler). 14 alanın Türkçe açıklaması ve tipi: name, workstation_name, description, hour_rate, holiday_list, production_capacity.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabWorkstation.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabWorkstation.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabWorkstation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabWorkstation", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabWorkstation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim</a></nav>
+<h1><code>tabWorkstation</code> tablosu</h1>
+<p>İş istasyonları (makineler). ERPNext veritabanında, Üretim modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>workstation_name</code> alanından gelir.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>disabled</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>workstation_name</code></td><td>İş istasyonu adı</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>hour_rate</code></td><td>Net saat ücreti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>holiday_list</code></td><td>Tatil listesi</td><td>varchar (140)</td></tr>
+<tr><td><code>production_capacity</code></td><td>İş kapasitesi</td><td>int</td></tr>
+<tr><td><code>workstation_type</code></td><td>İş istasyonu türü</td><td>varchar (140)</td></tr>
+<tr><td><code>plant_floor</code></td><td>Üretim alanı</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Production</code> Üretimde, <code>Off</code> Kapalı, <code>Idle</code> Boşta, <code>Problem</code> Sorunlu, <code>Maintenance</code> Bakım, <code>Setup</code> Hazırlıkta)</td><td>varchar (140)</td></tr>
+<tr><td><code>on_status_image</code></td><td>Etkinlik durumu</td><td>text</td></tr>
+<tr><td><code>off_status_image</code></td><td>Pasiflik nedeni</td><td>text</td></tr>
+<tr><td><code>warehouse</code></td><td>Depo</td><td>varchar (140)</td></tr>
+<tr><td><code>total_working_hours</code></td><td>Toplam çalışma saati</td><td>decimal (21,9)</td></tr>
+<tr><td><code>disabled</code></td><td>Devre dışı</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>holiday_list</code></td><td><a href="tabHoliday_List.html"><code>tabHoliday List</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>workstation_type</code></td><td><a href="tabWorkstation_Type.html"><code>tabWorkstation Type</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>plant_floor</code></td><td><a href="tabPlant_Floor.html"><code>tabPlant Floor</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabWorkstation_Working_Hour.html"><code>tabWorkstation Working Hour</code></a></td><td>parent ile eşleşir, parentfield = &#x27;working_hours&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabWorkstation_Cost.html"><code>tabWorkstation Cost</code></a></td><td>parent ile eşleşir, parentfield = &#x27;workstation_costs&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabBOM_Operation.html"><code>tabBOM Operation</code></a>, <a href="tabBOM_Website_Operation.html"><code>tabBOM Website Operation</code></a>, <a href="tabOperation.html"><code>tabOperation</code></a>, <a href="tabWorkstation_Working_Hour.html"><code>tabWorkstation Working Hour</code></a>, <a href="tabWorkstation_Cost.html"><code>tabWorkstation Cost</code></a>, <a href="tabWork_Order_Operation.html"><code>tabWork Order Operation</code></a>, <a href="tabJob_Card.html"><code>tabJob Card</code></a>, <a href="tabDowntime_Entry.html"><code>tabDowntime Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/12-uretim.md#tabworkstation">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabWorkstation.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

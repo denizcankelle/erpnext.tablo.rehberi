@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPayment Request tablosu: Ödeme talebi | ERPNext</title>
+<meta name="description" content="ERPNext tabPayment Request tablosu: Ödeme talebi. 42 alanın Türkçe açıklaması ve tipi: name, docstatus, payment_request_type, transaction_date, naming_series, mode_of_payment.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Request.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Request.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPayment_Request.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPayment Request", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Request.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m2">Ödeme ve Banka</a></nav>
+<h1><code>tabPayment Request</code> tablosu</h1>
+<p>Ödeme talebi. ERPNext veritabanında, Ödeme ve Banka modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>ACC-PRQ-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>failed_reason</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>payment_request_type</code></td><td>Ödeme talebi türü (<code>Outward</code> Çıkış, <code>Inward</code> Giriş)</td><td>varchar (140)</td></tr>
+<tr><td><code>transaction_date</code></td><td>İşlem tarihi</td><td>date</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>mode_of_payment</code></td><td>Ödeme şekli</td><td>varchar (140)</td></tr>
+<tr><td><code>party_type</code></td><td>Cari türü</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Cari; belge türü <code>party_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Referans belge türü (DocType)</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Referans kaydın adı; belge türü <code>reference_doctype</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>grand_total</code></td><td>Tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_a_subscription</code></td><td>Abonelik mi?</td><td>tinyint</td></tr>
+<tr><td><code>currency</code></td><td>İşlem para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account</code></td><td>Banka hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>bank</code></td><td>Banka</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account_no</code></td><td>Banka hesabı numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>account</code></td><td>Hesap</td><td>varchar (140)</td></tr>
+<tr><td><code>iban</code></td><td>IBAN</td><td>varchar (140)</td></tr>
+<tr><td><code>branch_code</code></td><td>Şube kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>swift_number</code></td><td>SWIFT kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>print_format</code></td><td>Baskı biçimi</td><td>varchar (140)</td></tr>
+<tr><td><code>email_to</code></td><td>Bitiş</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Konu</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_gateway_account</code></td><td>Ödeme sağlayıcı hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Requested</code> İstendi, <code>Initiated</code> Başlatıldı, <code>Partially Paid</code> Kısmen ödendi, <code>Payment Ordered</code> Ödeme emri verildi, <code>Paid</code> Ödendi, <code>Failed</code> Başarısız, <code>Cancelled</code> İptal edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>make_sales_invoice</code></td><td>Satış faturası oluştur</td><td>tinyint</td></tr>
+<tr><td><code>message</code></td><td>Mesaj</td><td>text</td></tr>
+<tr><td><code>mute_email</code></td><td>E-postayı sustur</td><td>tinyint</td></tr>
+<tr><td><code>payment_url</code></td><td>Ödeme bağlantısı</td><td>varchar (500)</td></tr>
+<tr><td><code>payment_gateway</code></td><td>Ödeme sağlayıcısı</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_account</code></td><td>Ödeme hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_channel</code></td><td>Ödeme kanalı (<code>Email</code> E-posta, <code>Phone</code> Telefon, <code>Other</code> Diğer)</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_order</code></td><td>Ödeme emri</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>failed_reason</code></td><td>Arıza nedeni</td><td>varchar (140)</td></tr>
+<tr><td><code>outstanding_amount</code></td><td>Açık tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>party_account_currency</code></td><td>Cari hesabın para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>party_name</code></td><td>Cari adı</td><td>varchar (140)</td></tr>
+<tr><td><code>phone_number</code></td><td>Telefon numarası bilgisi</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>mode_of_payment</code></td><td><a href="tabMode_of_Payment.html"><code>tabMode of Payment</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>bank</code></td><td><a href="tabBank.html"><code>tabBank</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>payment_gateway_account</code></td><td><a href="tabPayment_Gateway_Account.html"><code>tabPayment Gateway Account</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>payment_order</code></td><td><a href="tabPayment_Order.html"><code>tabPayment Order</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPayment_Request.html"><code>tabPayment Request</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>party_account_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSubscription_Plan_Detail.html"><code>tabSubscription Plan Detail</code></a></td><td>parent ile eşleşir, parentfield = &#x27;subscription_plans&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPayment_Reference.html"><code>tabPayment Reference</code></a></td><td>parent ile eşleşir, parentfield = &#x27;payment_reference&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSubscription_Plan_Detail.html"><code>tabSubscription Plan Detail</code></a>, <a href="tabPayment_Entry_Reference.html"><code>tabPayment Entry Reference</code></a>, <a href="tabPayment_Reference.html"><code>tabPayment Reference</code></a>, <a href="tabPayment_Order_Reference.html"><code>tabPayment Order Reference</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/03-odeme-banka.md#tabpayment-request">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabPayment_Request.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

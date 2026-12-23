@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabLanguage tablosu: Diller | ERPNext</title>
+<meta name="description" content="ERPNext tabLanguage tablosu: Diller. 10 alanın Türkçe açıklaması ve tipi: name, language_code, language_name, flag, based_on, enabled.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLanguage.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLanguage.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabLanguage.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabLanguage", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLanguage.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m17">Adres, Kişi ve İletişim</a></nav>
+<h1><code>tabLanguage</code> tablosu</h1>
+<p>Diller. ERPNext veritabanında, Adres, Kişi ve İletişim modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>language_code</code> alanından gelir.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>date_format</code>, <code>time_format</code>, <code>number_format</code>, <code>first_day_of_the_week</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>language_code</code></td><td>Dil kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>language_name</code></td><td>Dil adı</td><td>varchar (140)</td></tr>
+<tr><td><code>flag</code></td><td>Bayrak</td><td>varchar (140)</td></tr>
+<tr><td><code>based_on</code></td><td>Esas alınan</td><td>varchar (140)</td></tr>
+<tr><td><code>enabled</code></td><td>Etkin</td><td>tinyint</td></tr>
+<tr><td><code>date_format</code></td><td>Tarih biçimi</td><td>varchar (140)</td></tr>
+<tr><td><code>time_format</code></td><td>Saat biçimi</td><td>varchar (140)</td></tr>
+<tr><td><code>number_format</code></td><td>Sayı biçimi</td><td>varchar (140)</td></tr>
+<tr><td><code>first_day_of_the_week</code></td><td>Haftanın ilk günü (<code>Sunday</code> Pazar, <code>Monday</code> Pazartesi, <code>Tuesday</code> Salı, <code>Wednesday</code> Çarşamba, <code>Thursday</code> Perşembe, <code>Friday</code> Cuma, <code>Saturday</code> Cumartesi)</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>based_on</code></td><td><a href="tabLanguage.html"><code>tabLanguage</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabDunning.html"><code>tabDunning</code></a>, <a href="tabDunning_Letter_Text.html"><code>tabDunning Letter Text</code></a>, <a href="tabCustomer.html"><code>tabCustomer</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabLead.html"><code>tabLead</code></a>, <a href="tabOpportunity.html"><code>tabOpportunity</code></a>, <a href="tabSupplier.html"><code>tabSupplier</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabUser.html"><code>tabUser</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/18-adres-iletisim.md#tablanguage">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabLanguage.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

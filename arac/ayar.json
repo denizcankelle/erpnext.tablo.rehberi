@@ -1,0 +1,14 @@
+{
+  "tur": "sap",
+  "program": "ERPNext",
+  "ad": "ERPNext Tablo Rehberi",
+  "ad_en": "ERPNext Table Guide",
+  "site": "https://denizcankelle.github.io/erpnext.tablo.rehberi/",
+  "depo": "https://github.com/denizcankelle/erpnext.tablo.rehberi",
+  "renk": [
+    "#1f5fa8",
+    "#8cbcf2"
+  ],
+  "uyari": "ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.",
+  "uyari_en": "Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd."
+}

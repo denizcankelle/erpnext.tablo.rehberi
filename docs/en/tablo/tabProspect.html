@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabProspect table: Prospects | ERPNext</title>
+<meta name="description" content="ERPNext table tabProspect: Prospects. Descriptions and types of its 12 fields: name, company_name, industry, market_segment, customer_group, territory.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProspect.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProspect.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProspect.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabProspect", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProspect.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m6">CRM</a></nav>
+<h1><code>tabProspect</code> table</h1>
+<p>Prospects. Part of the CRM module in the ERPNext database.</p>
+<p class="not"><code>name</code> is taken from the <code>company_name</code> field.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>company_name</code></td><td>Company Name</td><td>varchar (140)</td></tr>
+<tr><td><code>industry</code></td><td>Industry</td><td>varchar (140)</td></tr>
+<tr><td><code>market_segment</code></td><td>Market Segment</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_group</code></td><td>Customer Group</td><td>varchar (140)</td></tr>
+<tr><td><code>territory</code></td><td>Territory</td><td>varchar (140)</td></tr>
+<tr><td><code>no_of_employees</code></td><td>No of Employees</td><td>varchar (140)</td></tr>
+<tr><td><code>annual_revenue</code></td><td>Annual Revenue</td><td>decimal (21,9)</td></tr>
+<tr><td><code>fax</code></td><td>Fax</td><td>varchar (140)</td></tr>
+<tr><td><code>website</code></td><td>Website</td><td>varchar (140)</td></tr>
+<tr><td><code>prospect_owner</code></td><td>Prospect Owner</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>industry</code></td><td><a href="tabIndustry_Type.html"><code>tabIndustry Type</code></a></td><td>matches name</td></tr>
+<tr><td><code>market_segment</code></td><td><a href="tabMarket_Segment.html"><code>tabMarket Segment</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer_group</code></td><td><a href="tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>territory</code></td><td><a href="tabTerritory.html"><code>tabTerritory</code></a></td><td>matches name</td></tr>
+<tr><td><code>prospect_owner</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProspect_Opportunity.html"><code>tabProspect Opportunity</code></a></td><td>matches parent, parentfield = &#x27;opportunities&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProspect_Lead.html"><code>tabProspect Lead</code></a></td><td>matches parent, parentfield = &#x27;leads&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCRM_Note.html"><code>tabCRM Note</code></a></td><td>matches parent, parentfield = &#x27;notes&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabCustomer.html"><code>tabCustomer</code></a>, <a href="tabProspect_Lead.html"><code>tabProspect Lead</code></a>, <a href="tabProspect_Opportunity.html"><code>tabProspect Opportunity</code></a>, <a href="tabCRM_Note.html"><code>tabCRM Note</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/07-crm.md#tabprospect">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabProspect.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

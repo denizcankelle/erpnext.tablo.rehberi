@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabShare Transfer table: Issue, transfer and purchase of shares | ERPNext</title>
+<meta name="description" content="ERPNext table tabShare Transfer: Issue, transfer and purchase of shares. Descriptions and types of its 19 fields: name, docstatus, transfer_type, date, from_shareholder, from_folio_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabShare_Transfer.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabShare_Transfer.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabShare_Transfer.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabShare Transfer", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabShare_Transfer.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
+<h1><code>tabShare Transfer</code> table</h1>
+<p>Issue, transfer and purchase of shares. Part of the General Ledger module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>ACC-SHT-.YYYY.-.#####</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>transfer_type</code></td><td>Transfer Type (<code>Issue</code>, <code>Purchase</code>, <code>Transfer</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>date</code></td><td>Date</td><td>date</td></tr>
+<tr><td><code>from_shareholder</code></td><td>From Shareholder</td><td>varchar (140)</td></tr>
+<tr><td><code>from_folio_no</code></td><td>From Folio No</td><td>varchar (140)</td></tr>
+<tr><td><code>equity_or_liability_account</code></td><td>Equity/Liability Account</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_account</code></td><td>Asset Account</td><td>varchar (140)</td></tr>
+<tr><td><code>to_shareholder</code></td><td>To Shareholder</td><td>varchar (140)</td></tr>
+<tr><td><code>to_folio_no</code></td><td>To Folio No</td><td>varchar (140)</td></tr>
+<tr><td><code>share_type</code></td><td>Share Type</td><td>varchar (140)</td></tr>
+<tr><td><code>from_no</code></td><td>From No</td><td>int</td></tr>
+<tr><td><code>rate</code></td><td>Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>no_of_shares</code></td><td>No of Shares</td><td>int</td></tr>
+<tr><td><code>to_no</code></td><td>To No</td><td>int</td></tr>
+<tr><td><code>amount</code></td><td>Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>remarks</code></td><td>Remarks</td><td>longtext</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>from_shareholder</code></td><td><a href="tabShareholder.html"><code>tabShareholder</code></a></td><td>matches name</td></tr>
+<tr><td><code>equity_or_liability_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>asset_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>to_shareholder</code></td><td><a href="tabShareholder.html"><code>tabShareholder</code></a></td><td>matches name</td></tr>
+<tr><td><code>share_type</code></td><td><a href="tabShare_Type.html"><code>tabShare Type</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabShare_Transfer.html"><code>tabShare Transfer</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#tabshare-transfer">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabShare_Transfer.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

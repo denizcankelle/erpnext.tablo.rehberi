@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAppointment table: Customer appointments | ERPNext</title>
+<meta name="description" content="ERPNext table tabAppointment: Customer appointments. Descriptions and types of its 14 fields: name, customer_name, customer_phone_number, customer_skype, customer_details, scheduled_time.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAppointment.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAppointment.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAppointment.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAppointment", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAppointment.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m6">CRM</a></nav>
+<h1><code>tabAppointment</code> table</h1>
+<p>Customer appointments. Part of the CRM module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_name</code></td><td>Name</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_phone_number</code></td><td>Phone Number</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_skype</code></td><td>Skype ID</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_details</code></td><td>Details</td><td>longtext</td></tr>
+<tr><td><code>scheduled_time</code></td><td>Scheduled Time</td><td>datetime (6)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Open</code>, <code>Unverified</code>, <code>Closed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>calendar_event</code></td><td>Calendar Event</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_email</code></td><td>Email</td><td>varchar (140)</td></tr>
+<tr><td><code>appointment_with</code></td><td>Appointment With</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Party; document type is in <code>appointment_with</code></td><td>varchar (140)</td></tr>
+<tr><td><code>created_through_portal</code></td><td>Created through Portal</td><td>tinyint</td></tr>
+<tr><td><code>email_verified</code></td><td>Email Verified</td><td>tinyint</td></tr>
+<tr><td><code>verification_token</code></td><td>Verification Token</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>calendar_event</code></td><td><a href="tabEvent.html"><code>tabEvent</code></a></td><td>matches name</td></tr>
+<tr><td><code>appointment_with</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/07-crm.md#tabappointment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabAppointment.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

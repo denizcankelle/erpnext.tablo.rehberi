@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabRepost Item Valuation table: Reposting of item valuation | ERPNext</title>
+<meta name="description" content="ERPNext table tabRepost Item Valuation: Reposting of item valuation. Descriptions and types of its 29 fields: name, docstatus, item_code, warehouse, posting_date, posting_time.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabRepost_Item_Valuation.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabRepost_Item_Valuation.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabRepost_Item_Valuation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabRepost Item Valuation", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabRepost_Item_Valuation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m9">Stock Transactions and Warehouse</a></nav>
+<h1><code>tabRepost Item Valuation</code> table</h1>
+<p>Reposting of item valuation. Part of the Stock Transactions and Warehouse module in the ERPNext database.</p>
+<p class="not"><code>name</code> is random and has no meaning.</p>
+<p class="not">Fields not in version 15: <code>reposting_reference</code>, <code>repost_only_accounting_ledgers</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>item_code</code></td><td>Item Code</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Posting Date</td><td>date</td></tr>
+<tr><td><code>posting_time</code></td><td>Posting Time</td><td>time (6)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Queued</code>, <code>In Progress</code>, <code>Completed</code>, <code>Skipped</code>, <code>Failed</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>error_log</code></td><td>Error Log</td><td>longtext</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>voucher_type</code></td><td>Voucher Type</td><td>varchar (140)</td></tr>
+<tr><td><code>voucher_no</code></td><td>Voucher No; document type is in <code>voucher_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>based_on</code></td><td>Based On (<code>Transaction</code>, <code>Item and Warehouse</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>allow_negative_stock</code></td><td>Allow Negative Stock</td><td>tinyint</td></tr>
+<tr><td><code>via_landed_cost_voucher</code></td><td>Via Landed Cost Voucher</td><td>tinyint</td></tr>
+<tr><td><code>allow_zero_rate</code></td><td>Allow Zero Rate</td><td>tinyint</td></tr>
+<tr><td><code>items_to_be_repost</code></td><td>Items to Be Repost</td><td>longtext</td></tr>
+<tr><td><code>current_index</code></td><td>Current Index</td><td>int</td></tr>
+<tr><td><code>gl_reposting_index</code></td><td>GL reposting index</td><td>int</td></tr>
+<tr><td><code>total_reposting_count</code></td><td>No of Items to Repost</td><td>int</td></tr>
+<tr><td><code>recreate_stock_ledgers</code></td><td>Recreate Stock Ledgers</td><td>tinyint</td></tr>
+<tr><td><code>reposting_reference</code></td><td>Reposting Reference</td><td>varchar (140)</td></tr>
+<tr><td><code>repost_only_accounting_ledgers</code></td><td>Repost Only Accounting Ledgers</td><td>tinyint</td></tr>
+<tr><td><code>total_vouchers</code></td><td>Total Ledgers</td><td>int</td></tr>
+<tr><td><code>vouchers_posted</code></td><td>Ledgers Posted</td><td>int</td></tr>
+<tr><td><code>reposting_data_file</code></td><td>Reposting Data File</td><td>text</td></tr>
+<tr><td><code>recalculate_valuation_rate</code></td><td>Recalculate Valuation Rate</td><td>tinyint</td></tr>
+<tr><td><code>skip_unchanged_entries</code></td><td>Skip Unchanged Entries</td><td>tinyint</td></tr>
+<tr><td><code>created_by_scheduler</code></td><td>Created by Scheduler</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabRepost_Item_Valuation.html"><code>tabRepost Item Valuation</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>voucher_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/10-stok-hareket.md#tabrepost-item-valuation">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabRepost_Item_Valuation.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

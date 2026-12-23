@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSubcontracting BOM table: Mapping of finished goods to service items | ERPNext</title>
+<meta name="description" content="ERPNext table tabSubcontracting BOM: Mapping of finished goods to service items. Descriptions and types of its 10 fields: name, is_active, finished_good, finished_good_qty, finished_good_bom, service_item.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSubcontracting_BOM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubcontracting_BOM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSubcontracting_BOM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSubcontracting BOM", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSubcontracting_BOM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m12">Subcontracting</a></nav>
+<h1><code>tabSubcontracting BOM</code> table</h1>
+<p>Mapping of finished goods to service items. Part of the Subcontracting module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>is_active</code></td><td>Is Active</td><td>tinyint</td></tr>
+<tr><td><code>finished_good</code></td><td>Finished Good</td><td>varchar (140)</td></tr>
+<tr><td><code>finished_good_qty</code></td><td>Finished Good Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>finished_good_bom</code></td><td>Finished Good BOM</td><td>varchar (140)</td></tr>
+<tr><td><code>service_item</code></td><td>Service Item</td><td>varchar (140)</td></tr>
+<tr><td><code>service_item_qty</code></td><td>Service Item Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>service_item_uom</code></td><td>Service Item UOM</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_factor</code></td><td>Conversion Factor</td><td>decimal (21,9)</td></tr>
+<tr><td><code>finished_good_uom</code></td><td>Finished Good UOM</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>finished_good</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>finished_good_bom</code></td><td><a href="tabBOM.html"><code>tabBOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>service_item</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>service_item_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>finished_good_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/13-fason.md#tabsubcontracting-bom">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabSubcontracting_BOM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

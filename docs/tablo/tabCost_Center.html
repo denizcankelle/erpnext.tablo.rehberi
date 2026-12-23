@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabCost Center tablosu: Masraf merkezleri | ERPNext</title>
+<meta name="description" content="ERPNext tabCost Center tablosu: Masraf merkezleri. 10 alanın Türkçe açıklaması ve tipi: name, cost_center_name, cost_center_number, parent_cost_center, company, is_group.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCost_Center.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCost_Center.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCost_Center.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabCost Center", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCost_Center.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>tabCost Center</code> tablosu</h1>
+<p>Masraf merkezleri. ERPNext veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center_name</code></td><td>Masraf merkezi adı</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center_number</code></td><td>Masraf merkezi numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>parent_cost_center</code></td><td>Üst masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>is_group</code></td><td>Üst (grup) kayıt mı?</td><td>tinyint</td></tr>
+<tr><td><code>lft</code></td><td>Ağaçtaki sol sıra değeri</td><td>int</td></tr>
+<tr><td><code>rgt</code></td><td>Ağaçtaki sağ sıra değeri</td><td>int</td></tr>
+<tr><td><code>old_parent</code></td><td>Önceki üst kayıt (sistem)</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Devre dışı</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>parent_cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>old_parent</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabGL_Entry.html"><code>tabGL Entry</code></a>, <a href="tabJournal_Entry_Account.html"><code>tabJournal Entry Account</code></a>, <a href="tabJournal_Entry_Template_Account.html"><code>tabJournal Entry Template Account</code></a>, <a href="tabPayment_Ledger_Entry.html"><code>tabPayment Ledger Entry</code></a>, <a href="tabAccount_Closing_Balance.html"><code>tabAccount Closing Balance</code></a>, <a href="tabCost_Center_Allocation.html"><code>tabCost Center Allocation</code></a>, <a href="tabCost_Center_Allocation_Percentage.html"><code>tabCost Center Allocation Percentage</code></a>, <a href="tabBudget.html"><code>tabBudget</code></a>, <a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabSales_Invoice_Item.html"><code>tabSales Invoice Item</code></a>, <a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a>, <a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabSales_Taxes_and_Charges.html"><code>tabSales Taxes and Charges</code></a>, <a href="tabPurchase_Taxes_and_Charges.html"><code>tabPurchase Taxes and Charges</code></a>, <a href="tabAdvance_Taxes_and_Charges.html"><code>tabAdvance Taxes and Charges</code></a>, <a href="tabOpening_Invoice_Creation_Tool_Item.html"><code>tabOpening Invoice Creation Tool Item</code></a>, <a href="tabDunning.html"><code>tabDunning</code></a>, <a href="tabDunning_Type.html"><code>tabDunning Type</code></a>, <a href="tabPSOA_Cost_Center.html"><code>tabPSOA Cost Center</code></a>, <a href="tabSubscription.html"><code>tabSubscription</code></a>, <a href="tabSubscription_Plan.html"><code>tabSubscription Plan</code></a>, <a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a>, <a href="tabPayment_Entry_Deduction.html"><code>tabPayment Entry Deduction</code></a>, <a href="tabPayment_Request.html"><code>tabPayment Request</code></a>, <a href="tabProcess_Payment_Reconciliation.html"><code>tabProcess Payment Reconciliation</code></a>, <a href="tabPOS_Profile.html"><code>tabPOS Profile</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPOS_Invoice_Item.html"><code>tabPOS Invoice Item</code></a>, <a href="tabLoyalty_Program.html"><code>tabLoyalty Program</code></a>, <a href="tabShipping_Rule.html"><code>tabShipping Rule</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabSales_Order_Item.html"><code>tabSales Order Item</code></a>, <a href="tabRequest_for_Quotation_Item.html"><code>tabRequest for Quotation Item</code></a>, <a href="tabSupplier_Quotation.html"><code>tabSupplier Quotation</code></a>, <a href="tabSupplier_Quotation_Item.html"><code>tabSupplier Quotation Item</code></a>, <a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a>, <a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabItem_Default.html"><code>tabItem Default</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a>, <a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabDelivery_Note_Item.html"><code>tabDelivery Note Item</code></a>, <a href="tabStock_Reconciliation.html"><code>tabStock Reconciliation</code></a>, <a href="tabLanded_Cost_Item.html"><code>tabLanded Cost Item</code></a>, <a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a>, <a href="tabSubcontracting_Order.html"><code>tabSubcontracting Order</code></a>, <a href="tabSubcontracting_Order_Item.html"><code>tabSubcontracting Order Item</code></a>, <a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a>, <a href="tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a>, <a href="tabSubcontracting_Receipt_Supplied_Item.html"><code>tabSubcontracting Receipt Supplied Item</code></a>, <a href="tabAsset.html"><code>tabAsset</code></a>, <a href="tabAsset_Value_Adjustment.html"><code>tabAsset Value Adjustment</code></a>, <a href="tabAsset_Capitalization.html"><code>tabAsset Capitalization</code></a>, <a href="tabAsset_Capitalization_Asset_Item.html"><code>tabAsset Capitalization Asset Item</code></a>, <a href="tabAsset_Capitalization_Service_Item.html"><code>tabAsset Capitalization Service Item</code></a>, <a href="tabAsset_Capitalization_Stock_Item.html"><code>tabAsset Capitalization Stock Item</code></a>, <a href="tabAsset_Repair.html"><code>tabAsset Repair</code></a>, <a href="tabProject.html"><code>tabProject</code></a>, <a href="tabCompany.html"><code>tabCompany</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#tabcost-center">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabCost_Center.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabItem Price table: Item prices | ERPNext</title>
+<meta name="description" content="ERPNext table tabItem Price: Item prices. Descriptions and types of its 20 fields: name, item_code, uom, packing_unit, item_name, brand.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabItem_Price.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabItem_Price.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabItem_Price.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabItem Price", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabItem_Price.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m4">Pricing and Discounts</a></nav>
+<h1><code>tabItem Price</code> table</h1>
+<p>Item prices. Part of the Pricing and Discounts module in the ERPNext database.</p>
+<p class="not"><code>name</code> is random and has no meaning.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>item_code</code></td><td>Item Code</td><td>varchar (140)</td></tr>
+<tr><td><code>uom</code></td><td>UOM</td><td>varchar (140)</td></tr>
+<tr><td><code>packing_unit</code></td><td>Packing Unit</td><td>int</td></tr>
+<tr><td><code>item_name</code></td><td>Item Name</td><td>varchar (140)</td></tr>
+<tr><td><code>brand</code></td><td>Brand</td><td>varchar (140)</td></tr>
+<tr><td><code>item_description</code></td><td>Item Description</td><td>longtext</td></tr>
+<tr><td><code>price_list</code></td><td>Price List</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier</code></td><td>Supplier</td><td>varchar (140)</td></tr>
+<tr><td><code>buying</code></td><td>Buying</td><td>tinyint</td></tr>
+<tr><td><code>selling</code></td><td>Selling</td><td>tinyint</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>price_list_rate</code></td><td>Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>valid_from</code></td><td>Valid From</td><td>date</td></tr>
+<tr><td><code>lead_time_days</code></td><td>Lead Time in days</td><td>int</td></tr>
+<tr><td><code>valid_upto</code></td><td>Valid Up To</td><td>date</td></tr>
+<tr><td><code>note</code></td><td>Note</td><td>text</td></tr>
+<tr><td><code>reference</code></td><td>Reference</td><td>varchar (140)</td></tr>
+<tr><td><code>batch_no</code></td><td>Batch No</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>brand</code></td><td><a href="tabBrand.html"><code>tabBrand</code></a></td><td>matches name</td></tr>
+<tr><td><code>price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>batch_no</code></td><td><a href="tabBatch.html"><code>tabBatch</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/05-fiyat-iskonto.md#tabitem-price">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabItem_Price.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

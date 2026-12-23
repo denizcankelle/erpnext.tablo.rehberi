@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabCustomer Group table: Customer groups | ERPNext</title>
+<meta name="description" content="ERPNext table tabCustomer Group: Customer groups. Descriptions and types of its 9 fields: name, customer_group_name, parent_customer_group, is_group, default_price_list, payment_terms.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCustomer_Group.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCustomer_Group.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCustomer_Group.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabCustomer Group", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCustomer_Group.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m5">Selling</a></nav>
+<h1><code>tabCustomer Group</code> table</h1>
+<p>Customer groups. Part of the Selling module in the ERPNext database.</p>
+<p class="not"><code>name</code> is taken from the <code>customer_group_name</code> field.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_group_name</code></td><td>Customer Group Name</td><td>varchar (140)</td></tr>
+<tr><td><code>parent_customer_group</code></td><td>Parent Customer Group</td><td>varchar (140)</td></tr>
+<tr><td><code>is_group</code></td><td>Is Group</td><td>tinyint</td></tr>
+<tr><td><code>default_price_list</code></td><td>Default Price List</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_terms</code></td><td>Default Payment Terms Template</td><td>varchar (140)</td></tr>
+<tr><td><code>lft</code></td><td>Left value in the tree</td><td>int</td></tr>
+<tr><td><code>rgt</code></td><td>Right value in the tree</td><td>int</td></tr>
+<tr><td><code>old_parent</code></td><td>Previous parent (system)</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>parent_customer_group</code></td><td><a href="tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>default_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>matches name</td></tr>
+<tr><td><code>payment_terms</code></td><td><a href="tabPayment_Terms_Template.html"><code>tabPayment Terms Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>old_parent</code></td><td><a href="tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabParty_Account.html"><code>tabParty Account</code></a></td><td>matches parent, parentfield = &#x27;accounts&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCustomer_Credit_Limit.html"><code>tabCustomer Credit Limit</code></a></td><td>matches parent, parentfield = &#x27;credit_limits&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabTax_Rule.html"><code>tabTax Rule</code></a>, <a href="tabParty_Account.html"><code>tabParty Account</code></a>, <a href="tabPOS_Customer_Group.html"><code>tabPOS Customer Group</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPOS_Invoice_Merge_Log.html"><code>tabPOS Invoice Merge Log</code></a>, <a href="tabLoyalty_Program.html"><code>tabLoyalty Program</code></a>, <a href="tabPricing_Rule.html"><code>tabPricing Rule</code></a>, <a href="tabCustomer_Group_Item.html"><code>tabCustomer Group Item</code></a>, <a href="tabCustomer.html"><code>tabCustomer</code></a>, <a href="tabCustomer_Credit_Limit.html"><code>tabCustomer Credit Limit</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabInstallation_Note.html"><code>tabInstallation Note</code></a>, <a href="tabProspect.html"><code>tabProspect</code></a>, <a href="tabOpportunity.html"><code>tabOpportunity</code></a>, <a href="tabItem_Customer_Detail.html"><code>tabItem Customer Detail</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabWarranty_Claim.html"><code>tabWarranty Claim</code></a>, <a href="tabMaintenance_Schedule.html"><code>tabMaintenance Schedule</code></a>, <a href="tabMaintenance_Visit.html"><code>tabMaintenance Visit</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/06-satis.md#tabcustomer-group">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabCustomer_Group.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

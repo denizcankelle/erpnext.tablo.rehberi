@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPOS Profile table: POS profiles | ERPNext</title>
+<meta name="description" content="ERPNext table tabPOS Profile: POS profiles. Descriptions and types of its 40 fields: name, disabled, customer, company, country, company_address.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Profile.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPOS_Profile.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Profile.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPOS Profile", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Profile.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m3">Point of Sale</a></nav>
+<h1><code>tabPOS Profile</code> table</h1>
+<p>POS profiles. Part of the Point of Sale module in the ERPNext database.</p>
+<p class="not">The user types the <code>name</code> value.</p>
+<p class="not">Fields not in version 15: <code>update_stock</code>, <code>utm_campaign</code>, <code>utm_source</code>, <code>utm_medium</code>, <code>set_grand_total_to_default_mop</code>, <code>action_on_new_invoice</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Disabled</td><td>tinyint</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>country</code></td><td>Country</td><td>varchar (140)</td></tr>
+<tr><td><code>company_address</code></td><td>Company Address</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head</code></td><td>Letter Head</td><td>varchar (140)</td></tr>
+<tr><td><code>tc_name</code></td><td>Terms and Conditions</td><td>varchar (140)</td></tr>
+<tr><td><code>select_print_heading</code></td><td>Print Heading</td><td>varchar (140)</td></tr>
+<tr><td><code>selling_price_list</code></td><td>Price List</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>write_off_account</code></td><td>Write Off Account</td><td>varchar (140)</td></tr>
+<tr><td><code>write_off_cost_center</code></td><td>Write Off Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>account_for_change_amount</code></td><td>Account for Change Amount</td><td>varchar (140)</td></tr>
+<tr><td><code>income_account</code></td><td>Income Account</td><td>varchar (140)</td></tr>
+<tr><td><code>expense_account</code></td><td>Expense Account</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>taxes_and_charges</code></td><td>Taxes and Charges</td><td>varchar (140)</td></tr>
+<tr><td><code>apply_discount_on</code></td><td>Apply Discount On (<code>Grand Total</code>, <code>Net Total</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_category</code></td><td>Tax Category</td><td>varchar (140)</td></tr>
+<tr><td><code>print_format</code></td><td>Print Format</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>ignore_pricing_rule</code></td><td>Ignore Pricing Rule</td><td>tinyint</td></tr>
+<tr><td><code>update_stock</code></td><td>Update Stock</td><td>tinyint</td></tr>
+<tr><td><code>hide_unavailable_items</code></td><td>Hide Unavailable Items</td><td>tinyint</td></tr>
+<tr><td><code>hide_images</code></td><td>Hide Images</td><td>tinyint</td></tr>
+<tr><td><code>auto_add_item_to_cart</code></td><td>Automatically Add Filtered Item To Cart</td><td>tinyint</td></tr>
+<tr><td><code>allow_rate_change</code></td><td>Allow User to Edit Rate</td><td>tinyint</td></tr>
+<tr><td><code>allow_discount_change</code></td><td>Allow User to Edit Discount</td><td>tinyint</td></tr>
+<tr><td><code>validate_stock_on_save</code></td><td>Validate Stock on Save</td><td>tinyint</td></tr>
+<tr><td><code>write_off_limit</code></td><td>Write Off Limit</td><td>decimal (21,9)</td></tr>
+<tr><td><code>disable_rounded_total</code></td><td>Disable Rounded Total</td><td>tinyint</td></tr>
+<tr><td><code>utm_campaign</code></td><td>Campaign</td><td>varchar (140)</td></tr>
+<tr><td><code>utm_source</code></td><td>Source</td><td>varchar (140)</td></tr>
+<tr><td><code>utm_medium</code></td><td>Medium</td><td>varchar (140)</td></tr>
+<tr><td><code>print_receipt_on_order_complete</code></td><td>Print Receipt on Order Complete</td><td>tinyint</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>set_grand_total_to_default_mop</code></td><td>Set Grand Total to Default Payment Method</td><td>tinyint</td></tr>
+<tr><td><code>action_on_new_invoice</code></td><td>Action on New Invoice (<code>Always Ask</code>, <code>Save Changes and Load New Invoice</code>, <code>Discard Changes and Load New Invoice</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>allow_partial_payment</code></td><td>Allow Partial Payment</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>company_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>matches name</td></tr>
+<tr><td><code>tc_name</code></td><td><a href="tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>matches name</td></tr>
+<tr><td><code>selling_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>write_off_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>write_off_cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>account_for_change_amount</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>income_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>expense_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>taxes_and_charges</code></td><td><a href="tabSales_Taxes_and_Charges_Template.html"><code>tabSales Taxes and Charges Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>tax_category</code></td><td><a href="tabTax_Category.html"><code>tabTax Category</code></a></td><td>matches name</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Profile_User.html"><code>tabPOS Profile User</code></a></td><td>matches parent, parentfield = &#x27;applicable_for_users&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Payment_Method.html"><code>tabPOS Payment Method</code></a></td><td>matches parent, parentfield = &#x27;payments&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Item_Group.html"><code>tabPOS Item Group</code></a></td><td>matches parent, parentfield = &#x27;item_groups&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Customer_Group.html"><code>tabPOS Customer Group</code></a></td><td>matches parent, parentfield = &#x27;customer_groups&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPOS_Profile_User.html"><code>tabPOS Profile User</code></a>, <a href="tabPOS_Payment_Method.html"><code>tabPOS Payment Method</code></a>, <a href="tabPOS_Item_Group.html"><code>tabPOS Item Group</code></a>, <a href="tabPOS_Customer_Group.html"><code>tabPOS Customer Group</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPOS_Opening_Entry.html"><code>tabPOS Opening Entry</code></a>, <a href="tabPOS_Closing_Entry.html"><code>tabPOS Closing Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/04-perakende.md#tabpos-profile">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabPOS_Profile.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

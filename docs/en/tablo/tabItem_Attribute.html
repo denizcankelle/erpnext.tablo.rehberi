@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabItem Attribute table: Variant attributes (colour, size) | ERPNext</title>
+<meta name="description" content="ERPNext table tabItem Attribute: Variant attributes (colour, size). Descriptions and types of its 7 fields: name, attribute_name, numeric_values, from_range, increment, to_range.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabItem_Attribute.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabItem_Attribute.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabItem_Attribute.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabItem Attribute", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabItem_Attribute.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m8">Item Master</a></nav>
+<h1><code>tabItem Attribute</code> table</h1>
+<p>Variant attributes (colour, size). Part of the Item Master module in the ERPNext database.</p>
+<p class="not"><code>name</code> is taken from the <code>attribute_name</code> field.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>attribute_name</code></td><td>Attribute Name</td><td>varchar (140)</td></tr>
+<tr><td><code>numeric_values</code></td><td>Numeric Values</td><td>tinyint</td></tr>
+<tr><td><code>from_range</code></td><td>From Range</td><td>decimal (21,9)</td></tr>
+<tr><td><code>increment</code></td><td>Increment</td><td>decimal (21,9)</td></tr>
+<tr><td><code>to_range</code></td><td>To Range</td><td>decimal (21,9)</td></tr>
+<tr><td><code>disabled</code></td><td>Disabled</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td><a href="tabItem_Attribute_Value.html"><code>tabItem Attribute Value</code></a></td><td>matches parent, parentfield = &#x27;item_attribute_values&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabItem_Attribute_Value.html"><code>tabItem Attribute Value</code></a>, <a href="tabItem_Variant.html"><code>tabItem Variant</code></a>, <a href="tabItem_Variant_Attribute.html"><code>tabItem Variant Attribute</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/09-stok-tanim.md#tabitem-attribute">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabItem_Attribute.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabNotification Log table: User notifications | ERPNext</title>
+<meta name="description" content="ERPNext table tabNotification Log: User notifications. Descriptions and types of its 17 fields: name, type, title, description, document_type, document_name.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabNotification_Log.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabNotification_Log.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabNotification_Log.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabNotification Log", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabNotification_Log.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m18">System, Permissions and Workflow</a></nav>
+<h1><code>tabNotification Log</code> table</h1>
+<p>User notifications. Part of the System, Permissions and Workflow module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>type</code></td><td>Type</td><td>varchar (140)</td></tr>
+<tr><td><code>title</code></td><td>Title</td><td>text</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>longtext</td></tr>
+<tr><td><code>document_type</code></td><td>Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>document_name</code></td><td>Document Name</td><td>varchar (140)</td></tr>
+<tr><td><code>source_doctype</code></td><td>Source Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>source_name</code></td><td>Source Document Name; document type is in <code>source_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>app</code></td><td>App</td><td>varchar (140)</td></tr>
+<tr><td><code>link</code></td><td>Link</td><td>text</td></tr>
+<tr><td><code>for_user</code></td><td>For User</td><td>varchar (140)</td></tr>
+<tr><td><code>from_user</code></td><td>From User</td><td>varchar (140)</td></tr>
+<tr><td><code>read</code></td><td>Read</td><td>tinyint</td></tr>
+<tr><td><code>attached_file</code></td><td>Attached File</td><td>longtext</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>text</td></tr>
+<tr><td><code>email_content</code></td><td>Message</td><td>longtext</td></tr>
+<tr><td><code>email_header</code></td><td>Email Header</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>document_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>source_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>for_user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>from_user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/19-sistem.md#tabnotification-log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabNotification_Log.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

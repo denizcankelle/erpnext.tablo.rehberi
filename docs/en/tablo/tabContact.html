@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabContact table: Contacts | ERPNext</title>
+<meta name="description" content="ERPNext table tabContact: Contacts. Descriptions and types of its 23 fields: name, first_name, last_name, email_id, user, status.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabContact.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabContact.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabContact.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabContact", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabContact.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m17">Addresses, Contacts and Communication</a></nav>
+<h1><code>tabContact</code> table</h1>
+<p>Contacts. Part of the Addresses, Contacts and Communication module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>first_name</code></td><td>First Name</td><td>varchar (140)</td></tr>
+<tr><td><code>last_name</code></td><td>Last Name</td><td>varchar (140)</td></tr>
+<tr><td><code>email_id</code></td><td>Email Address</td><td>varchar (140)</td></tr>
+<tr><td><code>user</code></td><td>User ID</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Passive</code>, <code>Open</code>, <code>Replied</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>salutation</code></td><td>Salutation</td><td>varchar (140)</td></tr>
+<tr><td><code>gender</code></td><td>Gender</td><td>varchar (140)</td></tr>
+<tr><td><code>phone</code></td><td>Phone</td><td>varchar (140)</td></tr>
+<tr><td><code>image</code></td><td>Image</td><td>text</td></tr>
+<tr><td><code>is_primary_contact</code></td><td>Is Primary Contact</td><td>tinyint</td></tr>
+<tr><td><code>department</code></td><td>Department</td><td>varchar (140)</td></tr>
+<tr><td><code>designation</code></td><td>Designation</td><td>varchar (140)</td></tr>
+<tr><td><code>unsubscribed</code></td><td>Unsubscribed</td><td>tinyint</td></tr>
+<tr><td><code>middle_name</code></td><td>Middle Name</td><td>varchar (140)</td></tr>
+<tr><td><code>address</code></td><td>Address</td><td>varchar (140)</td></tr>
+<tr><td><code>mobile_no</code></td><td>Mobile No</td><td>varchar (140)</td></tr>
+<tr><td><code>pulled_from_google_contacts</code></td><td>Pulled from Google Contacts</td><td>tinyint</td></tr>
+<tr><td><code>sync_with_google_contacts</code></td><td>Sync with Google Contacts</td><td>tinyint</td></tr>
+<tr><td><code>google_contacts</code></td><td>Google Contacts</td><td>varchar (140)</td></tr>
+<tr><td><code>google_contacts_id</code></td><td>Google Contacts Id</td><td>varchar (140)</td></tr>
+<tr><td><code>company_name</code></td><td>Company Name</td><td>varchar (140)</td></tr>
+<tr><td><code>full_name</code></td><td>Full Name</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>salutation</code></td><td><a href="tabSalutation.html"><code>tabSalutation</code></a></td><td>matches name</td></tr>
+<tr><td><code>gender</code></td><td><a href="tabGender.html"><code>tabGender</code></a></td><td>matches name</td></tr>
+<tr><td><code>address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabDynamic_Link.html"><code>tabDynamic Link</code></a></td><td>matches parent, parentfield = &#x27;links&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabContact_Email.html"><code>tabContact Email</code></a></td><td>matches parent, parentfield = &#x27;email_ids&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabContact_Phone.html"><code>tabContact Phone</code></a></td><td>matches parent, parentfield = &#x27;phone_nos&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a>, <a href="tabDunning.html"><code>tabDunning</code></a>, <a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabCustomer.html"><code>tabCustomer</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabInstallation_Note.html"><code>tabInstallation Note</code></a>, <a href="tabProspect_Opportunity.html"><code>tabProspect Opportunity</code></a>, <a href="tabOpportunity.html"><code>tabOpportunity</code></a>, <a href="tabSupplier.html"><code>tabSupplier</code></a>, <a href="tabRequest_for_Quotation_Supplier.html"><code>tabRequest for Quotation Supplier</code></a>, <a href="tabSupplier_Quotation.html"><code>tabSupplier Quotation</code></a>, <a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a>, <a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabShipment.html"><code>tabShipment</code></a>, <a href="tabDelivery_Stop.html"><code>tabDelivery Stop</code></a>, <a href="tabSubcontracting_Order.html"><code>tabSubcontracting Order</code></a>, <a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a>, <a href="tabIssue.html"><code>tabIssue</code></a>, <a href="tabWarranty_Claim.html"><code>tabWarranty Claim</code></a>, <a href="tabMaintenance_Schedule.html"><code>tabMaintenance Schedule</code></a>, <a href="tabMaintenance_Visit.html"><code>tabMaintenance Visit</code></a>, <a href="tabCompany.html"><code>tabCompany</code></a>, <a href="tabContact_Email.html"><code>tabContact Email</code></a>, <a href="tabContact_Phone.html"><code>tabContact Phone</code></a>, <a href="tabDynamic_Link.html"><code>tabDynamic Link</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/18-adres-iletisim.md#tabcontact">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabContact.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

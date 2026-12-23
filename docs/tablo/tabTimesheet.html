@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabTimesheet tablosu: Zaman çizelgesi | ERPNext</title>
+<meta name="description" content="ERPNext tabTimesheet tablosu: Zaman çizelgesi. 29 alanın Türkçe açıklaması ve tipi: name, docstatus, title, naming_series, company, sales_invoice.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTimesheet.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTimesheet.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTimesheet.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabTimesheet", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTimesheet.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m14">Proje ve Zaman Çizelgesi</a></nav>
+<h1><code>tabTimesheet</code> tablosu</h1>
+<p>Zaman çizelgesi. ERPNext veritabanında, Proje ve Zaman Çizelgesi modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>TS-.YYYY.-</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>title</code></td><td>Başlık</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_invoice</code></td><td>Satış faturası</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Submitted</code> Onaylandı, <code>Partially Billed</code> Kısmen faturalandı, <code>Billed</code> Faturalandı, <code>Payslip</code> Bordrolandı, <code>Completed</code> Tamamlandı, <code>Cancelled</code> İptal edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>employee</code></td><td>Çalışan</td><td>varchar (140)</td></tr>
+<tr><td><code>employee_name</code></td><td>Çalışan adı</td><td>varchar (140)</td></tr>
+<tr><td><code>department</code></td><td>Departman</td><td>varchar (140)</td></tr>
+<tr><td><code>user</code></td><td>Kullanıcı</td><td>varchar (140)</td></tr>
+<tr><td><code>start_date</code></td><td>Başlama tarihi</td><td>date</td></tr>
+<tr><td><code>end_date</code></td><td>Bitiş tarihi</td><td>date</td></tr>
+<tr><td><code>total_hours</code></td><td>Toplam çalışma saati</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_billable_hours</code></td><td>Faturalanabilir toplam saat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_billed_hours</code></td><td>Faturalanan toplam saat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_costing_amount</code></td><td>Toplam maliyet tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_billable_amount</code></td><td>Faturalanabilir toplam tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_billed_amount</code></td><td>Faturalanan toplam tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>per_billed</code></td><td>Faturalanan tutar yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>note</code></td><td>Not</td><td>longtext</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>parent_project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Müşteri</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>base_total_costing_amount</code></td><td>Maliyet toplamı (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total_billable_amount</code></td><td>Faturalanabilir toplam (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total_billed_amount</code></td><td>Faturalanan toplam (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>exchange_rate</code></td><td>Döviz kuru</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>sales_invoice</code></td><td><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>employee</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>department</code></td><td><a href="tabDepartment.html"><code>tabDepartment</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabTimesheet.html"><code>tabTimesheet</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>parent_project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTimesheet_Detail.html"><code>tabTimesheet Detail</code></a></td><td>parent ile eşleşir, parentfield = &#x27;time_logs&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice_Timesheet.html"><code>tabSales Invoice Timesheet</code></a>, <a href="tabTimesheet_Detail.html"><code>tabTimesheet Detail</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/15-proje.md#tabtimesheet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabTimesheet.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabTransaction Deletion Record table: Bulk deletion of company transactions | ERPNext</title>
+<meta name="description" content="ERPNext table tabTransaction Deletion Record: Bulk deletion of company transactions. Descriptions and types of its 13 fields: name, docstatus, company, amended_from, status, delete_bin_data_status.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTransaction_Deletion_Record.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTransaction_Deletion_Record.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTransaction_Deletion_Record.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabTransaction Deletion Record", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTransaction_Deletion_Record.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m16">Company and Employees</a></nav>
+<h1><code>tabTransaction Deletion Record</code> table</h1>
+<p>Bulk deletion of company transactions. Part of the Company and Employees module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>TDL.####</code></p>
+<p class="not">Fields not in version 15: <code>delete_bin_data_status</code>, <code>delete_leads_and_addresses_status</code>, <code>reset_company_default_values_status</code>, <code>clear_notifications_status</code>, <code>initialize_doctypes_table_status</code>, <code>delete_transactions_status</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Queued</code>, <code>Running</code>, <code>Failed</code>, <code>Completed</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>delete_bin_data_status</code></td><td>Rebuild Bins (<code>Pending</code>, <code>Completed</code>, <code>Skipped</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>delete_leads_and_addresses_status</code></td><td>Delete Leads, Addresses and Contacts (<code>Pending</code>, <code>Completed</code>, <code>Skipped</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>reset_company_default_values_status</code></td><td>Reset Company Default Values (<code>Pending</code>, <code>Completed</code>, <code>Skipped</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>clear_notifications_status</code></td><td>Clear Notifications (<code>Pending</code>, <code>Completed</code>, <code>Skipped</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>initialize_doctypes_table_status</code></td><td>Initialize Summary Table (<code>Pending</code>, <code>Completed</code>, <code>Skipped</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>delete_transactions_status</code></td><td>Delete Transactions (<code>Pending</code>, <code>Completed</code>, <code>Skipped</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>error_log</code></td><td>Error Log</td><td>longtext</td></tr>
+<tr><td><code>process_in_single_transaction</code></td><td>Process in Single Transaction</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabTransaction_Deletion_Record.html"><code>tabTransaction Deletion Record</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTransaction_Deletion_Record_Details.html"><code>tabTransaction Deletion Record Details</code></a></td><td>matches parent, parentfield = &#x27;doctypes&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTransaction_Deletion_Record_To_Delete.html"><code>tabTransaction Deletion Record To Delete</code></a></td><td>matches parent, parentfield = &#x27;doctypes_to_delete&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTransaction_Deletion_Record_Item.html"><code>tabTransaction Deletion Record Item</code></a></td><td>matches parent, parentfield = &#x27;doctypes_to_be_ignored&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabTransaction_Deletion_Record_Details.html"><code>tabTransaction Deletion Record Details</code></a>, <a href="tabTransaction_Deletion_Record_Item.html"><code>tabTransaction Deletion Record Item</code></a>, <a href="tabTransaction_Deletion_Record_To_Delete.html"><code>tabTransaction Deletion Record To Delete</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/17-sirket-personel.md#tabtransaction-deletion-record">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabTransaction_Deletion_Record.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

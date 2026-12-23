@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabDriver tablosu: Sürücüler | ERPNext</title>
+<meta name="description" content="ERPNext tabDriver tablosu: Sürücüler. 12 alanın Türkçe açıklaması ve tipi: name, naming_series, full_name, status, transporter, employee.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDriver.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDriver.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDriver.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabDriver", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDriver.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
+<h1><code>tabDriver</code> tablosu</h1>
+<p>Sürücüler. ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>HR-DRI-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>user</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>full_name</code></td><td>Adı soyadı</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Active</code> Etkin, <code>Suspended</code> Askıya alındı, <code>Left</code> Ayrıldı)</td><td>varchar (140)</td></tr>
+<tr><td><code>transporter</code></td><td>Nakliyeci</td><td>varchar (140)</td></tr>
+<tr><td><code>employee</code></td><td>Çalışan</td><td>varchar (140)</td></tr>
+<tr><td><code>cell_number</code></td><td>Cep telefonu</td><td>varchar (140)</td></tr>
+<tr><td><code>license_number</code></td><td>Belge (ruhsat) numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>issuing_date</code></td><td>Veriliş tarihi</td><td>date</td></tr>
+<tr><td><code>expiry_date</code></td><td>Son kullanma tarihi</td><td>date</td></tr>
+<tr><td><code>address</code></td><td>Adres</td><td>varchar (140)</td></tr>
+<tr><td><code>user</code></td><td>Kullanıcı</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>transporter</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>employee</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabDriving_License_Category.html"><code>tabDriving License Category</code></a></td><td>parent ile eşleşir, parentfield = &#x27;driving_license_category&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabDelivery_Trip.html"><code>tabDelivery Trip</code></a>, <a href="tabDriving_License_Category.html"><code>tabDriving License Category</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tabdriver">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabDriver.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

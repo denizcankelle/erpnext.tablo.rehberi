@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPOS Profile tablosu: POS profilleri | ERPNext</title>
+<meta name="description" content="ERPNext tabPOS Profile tablosu: POS profilleri. 40 alanın Türkçe açıklaması ve tipi: name, disabled, customer, company, country, company_address.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPOS_Profile.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPOS_Profile.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Profile.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPOS Profile", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPOS_Profile.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m3">Perakende Satış (POS)</a></nav>
+<h1><code>tabPOS Profile</code> tablosu</h1>
+<p>POS profilleri. ERPNext veritabanında, Perakende Satış (POS) modülünde yer alır.</p>
+<p class="not"><code>name</code> değerini kullanıcı yazar.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>update_stock</code>, <code>utm_campaign</code>, <code>utm_source</code>, <code>utm_medium</code>, <code>set_grand_total_to_default_mop</code>, <code>action_on_new_invoice</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Devre dışı</td><td>tinyint</td></tr>
+<tr><td><code>customer</code></td><td>Müşteri</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>country</code></td><td>Ülke</td><td>varchar (140)</td></tr>
+<tr><td><code>company_address</code></td><td>Şirket adresi</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head</code></td><td>Antet</td><td>varchar (140)</td></tr>
+<tr><td><code>tc_name</code></td><td>Şartlar ve koşullar</td><td>varchar (140)</td></tr>
+<tr><td><code>select_print_heading</code></td><td>Baskı başlığı</td><td>varchar (140)</td></tr>
+<tr><td><code>selling_price_list</code></td><td>Fiyat listesi</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>write_off_account</code></td><td>Silme (zarar yazma) hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>write_off_cost_center</code></td><td>Silme masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>account_for_change_amount</code></td><td>Para üstü hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>income_account</code></td><td>Gelir hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>expense_account</code></td><td>Gider hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>taxes_and_charges</code></td><td>Vergi ve masraflar</td><td>varchar (140)</td></tr>
+<tr><td><code>apply_discount_on</code></td><td>İndirimin uygulanacağı tutar (<code>Grand Total</code> Genel toplam, <code>Net Total</code> Net toplam)</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_category</code></td><td>Vergi kategorisi</td><td>varchar (140)</td></tr>
+<tr><td><code>print_format</code></td><td>Baskı biçimi</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Depo</td><td>varchar (140)</td></tr>
+<tr><td><code>ignore_pricing_rule</code></td><td>Fiyat kuralını uygulama</td><td>tinyint</td></tr>
+<tr><td><code>update_stock</code></td><td>Stoku güncelle</td><td>tinyint</td></tr>
+<tr><td><code>hide_unavailable_items</code></td><td>Olmayan ürünleri gizle</td><td>tinyint</td></tr>
+<tr><td><code>hide_images</code></td><td>Resimleri gizle</td><td>tinyint</td></tr>
+<tr><td><code>auto_add_item_to_cart</code></td><td>Süzülen stoku sepete otomatik ekle</td><td>tinyint</td></tr>
+<tr><td><code>allow_rate_change</code></td><td>Kullanıcı fiyatı değiştirebilir</td><td>tinyint</td></tr>
+<tr><td><code>allow_discount_change</code></td><td>Kullanıcı indirimi değiştirebilir</td><td>tinyint</td></tr>
+<tr><td><code>validate_stock_on_save</code></td><td>Kaydederken stoku denetle</td><td>tinyint</td></tr>
+<tr><td><code>write_off_limit</code></td><td>Silme sınırı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>disable_rounded_total</code></td><td>Yuvarlanmış toplamı kapat</td><td>tinyint</td></tr>
+<tr><td><code>utm_campaign</code></td><td>Kampanya</td><td>varchar (140)</td></tr>
+<tr><td><code>utm_source</code></td><td>Kaynak</td><td>varchar (140)</td></tr>
+<tr><td><code>utm_medium</code></td><td>İletişim yolu</td><td>varchar (140)</td></tr>
+<tr><td><code>print_receipt_on_order_complete</code></td><td>Sipariş bitince fiş yazdır</td><td>tinyint</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>set_grand_total_to_default_mop</code></td><td>Genel toplamı varsayılan ödeme şekline yaz</td><td>tinyint</td></tr>
+<tr><td><code>action_on_new_invoice</code></td><td>Yeni faturada yapılacak işlem (<code>Always Ask</code> Her seferinde sor, <code>Save Changes and Load New Invoice</code> Kaydet ve yeni fatura aç, <code>Discard Changes and Load New Invoice</code> Vazgeç ve yeni fatura aç)</td><td>varchar (140)</td></tr>
+<tr><td><code>allow_partial_payment</code></td><td>Kısmi ödemeye izin ver</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tc_name</code></td><td><a href="tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>selling_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>write_off_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>write_off_cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>account_for_change_amount</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>income_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>expense_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>taxes_and_charges</code></td><td><a href="tabSales_Taxes_and_Charges_Template.html"><code>tabSales Taxes and Charges Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tax_category</code></td><td><a href="tabTax_Category.html"><code>tabTax Category</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Profile_User.html"><code>tabPOS Profile User</code></a></td><td>parent ile eşleşir, parentfield = &#x27;applicable_for_users&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Payment_Method.html"><code>tabPOS Payment Method</code></a></td><td>parent ile eşleşir, parentfield = &#x27;payments&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Item_Group.html"><code>tabPOS Item Group</code></a></td><td>parent ile eşleşir, parentfield = &#x27;item_groups&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Customer_Group.html"><code>tabPOS Customer Group</code></a></td><td>parent ile eşleşir, parentfield = &#x27;customer_groups&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPOS_Profile_User.html"><code>tabPOS Profile User</code></a>, <a href="tabPOS_Payment_Method.html"><code>tabPOS Payment Method</code></a>, <a href="tabPOS_Item_Group.html"><code>tabPOS Item Group</code></a>, <a href="tabPOS_Customer_Group.html"><code>tabPOS Customer Group</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPOS_Opening_Entry.html"><code>tabPOS Opening Entry</code></a>, <a href="tabPOS_Closing_Entry.html"><code>tabPOS Closing Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/04-perakende.md#tabpos-profile">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabPOS_Profile.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

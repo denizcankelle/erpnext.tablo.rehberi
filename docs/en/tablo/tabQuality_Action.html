@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabQuality Action table: Quality actions (corrective and preventive) | ERPNext</title>
+<meta name="description" content="ERPNext table tabQuality Action: Quality actions (corrective and preventive). Descriptions and types of its 8 fields: name, goal, date, procedure, status, corrective_preventive.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabQuality_Action.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabQuality_Action.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabQuality_Action.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabQuality Action", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabQuality_Action.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m10">Quality</a></nav>
+<h1><code>tabQuality Action</code> table</h1>
+<p>Quality actions (corrective and preventive). Part of the Quality module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>goal</code></td><td>Goal</td><td>varchar (140)</td></tr>
+<tr><td><code>date</code></td><td>Date</td><td>date</td></tr>
+<tr><td><code>procedure</code></td><td>Procedure</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Open</code>, <code>Completed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>corrective_preventive</code></td><td>Corrective/Preventive (<code>Corrective</code>, <code>Preventive</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>review</code></td><td>Review</td><td>varchar (140)</td></tr>
+<tr><td><code>feedback</code></td><td>Feedback</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>goal</code></td><td><a href="tabQuality_Goal.html"><code>tabQuality Goal</code></a></td><td>matches name</td></tr>
+<tr><td><code>procedure</code></td><td><a href="tabQuality_Procedure.html"><code>tabQuality Procedure</code></a></td><td>matches name</td></tr>
+<tr><td><code>review</code></td><td><a href="tabQuality_Review.html"><code>tabQuality Review</code></a></td><td>matches name</td></tr>
+<tr><td><code>feedback</code></td><td><a href="tabQuality_Feedback.html"><code>tabQuality Feedback</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabQuality_Action_Resolution.html"><code>tabQuality Action Resolution</code></a></td><td>matches parent, parentfield = &#x27;resolutions&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabQuality_Action_Resolution.html"><code>tabQuality Action Resolution</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/11-kalite.md#tabquality-action">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabQuality_Action.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

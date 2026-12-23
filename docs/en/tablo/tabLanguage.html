@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabLanguage table: Languages | ERPNext</title>
+<meta name="description" content="ERPNext table tabLanguage: Languages. Descriptions and types of its 10 fields: name, language_code, language_name, flag, based_on, enabled.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabLanguage.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLanguage.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabLanguage.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabLanguage", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabLanguage.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m17">Addresses, Contacts and Communication</a></nav>
+<h1><code>tabLanguage</code> table</h1>
+<p>Languages. Part of the Addresses, Contacts and Communication module in the ERPNext database.</p>
+<p class="not"><code>name</code> is taken from the <code>language_code</code> field.</p>
+<p class="not">Fields not in version 15: <code>date_format</code>, <code>time_format</code>, <code>number_format</code>, <code>first_day_of_the_week</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>language_code</code></td><td>Language Code</td><td>varchar (140)</td></tr>
+<tr><td><code>language_name</code></td><td>Language Name</td><td>varchar (140)</td></tr>
+<tr><td><code>flag</code></td><td>Flag</td><td>varchar (140)</td></tr>
+<tr><td><code>based_on</code></td><td>Based On</td><td>varchar (140)</td></tr>
+<tr><td><code>enabled</code></td><td>Enabled</td><td>tinyint</td></tr>
+<tr><td><code>date_format</code></td><td>Date Format</td><td>varchar (140)</td></tr>
+<tr><td><code>time_format</code></td><td>Time format</td><td>varchar (140)</td></tr>
+<tr><td><code>number_format</code></td><td>Number Format</td><td>varchar (140)</td></tr>
+<tr><td><code>first_day_of_the_week</code></td><td>First Day of the Week (<code>Sunday</code>, <code>Monday</code>, <code>Tuesday</code>, <code>Wednesday</code>, <code>Thursday</code>, <code>Friday</code>, <code>Saturday</code>)</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>based_on</code></td><td><a href="tabLanguage.html"><code>tabLanguage</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabDunning.html"><code>tabDunning</code></a>, <a href="tabDunning_Letter_Text.html"><code>tabDunning Letter Text</code></a>, <a href="tabCustomer.html"><code>tabCustomer</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabLead.html"><code>tabLead</code></a>, <a href="tabOpportunity.html"><code>tabOpportunity</code></a>, <a href="tabSupplier.html"><code>tabSupplier</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabUser.html"><code>tabUser</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/18-adres-iletisim.md#tablanguage">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabLanguage.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSupplier tablosu: Tedarikçiler | ERPNext</title>
+<meta name="description" content="ERPNext tabSupplier tablosu: Tedarikçiler. 40 alanın Türkçe açıklaması ve tipi: name, naming_series, supplier_name, alias, country, default_bank_account.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSupplier.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSupplier.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSupplier.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSupplier", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSupplier.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m7">Satınalma</a></nav>
+<h1><code>tabSupplier</code> tablosu</h1>
+<p>Tedarikçiler. ERPNext veritabanında, Satınalma modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>SUP-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>alias</code>, <code>restrict_to_companies</code>, <code>tax_withholding_group</code>, <code>gender</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_name</code></td><td>Tedarikçi adı</td><td>varchar (140)</td></tr>
+<tr><td><code>alias</code></td><td>Takma ad</td><td>varchar (140)</td></tr>
+<tr><td><code>country</code></td><td>Ülke</td><td>varchar (140)</td></tr>
+<tr><td><code>default_bank_account</code></td><td>Şirket banka hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_id</code></td><td>Vergi numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_category</code></td><td>Vergi kategorisi</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td>Stopaj kategorisi</td><td>varchar (140)</td></tr>
+<tr><td><code>is_transporter</code></td><td>Nakliyeci mi?</td><td>tinyint</td></tr>
+<tr><td><code>is_internal_supplier</code></td><td>Grup içi tedarikçi mi?</td><td>tinyint</td></tr>
+<tr><td><code>represents_company</code></td><td>Temsil ettiği şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>image</code></td><td>Resim</td><td>text</td></tr>
+<tr><td><code>supplier_group</code></td><td>Tedarikçi grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_type</code></td><td>Tedarikçi türü (<code>Company</code> Şirket, <code>Individual</code> Şahıs, <code>Partnership</code> Ortaklık)</td><td>varchar (140)</td></tr>
+<tr><td><code>language</code></td><td>Baskı dili</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Devre dışı</td><td>tinyint</td></tr>
+<tr><td><code>warn_rfqs</code></td><td>Teklif isteğinde uyar</td><td>tinyint</td></tr>
+<tr><td><code>warn_pos</code></td><td>Satınalma siparişinde uyar</td><td>tinyint</td></tr>
+<tr><td><code>prevent_rfqs</code></td><td>Teklif isteğini engelle</td><td>tinyint</td></tr>
+<tr><td><code>prevent_pos</code></td><td>Satınalma siparişini engelle</td><td>tinyint</td></tr>
+<tr><td><code>default_currency</code></td><td>Fatura para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>default_price_list</code></td><td>Fiyat listesi</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_terms</code></td><td>Ödeme koşulu şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>on_hold</code></td><td>Tedarikçiyi engelle</td><td>tinyint</td></tr>
+<tr><td><code>hold_type</code></td><td>Bekletme türü (<code>All</code> Tümü, <code>Invoices</code> Faturalar, <code>Payments</code> Ödemeler)</td><td>varchar (140)</td></tr>
+<tr><td><code>release_date</code></td><td>Serbest bırakma tarihi</td><td>date</td></tr>
+<tr><td><code>website</code></td><td>Web sitesi</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_details</code></td><td>Tedarikçi ayrıntıları</td><td>text</td></tr>
+<tr><td><code>is_frozen</code></td><td>Dondurulmuş mu?</td><td>tinyint</td></tr>
+<tr><td><code>allow_purchase_invoice_creation_without_purchase_order</code></td><td>Siparişsiz alış faturasına izin ver</td><td>tinyint</td></tr>
+<tr><td><code>allow_purchase_invoice_creation_without_purchase_receipt</code></td><td>Alış irsaliyesi olmadan alış faturasına izin ver</td><td>tinyint</td></tr>
+<tr><td><code>supplier_primary_contact</code></td><td>Ana ilgili kişi</td><td>varchar (140)</td></tr>
+<tr><td><code>mobile_no</code></td><td>Cep numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>email_id</code></td><td>E-posta kimliği</td><td>varchar (140)</td></tr>
+<tr><td><code>primary_address</code></td><td>Ana adresin önizlemesi</td><td>longtext</td></tr>
+<tr><td><code>supplier_primary_address</code></td><td>Ana adres</td><td>varchar (140)</td></tr>
+<tr><td><code>restrict_to_companies</code></td><td>Şirketlerle sınırla</td><td>tinyint</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td>Stopaj grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>gender</code></td><td>Cinsiyet</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>country</code></td><td><a href="tabCountry.html"><code>tabCountry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>default_bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tax_category</code></td><td><a href="tabTax_Category.html"><code>tabTax Category</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td><a href="tabTax_Withholding_Category.html"><code>tabTax Withholding Category</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>represents_company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier_group</code></td><td><a href="tabSupplier_Group.html"><code>tabSupplier Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>language</code></td><td><a href="tabLanguage.html"><code>tabLanguage</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>default_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>default_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>payment_terms</code></td><td><a href="tabPayment_Terms_Template.html"><code>tabPayment Terms Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier_primary_contact</code></td><td><a href="tabContact.html"><code>tabContact</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier_primary_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td><a href="tabTax_Withholding_Group.html"><code>tabTax Withholding Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>gender</code></td><td><a href="tabGender.html"><code>tabGender</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabAllowed_To_Transact_With.html"><code>tabAllowed To Transact With</code></a></td><td>parent ile eşleşir, parentfield = &#x27;companies&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabParty_Account.html"><code>tabParty Account</code></a></td><td>parent ile eşleşir, parentfield = &#x27;accounts&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCompany_Restriction.html"><code>tabCompany Restriction</code></a></td><td>parent ile eşleşir, parentfield = &#x27;allowed_companies&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCustomer_Number_At_Supplier.html"><code>tabCustomer Number At Supplier</code></a></td><td>parent ile eşleşir, parentfield = &#x27;customer_numbers&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a>, <a href="tabTax_Rule.html"><code>tabTax Rule</code></a>, <a href="tabPayment_Order.html"><code>tabPayment Order</code></a>, <a href="tabPayment_Order_Reference.html"><code>tabPayment Order Reference</code></a>, <a href="tabBank_Guarantee.html"><code>tabBank Guarantee</code></a>, <a href="tabParty_Account.html"><code>tabParty Account</code></a>, <a href="tabItem_Price.html"><code>tabItem Price</code></a>, <a href="tabPricing_Rule.html"><code>tabPricing Rule</code></a>, <a href="tabSupplier_Item.html"><code>tabSupplier Item</code></a>, <a href="tabAllowed_To_Transact_With.html"><code>tabAllowed To Transact With</code></a>, <a href="tabSales_Order_Item.html"><code>tabSales Order Item</code></a>, <a href="tabBlanket_Order.html"><code>tabBlanket Order</code></a>, <a href="tabCustomer_Number_At_Supplier.html"><code>tabCustomer Number At Supplier</code></a>, <a href="tabRequest_for_Quotation.html"><code>tabRequest for Quotation</code></a>, <a href="tabRequest_for_Quotation_Supplier.html"><code>tabRequest for Quotation Supplier</code></a>, <a href="tabSupplier_Quotation.html"><code>tabSupplier Quotation</code></a>, <a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a>, <a href="tabSupplier_Scorecard.html"><code>tabSupplier Scorecard</code></a>, <a href="tabSupplier_Scorecard_Period.html"><code>tabSupplier Scorecard Period</code></a>, <a href="tabItem_Default.html"><code>tabItem Default</code></a>, <a href="tabItem_Supplier.html"><code>tabItem Supplier</code></a>, <a href="tabCompany_Restriction.html"><code>tabCompany Restriction</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabBatch.html"><code>tabBatch</code></a>, <a href="tabShipment.html"><code>tabShipment</code></a>, <a href="tabLanded_Cost_Purchase_Receipt.html"><code>tabLanded Cost Purchase Receipt</code></a>, <a href="tabDriver.html"><code>tabDriver</code></a>, <a href="tabProduction_Plan_Sub_Assembly_Item.html"><code>tabProduction Plan Sub Assembly Item</code></a>, <a href="tabSubcontracting_Order.html"><code>tabSubcontracting Order</code></a>, <a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a>, <a href="tabAsset.html"><code>tabAsset</code></a>, <a href="tabCommunication_Medium.html"><code>tabCommunication Medium</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/08-satinalma.md#tabsupplier">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabSupplier.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

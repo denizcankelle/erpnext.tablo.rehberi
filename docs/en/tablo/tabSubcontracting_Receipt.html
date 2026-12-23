@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSubcontracting Receipt table: Receipt from a subcontractor | ERPNext</title>
+<meta name="description" content="ERPNext table tabSubcontracting Receipt: Receipt from a subcontractor. Descriptions and types of its 49 fields: name, docstatus, title, naming_series, supplier, supplier_name.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSubcontracting_Receipt.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubcontracting_Receipt.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSubcontracting_Receipt.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSubcontracting Receipt", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSubcontracting_Receipt.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m12">Subcontracting</a></nav>
+<h1><code>tabSubcontracting Receipt</code> table</h1>
+<p>Receipt from a subcontractor. Part of the Subcontracting module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>MAT-SCR-.YYYY.-</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>title</code></td><td>Title</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier</code></td><td>Job Worker</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_name</code></td><td>Job Worker Name</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Date</td><td>date</td></tr>
+<tr><td><code>posting_time</code></td><td>Posting Time</td><td>time (6)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_address</code></td><td>Select Job Worker Address</td><td>varchar (140)</td></tr>
+<tr><td><code>contact_person</code></td><td>Contact Person</td><td>varchar (140)</td></tr>
+<tr><td><code>address_display</code></td><td>Address</td><td>longtext</td></tr>
+<tr><td><code>contact_display</code></td><td>Contact</td><td>text</td></tr>
+<tr><td><code>contact_mobile</code></td><td>Mobile No</td><td>text</td></tr>
+<tr><td><code>contact_email</code></td><td>Contact Email</td><td>text</td></tr>
+<tr><td><code>shipping_address</code></td><td>Select Shipping Address</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_address_display</code></td><td>Shipping Address</td><td>longtext</td></tr>
+<tr><td><code>set_warehouse</code></td><td>Accepted Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>rejected_warehouse</code></td><td>Rejected Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_warehouse</code></td><td>Job Worker Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>total_qty</code></td><td>Total Quantity</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total</code></td><td>Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>in_words</code></td><td>In Words</td><td>varchar (240)</td></tr>
+<tr><td><code>bill_no</code></td><td>Bill No</td><td>varchar (140)</td></tr>
+<tr><td><code>bill_date</code></td><td>Bill Date</td><td>date</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Draft</code>, <code>Completed</code>, <code>Return</code>, <code>Return Issued</code>, <code>Cancelled</code>, <code>Closed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>range</code></td><td>Range</td><td>varchar (140)</td></tr>
+<tr><td><code>auto_repeat</code></td><td>Auto Repeat</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head</code></td><td>Letter Head</td><td>varchar (140)</td></tr>
+<tr><td><code>select_print_heading</code></td><td>Print Heading</td><td>varchar (140)</td></tr>
+<tr><td><code>language</code></td><td>Print Language</td><td>varchar (140)</td></tr>
+<tr><td><code>instructions</code></td><td>Instructions</td><td>text</td></tr>
+<tr><td><code>remarks</code></td><td>Remarks</td><td>text</td></tr>
+<tr><td><code>transporter_name</code></td><td>Transporter Name</td><td>varchar (140)</td></tr>
+<tr><td><code>lr_no</code></td><td>Vehicle Number</td><td>varchar (140)</td></tr>
+<tr><td><code>lr_date</code></td><td>Vehicle Date</td><td>date</td></tr>
+<tr><td><code>billing_address</code></td><td>Select Billing Address</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_address_display</code></td><td>Billing Address</td><td>longtext</td></tr>
+<tr><td><code>represents_company</code></td><td>Represents Company</td><td>varchar (140)</td></tr>
+<tr><td><code>is_return</code></td><td>Is Return</td><td>tinyint</td></tr>
+<tr><td><code>return_against</code></td><td>Return Against Subcontracting Receipt</td><td>varchar (140)</td></tr>
+<tr><td><code>per_returned</code></td><td>% Returned</td><td>decimal (21,9)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>distribute_additional_costs_based_on</code></td><td>Distribute Additional Costs Based On (<code>Qty</code>, <code>Amount</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>total_additional_costs</code></td><td>Total Additional Costs</td><td>decimal (21,9)</td></tr>
+<tr><td><code>set_posting_time</code></td><td>Edit Posting Date and Time</td><td>tinyint</td></tr>
+<tr><td><code>supplier_delivery_note</code></td><td>Job Worker Delivery Note</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>contact_person</code></td><td><a href="tabContact.html"><code>tabContact</code></a></td><td>matches name</td></tr>
+<tr><td><code>shipping_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>set_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>rejected_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a></td><td>matches name</td></tr>
+<tr><td><code>auto_repeat</code></td><td><a href="tabAuto_Repeat.html"><code>tabAuto Repeat</code></a></td><td>matches name</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>matches name</td></tr>
+<tr><td><code>billing_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>represents_company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>return_against</code></td><td><a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a></td><td>matches parent, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSubcontracting_Receipt_Supplied_Item.html"><code>tabSubcontracting Receipt Supplied Item</code></a></td><td>matches parent, parentfield = &#x27;supplied_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a></td><td>matches parent, parentfield = &#x27;additional_costs&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a>, <a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a>, <a href="tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a>, <a href="tabSubcontracting_Receipt_Supplied_Item.html"><code>tabSubcontracting Receipt Supplied Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/13-fason.md#tabsubcontracting-receipt">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabSubcontracting_Receipt.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

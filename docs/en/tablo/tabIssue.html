@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabIssue table: Support issues | ERPNext</title>
+<meta name="description" content="ERPNext table tabIssue: Support issues. Descriptions and types of its 35 fields: name, naming_series, subject, customer, raised_by, status.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabIssue.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabIssue.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabIssue.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabIssue", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabIssue.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m15">Support and Maintenance</a></nav>
+<h1><code>tabIssue</code> table</h1>
+<p>Support issues. Part of the Support and Maintenance module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>ISS-.YYYY.-</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>raised_by</code></td><td>Raised By (Email)</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Open</code>, <code>Replied</code>, <code>On Hold</code>, <code>Resolved</code>, <code>Closed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>priority</code></td><td>Priority</td><td>varchar (140)</td></tr>
+<tr><td><code>issue_type</code></td><td>Issue Type</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>longtext</td></tr>
+<tr><td><code>service_level_agreement</code></td><td>Service Level Agreement</td><td>varchar (140)</td></tr>
+<tr><td><code>response_by</code></td><td>Response By</td><td>datetime (6)</td></tr>
+<tr><td><code>first_responded_on</code></td><td>First Responded On</td><td>datetime (6)</td></tr>
+<tr><td><code>lead</code></td><td>Lead</td><td>varchar (140)</td></tr>
+<tr><td><code>contact</code></td><td>Contact</td><td>varchar (140)</td></tr>
+<tr><td><code>email_account</code></td><td>Email Account</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_name</code></td><td>Customer Name</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>resolution_details</code></td><td>Resolution Details</td><td>longtext</td></tr>
+<tr><td><code>opening_date</code></td><td>Opening Date</td><td>date</td></tr>
+<tr><td><code>opening_time</code></td><td>Opening Time</td><td>time (6)</td></tr>
+<tr><td><code>content_type</code></td><td>Content Type</td><td>varchar (140)</td></tr>
+<tr><td><code>attachment</code></td><td>Attachment</td><td>text</td></tr>
+<tr><td><code>via_customer_portal</code></td><td>Via Customer Portal</td><td>tinyint</td></tr>
+<tr><td><code>service_level_agreement_creation</code></td><td>Service Level Agreement Creation</td><td>datetime (6)</td></tr>
+<tr><td><code>issue_split_from</code></td><td>Issue Split From</td><td>varchar (140)</td></tr>
+<tr><td><code>avg_response_time</code></td><td>Average Response Time</td><td>decimal (21,9)</td></tr>
+<tr><td><code>resolution_time</code></td><td>Resolution Time</td><td>decimal (21,9)</td></tr>
+<tr><td><code>user_resolution_time</code></td><td>User Resolution Time</td><td>decimal (21,9)</td></tr>
+<tr><td><code>on_hold_since</code></td><td>On Hold Since</td><td>datetime (6)</td></tr>
+<tr><td><code>total_hold_time</code></td><td>Total Hold Time</td><td>decimal (21,9)</td></tr>
+<tr><td><code>agreement_status</code></td><td>Service Level Agreement Status (<code>First Response Due</code>, <code>Resolution Due</code>, <code>Fulfilled</code>, <code>Failed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>first_response_time</code></td><td>First Response Time</td><td>decimal (21,9)</td></tr>
+<tr><td><code>sla_resolution_by</code></td><td>Resolution By</td><td>datetime (6)</td></tr>
+<tr><td><code>sla_resolution_date</code></td><td>Resolution Date</td><td>datetime (6)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>priority</code></td><td><a href="tabIssue_Priority.html"><code>tabIssue Priority</code></a></td><td>matches name</td></tr>
+<tr><td><code>issue_type</code></td><td><a href="tabIssue_Type.html"><code>tabIssue Type</code></a></td><td>matches name</td></tr>
+<tr><td><code>service_level_agreement</code></td><td><a href="tabService_Level_Agreement.html"><code>tabService Level Agreement</code></a></td><td>matches name</td></tr>
+<tr><td><code>lead</code></td><td><a href="tabLead.html"><code>tabLead</code></a></td><td>matches name</td></tr>
+<tr><td><code>contact</code></td><td><a href="tabContact.html"><code>tabContact</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>issue_split_from</code></td><td><a href="tabIssue.html"><code>tabIssue</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabTask.html"><code>tabTask</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/16-servis.md#tabissue">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabIssue.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

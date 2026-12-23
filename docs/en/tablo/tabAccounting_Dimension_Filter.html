@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAccounting Dimension Filter table: Restriction of dimension values by account | ERPNext</title>
+<meta name="description" content="ERPNext table tabAccounting Dimension Filter: Restriction of dimension values by account. Descriptions and types of its 7 fields: name, accounting_dimension, allow_or_restrict, disabled, company, apply_restriction_on_values.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAccounting_Dimension_Filter.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAccounting_Dimension_Filter.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAccounting_Dimension_Filter.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAccounting Dimension Filter", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAccounting_Dimension_Filter.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
+<h1><code>tabAccounting Dimension Filter</code> table</h1>
+<p>Restriction of dimension values by account. Part of the General Ledger module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>accounting_dimension</code></td><td>Accounting Dimension (<code>Cost Center</code>, <code>Project</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>allow_or_restrict</code></td><td>Allow Or Restrict Dimension (<code>Allow</code>, <code>Restrict</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Disabled</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>apply_restriction_on_values</code></td><td>Apply restriction on dimension values</td><td>tinyint</td></tr>
+<tr><td><code>fieldname</code></td><td>Fieldname</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabApplicable_On_Account.html"><code>tabApplicable On Account</code></a></td><td>matches parent, parentfield = &#x27;accounts&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabAllowed_Dimension.html"><code>tabAllowed Dimension</code></a></td><td>matches parent, parentfield = &#x27;dimensions&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabAllowed_Dimension.html"><code>tabAllowed Dimension</code></a>, <a href="tabApplicable_On_Account.html"><code>tabApplicable On Account</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#tabaccounting-dimension-filter">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabAccounting_Dimension_Filter.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

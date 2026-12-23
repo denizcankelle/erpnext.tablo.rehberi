@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAsset table: Fixed asset master | ERPNext</title>
+<meta name="description" content="ERPNext table tabAsset: Fixed asset master. Descriptions and types of its 54 fields: name, docstatus, naming_series, asset_name, item_code, asset_category.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAsset.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAsset", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m13">Fixed Assets</a></nav>
+<h1><code>tabAsset</code> table</h1>
+<p>Fixed asset master. Part of the Fixed Assets module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>ACC-ASS-.YYYY.-</code></p>
+<p class="not">Fields not in version 15: <code>net_purchase_amount</code>, <code>asset_type</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_name</code></td><td>Asset Name</td><td>varchar (140)</td></tr>
+<tr><td><code>item_code</code></td><td>Item Code</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_category</code></td><td>Asset Category</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_owner</code></td><td>Asset Owner (<code>Company</code>, <code>Supplier</code>, <code>Customer</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_owner_company</code></td><td>Asset Owner Company</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier</code></td><td>Supplier</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>image</code></td><td>Image</td><td>text</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>location</code></td><td>Location</td><td>varchar (140)</td></tr>
+<tr><td><code>custodian</code></td><td>Custodian</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>department</code></td><td>Department</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_date</code></td><td>Purchase Date</td><td>date</td></tr>
+<tr><td><code>disposal_date</code></td><td>Disposal Date</td><td>date</td></tr>
+<tr><td><code>journal_entry_for_scrap</code></td><td>Journal Entry for Scrap</td><td>varchar (140)</td></tr>
+<tr><td><code>available_for_use_date</code></td><td>Available for Use Date</td><td>date</td></tr>
+<tr><td><code>calculate_depreciation</code></td><td>Calculate Depreciation</td><td>tinyint</td></tr>
+<tr><td><code>opening_accumulated_depreciation</code></td><td>Opening Accumulated Depreciation</td><td>decimal (21,9)</td></tr>
+<tr><td><code>depreciation_method</code></td><td>Depreciation Method (<code>Straight Line</code>, <code>Double Declining Balance</code>, <code>Written Down Value</code>, <code>Manual</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>value_after_depreciation</code></td><td>Value After Depreciation</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_number_of_depreciations</code></td><td>Total Number of Depreciations</td><td>int</td></tr>
+<tr><td><code>frequency_of_depreciation</code></td><td>Frequency of Depreciation (Months)</td><td>int</td></tr>
+<tr><td><code>next_depreciation_date</code></td><td>Next Depreciation Date</td><td>date</td></tr>
+<tr><td><code>policy_number</code></td><td>Policy number</td><td>varchar (140)</td></tr>
+<tr><td><code>insurer</code></td><td>Insurer</td><td>varchar (140)</td></tr>
+<tr><td><code>insured_value</code></td><td>Insured value</td><td>varchar (140)</td></tr>
+<tr><td><code>insurance_start_date</code></td><td>Insurance Start Date</td><td>date</td></tr>
+<tr><td><code>insurance_end_date</code></td><td>Insurance End Date</td><td>date</td></tr>
+<tr><td><code>comprehensive_insurance</code></td><td>Comprehensive Insurance</td><td>varchar (140)</td></tr>
+<tr><td><code>maintenance_required</code></td><td>Maintenance Required</td><td>tinyint</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Draft</code>, <code>Submitted</code>, <code>Cancelled</code>, <code>Partially Depreciated</code>, <code>Fully Depreciated</code>, <code>Sold</code>, <code>Scrapped</code>, <code>In Maintenance</code>, <code>Out of Order</code>, <code>Issue</code>, <code>Receipt</code>, <code>Capitalized</code>, <code>Work In Progress</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>booked_fixed_asset</code></td><td>Booked Fixed Asset</td><td>tinyint</td></tr>
+<tr><td><code>purchase_receipt</code></td><td>Purchase Receipt</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_invoice</code></td><td>Purchase invoice</td><td>varchar (140)</td></tr>
+<tr><td><code>default_finance_book</code></td><td>Default Finance Book</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>split_from</code></td><td>Split From</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_quantity</code></td><td>Asset Quantity</td><td>int</td></tr>
+<tr><td><code>depr_entry_posting_status</code></td><td>Depreciation Entry Posting Status (<code>Successful</code>, <code>Failed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>is_fully_depreciated</code></td><td>Is Fully Depreciated</td><td>tinyint</td></tr>
+<tr><td><code>total_asset_cost</code></td><td>Total Asset Cost</td><td>decimal (21,9)</td></tr>
+<tr><td><code>additional_asset_cost</code></td><td>Additional Asset Cost</td><td>decimal (21,9)</td></tr>
+<tr><td><code>value_adjustment_amount</code></td><td>Value Adjustment Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>purchase_amount</code></td><td>Purchase Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>opening_number_of_booked_depreciations</code></td><td>Opening Number of Booked Depreciations</td><td>int</td></tr>
+<tr><td><code>purchase_receipt_item</code></td><td>Purchase Receipt Item</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_invoice_item</code></td><td>Purchase Invoice Item</td><td>varchar (140)</td></tr>
+<tr><td><code>net_purchase_amount</code></td><td>Net Purchase Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>asset_type</code></td><td>Asset Type (<code>Existing Asset</code>, <code>Composite Asset</code>, <code>Composite Component</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Item Name</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>asset_category</code></td><td><a href="tabAsset_Category.html"><code>tabAsset Category</code></a></td><td>matches name</td></tr>
+<tr><td><code>asset_owner_company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>location</code></td><td><a href="tabLocation.html"><code>tabLocation</code></a></td><td>matches name</td></tr>
+<tr><td><code>custodian</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>department</code></td><td><a href="tabDepartment.html"><code>tabDepartment</code></a></td><td>matches name</td></tr>
+<tr><td><code>journal_entry_for_scrap</code></td><td><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>purchase_receipt</code></td><td><a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a></td><td>matches name</td></tr>
+<tr><td><code>purchase_invoice</code></td><td><a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a></td><td>matches name</td></tr>
+<tr><td><code>default_finance_book</code></td><td><a href="tabFinance_Book.html"><code>tabFinance Book</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabAsset.html"><code>tabAsset</code></a></td><td>matches name</td></tr>
+<tr><td><code>split_from</code></td><td><a href="tabAsset.html"><code>tabAsset</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabAsset_Finance_Book.html"><code>tabAsset Finance Book</code></a></td><td>matches parent, parentfield = &#x27;finance_books&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSales_Invoice_Item.html"><code>tabSales Invoice Item</code></a>, <a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabPOS_Invoice_Item.html"><code>tabPOS Invoice Item</code></a>, <a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabSerial_No.html"><code>tabSerial No</code></a>, <a href="tabAsset_Finance_Book.html"><code>tabAsset Finance Book</code></a>, <a href="tabAsset_Depreciation_Schedule.html"><code>tabAsset Depreciation Schedule</code></a>, <a href="tabAsset_Shift_Allocation.html"><code>tabAsset Shift Allocation</code></a>, <a href="tabAsset_Movement_Item.html"><code>tabAsset Movement Item</code></a>, <a href="tabAsset_Value_Adjustment.html"><code>tabAsset Value Adjustment</code></a>, <a href="tabAsset_Capitalization.html"><code>tabAsset Capitalization</code></a>, <a href="tabAsset_Capitalization_Asset_Item.html"><code>tabAsset Capitalization Asset Item</code></a>, <a href="tabAsset_Repair.html"><code>tabAsset Repair</code></a>, <a href="tabAsset_Maintenance.html"><code>tabAsset Maintenance</code></a>, <a href="tabAsset_Activity.html"><code>tabAsset Activity</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/14-duran-varlik.md#tabasset">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabAsset.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

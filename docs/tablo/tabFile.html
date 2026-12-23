@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabFile tablosu: Dosya ekleri | ERPNext</title>
+<meta name="description" content="ERPNext tabFile tablosu: Dosya ekleri. 18 alanın Türkçe açıklaması ve tipi: name, file_name, is_private, is_home_folder, is_attachments_folder, file_size.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabFile.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabFile.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabFile.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabFile", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabFile.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem, Yetki ve İş Akışı</a></nav>
+<h1><code>tabFile</code> tablosu</h1>
+<p>Dosya ekleri. ERPNext veritabanında, Sistem, Yetki ve İş Akışı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>file_name</code></td><td>Dosya adı</td><td>varchar (140)</td></tr>
+<tr><td><code>is_private</code></td><td>Özel mi?</td><td>tinyint</td></tr>
+<tr><td><code>is_home_folder</code></td><td>Ana klasör mü?</td><td>tinyint</td></tr>
+<tr><td><code>is_attachments_folder</code></td><td>Ekler klasörü mü?</td><td>tinyint</td></tr>
+<tr><td><code>file_size</code></td><td>Dosya boyutu</td><td>bigint</td></tr>
+<tr><td><code>file_url</code></td><td>Dosya adresi</td><td>longtext</td></tr>
+<tr><td><code>thumbnail_url</code></td><td>Küçük resmin adresi</td><td>text</td></tr>
+<tr><td><code>folder</code></td><td>Klasör</td><td>varchar (255)</td></tr>
+<tr><td><code>is_folder</code></td><td>Klasör mü?</td><td>tinyint</td></tr>
+<tr><td><code>attached_to_doctype</code></td><td>Eklendiği belge türü</td><td>varchar (140)</td></tr>
+<tr><td><code>attached_to_name</code></td><td>Eklendiği belge</td><td>varchar (140)</td></tr>
+<tr><td><code>attached_to_field</code></td><td>Eklendiği alan</td><td>varchar (140)</td></tr>
+<tr><td><code>old_parent</code></td><td>Önceki üst kayıt (sistem)</td><td>varchar (140)</td></tr>
+<tr><td><code>content_hash</code></td><td>İçerik özeti (hash)</td><td>varchar (140)</td></tr>
+<tr><td><code>uploaded_to_dropbox</code></td><td>Dropbox&#x27;a yüklendi</td><td>tinyint</td></tr>
+<tr><td><code>uploaded_to_google_drive</code></td><td>Google Drive&#x27;a yüklendi</td><td>tinyint</td></tr>
+<tr><td><code>file_type</code></td><td>Dosya türü</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>folder</code></td><td><a href="tabFile.html"><code>tabFile</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>attached_to_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/19-sistem.md#tabfile">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabFile.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

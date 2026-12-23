@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabTask tablosu: Görevler | ERPNext</title>
+<meta name="description" content="ERPNext tabTask tablosu: Görevler. 36 alanın Türkçe açıklaması ve tipi: name, subject, project, issue, type, is_group.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTask.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTask.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTask.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabTask", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTask.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m14">Proje ve Zaman Çizelgesi</a></nav>
+<h1><code>tabTask</code> tablosu</h1>
+<p>Görevler. ERPNext veritabanında, Proje ve Zaman Çizelgesi modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>TASK-.YYYY.-.#####</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Konu</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>issue</code></td><td>Destek kaydı</td><td>varchar (140)</td></tr>
+<tr><td><code>type</code></td><td>Tür</td><td>varchar (140)</td></tr>
+<tr><td><code>is_group</code></td><td>Üst (grup) kayıt mı?</td><td>tinyint</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Open</code> Açık, <code>Working</code> Çalışılıyor, <code>Pending Review</code> İnceleme bekliyor, <code>Overdue</code> Gecikti, <code>Template</code> Şablon, <code>Completed</code> Tamamlandı, <code>Cancelled</code> İptal edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>priority</code></td><td>Öncelik (<code>Low</code> Düşük, <code>Medium</code> Orta, <code>High</code> Yüksek, <code>Urgent</code> Acil)</td><td>varchar (140)</td></tr>
+<tr><td><code>color</code></td><td>Renk</td><td>varchar (140)</td></tr>
+<tr><td><code>parent_task</code></td><td>Üst görev</td><td>varchar (140)</td></tr>
+<tr><td><code>exp_start_date</code></td><td>Beklenen başlangıç tarihi</td><td>datetime (6)</td></tr>
+<tr><td><code>expected_time</code></td><td>Beklenen süre (saat)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>task_weight</code></td><td>Ağırlık</td><td>decimal (21,9)</td></tr>
+<tr><td><code>exp_end_date</code></td><td>Beklenen bitiş tarihi</td><td>datetime (6)</td></tr>
+<tr><td><code>progress</code></td><td>İlerleme yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_milestone</code></td><td>Kilometre taşı mı?</td><td>tinyint</td></tr>
+<tr><td><code>description</code></td><td>Görev açıklaması</td><td>longtext</td></tr>
+<tr><td><code>depends_on_tasks</code></td><td>Bağlı olduğu görevler</td><td>longtext</td></tr>
+<tr><td><code>act_start_date</code></td><td>Gerçekleşen başlangıç tarihi (zaman çizelgesinden)</td><td>date</td></tr>
+<tr><td><code>actual_time</code></td><td>Gerçekleşen süre, saat (zaman çizelgesinden)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>act_end_date</code></td><td>Gerçekleşen bitiş tarihi (zaman çizelgesinden)</td><td>date</td></tr>
+<tr><td><code>total_costing_amount</code></td><td>Toplam maliyet tutarı (zaman çizelgesinden)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_billing_amount</code></td><td>Faturalanabilir toplam tutar (zaman çizelgesinden)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>review_date</code></td><td>İnceleme tarihi</td><td>date</td></tr>
+<tr><td><code>closing_date</code></td><td>Kapanış tarihi</td><td>date</td></tr>
+<tr><td><code>department</code></td><td>Departman</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>lft</code></td><td>Ağaçtaki sol sıra değeri</td><td>int</td></tr>
+<tr><td><code>rgt</code></td><td>Ağaçtaki sağ sıra değeri</td><td>int</td></tr>
+<tr><td><code>old_parent</code></td><td>Önceki üst kayıt</td><td>varchar (140)</td></tr>
+<tr><td><code>completed_by</code></td><td>Tamamlayan</td><td>varchar (140)</td></tr>
+<tr><td><code>is_template</code></td><td>Şablon mu?</td><td>tinyint</td></tr>
+<tr><td><code>start</code></td><td>Başlama süresi (gün)</td><td>int</td></tr>
+<tr><td><code>duration</code></td><td>Süre (gün)</td><td>int</td></tr>
+<tr><td><code>completed_on</code></td><td>Tamamlanma tarihi</td><td>date</td></tr>
+<tr><td><code>template_task</code></td><td>Şablon görev</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>issue</code></td><td><a href="tabIssue.html"><code>tabIssue</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>type</code></td><td><a href="tabTask_Type.html"><code>tabTask Type</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>parent_task</code></td><td><a href="tabTask.html"><code>tabTask</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>department</code></td><td><a href="tabDepartment.html"><code>tabDepartment</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>completed_by</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTask_Depends_On.html"><code>tabTask Depends On</code></a></td><td>parent ile eşleşir, parentfield = &#x27;depends_on&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabProject_Template_Task.html"><code>tabProject Template Task</code></a>, <a href="tabTask_Depends_On.html"><code>tabTask Depends On</code></a>, <a href="tabDependent_Task.html"><code>tabDependent Task</code></a>, <a href="tabTimesheet_Detail.html"><code>tabTimesheet Detail</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/15-proje.md#tabtask">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabTask.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabProduction Plan table: Production plan | ERPNext</title>
+<meta name="description" content="ERPNext table tabProduction Plan: Production plan. Descriptions and types of its 32 fields: name, docstatus, naming_series, company, get_items_from, posting_date.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProduction_Plan.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProduction_Plan.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProduction_Plan.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabProduction Plan", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProduction_Plan.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m11">Manufacturing</a></nav>
+<h1><code>tabProduction Plan</code> table</h1>
+<p>Production plan. Part of the Manufacturing module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>MFG-PP-.YYYY.-</code></p>
+<p class="not">Fields not in version 15: <code>raw_material_group_warehouse</code>, <code>reserve_stock</code>, <code>consider_process_loss</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Naming Series</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>get_items_from</code></td><td>Get Items From (<code>Sales Order</code>, <code>Material Request</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Posting Date</td><td>date</td></tr>
+<tr><td><code>item_code</code></td><td>Item Code</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>from_date</code></td><td>From Date</td><td>date</td></tr>
+<tr><td><code>to_date</code></td><td>To Date</td><td>date</td></tr>
+<tr><td><code>include_non_stock_items</code></td><td>Include Non Stock Items</td><td>tinyint</td></tr>
+<tr><td><code>include_subcontracted_items</code></td><td>Include Subcontracted Items</td><td>tinyint</td></tr>
+<tr><td><code>ignore_existing_ordered_qty</code></td><td>Consider Projected Qty in Calculation (RM)</td><td>tinyint</td></tr>
+<tr><td><code>total_planned_qty</code></td><td>Total Planned Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_produced_qty</code></td><td>Total Produced Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Draft</code>, <code>Submitted</code>, <code>Not Started</code>, <code>In Process</code>, <code>Completed</code>, <code>Closed</code>, <code>Cancelled</code>, <code>Material Requested</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>for_warehouse</code></td><td>For Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>raw_material_group_warehouse</code></td><td>Raw Material Group Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_order_status</code></td><td>Sales Order Status (<code>To Deliver and Bill</code>, <code>To Bill</code>, <code>To Deliver</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>include_safety_stock</code></td><td>Include Safety Stock in Required Qty Calculation</td><td>tinyint</td></tr>
+<tr><td><code>combine_items</code></td><td>Consolidate Sales Order Items</td><td>tinyint</td></tr>
+<tr><td><code>from_delivery_date</code></td><td>From Delivery Date</td><td>date</td></tr>
+<tr><td><code>to_delivery_date</code></td><td>To Delivery Date</td><td>date</td></tr>
+<tr><td><code>combine_sub_items</code></td><td>Consolidate Sub Assembly Items</td><td>tinyint</td></tr>
+<tr><td><code>skip_available_sub_assembly_item</code></td><td>Consider Projected Qty in Calculation</td><td>tinyint</td></tr>
+<tr><td><code>sub_assembly_warehouse</code></td><td>Sub Assembly Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>consider_minimum_order_qty</code></td><td>Consider Minimum Order Qty</td><td>tinyint</td></tr>
+<tr><td><code>reserve_stock</code></td><td>Reserve Stock</td><td>tinyint</td></tr>
+<tr><td><code>consider_process_loss</code></td><td>Consider Process Loss</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabProduction_Plan.html"><code>tabProduction Plan</code></a></td><td>matches name</td></tr>
+<tr><td><code>for_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>raw_material_group_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>sub_assembly_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Sales_Order.html"><code>tabProduction Plan Sales Order</code></a></td><td>matches parent, parentfield = &#x27;sales_orders&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Material_Request.html"><code>tabProduction Plan Material Request</code></a></td><td>matches parent, parentfield = &#x27;material_requests&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Item.html"><code>tabProduction Plan Item</code></a></td><td>matches parent, parentfield = &#x27;po_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabMaterial_Request_Plan_Item.html"><code>tabMaterial Request Plan Item</code></a></td><td>matches parent, parentfield = &#x27;mr_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Material_Request_Warehouse.html"><code>tabProduction Plan Material Request Warehouse</code></a></td><td>matches parent, parentfield = &#x27;warehouses&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Item_Reference.html"><code>tabProduction Plan Item Reference</code></a></td><td>matches parent, parentfield = &#x27;prod_plan_references&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Sub_Assembly_Item.html"><code>tabProduction Plan Sub Assembly Item</code></a></td><td>matches parent, parentfield = &#x27;sub_assembly_items&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a>, <a href="tabWork_Order.html"><code>tabWork Order</code></a>, <a href="tabProduction_Plan_Item.html"><code>tabProduction Plan Item</code></a>, <a href="tabProduction_Plan_Item_Reference.html"><code>tabProduction Plan Item Reference</code></a>, <a href="tabProduction_Plan_Sub_Assembly_Item.html"><code>tabProduction Plan Sub Assembly Item</code></a>, <a href="tabProduction_Plan_Sales_Order.html"><code>tabProduction Plan Sales Order</code></a>, <a href="tabProduction_Plan_Material_Request.html"><code>tabProduction Plan Material Request</code></a>, <a href="tabProduction_Plan_Material_Request_Warehouse.html"><code>tabProduction Plan Material Request Warehouse</code></a>, <a href="tabMaterial_Request_Plan_Item.html"><code>tabMaterial Request Plan Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/12-uretim.md#tabproduction-plan">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabProduction_Plan.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

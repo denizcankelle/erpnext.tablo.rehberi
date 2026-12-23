@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSerial and Batch Bundle tablosu: Belge satırının seri ve parti paketi | ERPNext</title>
+<meta name="description" content="ERPNext tabSerial and Batch Bundle tablosu: Belge satırının seri ve parti paketi. 23 alanın Türkçe açıklaması ve tipi: name, docstatus, company, item_group, has_serial_no, item_code.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSerial_and_Batch_Bundle.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSerial_and_Batch_Bundle.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSerial_and_Batch_Bundle.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSerial and Batch Bundle", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSerial_and_Batch_Bundle.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
+<h1><code>tabSerial and Batch Bundle</code> tablosu</h1>
+<p>Belge satırının seri ve parti paketi. ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not"><code>name</code> rastgele üretilir, anlam taşımaz.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>is_packed</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>item_group</code></td><td>Stok grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>has_serial_no</code></td><td>Seri numarası takibi var</td><td>tinyint</td></tr>
+<tr><td><code>item_code</code></td><td>Stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Stok adı</td><td>varchar (140)</td></tr>
+<tr><td><code>has_batch_no</code></td><td>Parti takibi var</td><td>tinyint</td></tr>
+<tr><td><code>voucher_type</code></td><td>Fiş türü</td><td>varchar (140)</td></tr>
+<tr><td><code>voucher_no</code></td><td>Fiş numarası; belge türü <code>voucher_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>is_cancelled</code></td><td>İptal edildi mi?</td><td>tinyint</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>avg_rate</code></td><td>Ortalama birim fiyat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_amount</code></td><td>Toplam tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_qty</code></td><td>Toplam adet</td><td>decimal (21,9)</td></tr>
+<tr><td><code>warehouse</code></td><td>Depo</td><td>varchar (140)</td></tr>
+<tr><td><code>type_of_transaction</code></td><td>İşlemin yönü (<code>Inward</code> Giriş, <code>Outward</code> Çıkış, <code>Maintenance</code> Bakım, <code>Asset Repair</code> Varlık onarımı)</td><td>varchar (140)</td></tr>
+<tr><td><code>is_rejected</code></td><td>Reddedildi mi?</td><td>tinyint</td></tr>
+<tr><td><code>voucher_detail_no</code></td><td>Fiş satırının numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>returned_against</code></td><td>İadenin bağlı olduğu belge</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Numara serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>is_packed</code></td><td>Paket satırı mı?</td><td>tinyint</td></tr>
+<tr><td><code>posting_datetime</code></td><td>Kayıt tarihi ve saati</td><td>datetime (6)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item_group</code></td><td><a href="tabItem_Group.html"><code>tabItem Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>voucher_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabSerial_and_Batch_Bundle.html"><code>tabSerial and Batch Bundle</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSerial_and_Batch_Entry.html"><code>tabSerial and Batch Entry</code></a></td><td>parent ile eşleşir, parentfield = &#x27;entries&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice_Item.html"><code>tabSales Invoice Item</code></a>, <a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabPOS_Invoice_Item.html"><code>tabPOS Invoice Item</code></a>, <a href="tabInstallation_Note_Item.html"><code>tabInstallation Note Item</code></a>, <a href="tabStock_Ledger_Entry.html"><code>tabStock Ledger Entry</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabDelivery_Note_Item.html"><code>tabDelivery Note Item</code></a>, <a href="tabPacked_Item.html"><code>tabPacked Item</code></a>, <a href="tabStock_Reconciliation_Item.html"><code>tabStock Reconciliation Item</code></a>, <a href="tabSerial_and_Batch_Entry.html"><code>tabSerial and Batch Entry</code></a>, <a href="tabPick_List_Item.html"><code>tabPick List Item</code></a>, <a href="tabJob_Card.html"><code>tabJob Card</code></a>, <a href="tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a>, <a href="tabSubcontracting_Receipt_Supplied_Item.html"><code>tabSubcontracting Receipt Supplied Item</code></a>, <a href="tabAsset_Capitalization_Stock_Item.html"><code>tabAsset Capitalization Stock Item</code></a>, <a href="tabAsset_Repair_Consumed_Item.html"><code>tabAsset Repair Consumed Item</code></a>, <a href="tabMaintenance_Schedule_Item.html"><code>tabMaintenance Schedule Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tabserial-and-batch-bundle">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabSerial_and_Batch_Bundle.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

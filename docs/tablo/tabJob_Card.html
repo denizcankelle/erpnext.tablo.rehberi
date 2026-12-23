@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabJob Card tablosu: Operasyon iş kartı | ERPNext</title>
+<meta name="description" content="ERPNext tabJob Card tablosu: Operasyon iş kartı. 53 alanın Türkçe açıklaması ve tipi: name, docstatus, work_order, bom_no, workstation, operation.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabJob_Card.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabJob_Card.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabJob_Card.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabJob Card", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabJob_Card.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim</a></nav>
+<h1><code>tabJob Card</code> tablosu</h1>
+<p>Operasyon iş kartı. ERPNext veritabanında, Üretim modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>PO-JOB.#####</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>stock_uom</code>, <code>finished_good</code>, <code>target_warehouse</code>, <code>operation_row_id</code>, <code>source_warehouse</code>, <code>semi_fg_bom</code>, <code>is_subcontracted</code>, <code>manufactured_qty</code>, <code>skip_material_transfer</code>, <code>backflush_from_wip_warehouse</code>, <code>is_paused</code>, <code>track_semi_finished_goods</code>, <code>pending_qty</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>work_order</code></td><td>İş emri</td><td>varchar (140)</td></tr>
+<tr><td><code>bom_no</code></td><td>Son ürün ağacı</td><td>varchar (140)</td></tr>
+<tr><td><code>workstation</code></td><td>İş istasyonu</td><td>varchar (140)</td></tr>
+<tr><td><code>operation</code></td><td>Operasyon</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Kayıt tarihi</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>for_quantity</code></td><td>Üretilecek miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_uom</code></td><td>Stok birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>wip_warehouse</code></td><td>Yarı mamul deposu (WIP)</td><td>varchar (140)</td></tr>
+<tr><td><code>total_completed_qty</code></td><td>Tamamlanan toplam miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_time_in_mins</code></td><td>Toplam süre (dakika)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>operation_id</code></td><td>Operasyon kimliği</td><td>varchar (140)</td></tr>
+<tr><td><code>transferred_qty</code></td><td>Aktarılan hammaddeler</td><td>decimal (21,9)</td></tr>
+<tr><td><code>requested_qty</code></td><td>Talep edilen miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>remarks</code></td><td>Açıklamalar</td><td>text</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Open</code> Açık, <code>Work In Progress</code> Yapılmakta, <code>Partially Transferred</code> Kısmen aktarıldı, <code>Material Transferred</code> Malzeme aktarıldı, <code>On Hold</code> Beklemede, <code>Submitted</code> Onaylandı, <code>To Manufacture</code> Üretilecek, <code>Cancelled</code> İptal edildi, <code>Completed</code> Tamamlandı)</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Numara serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>production_item</code></td><td>Son ürün</td><td>varchar (140)</td></tr>
+<tr><td><code>barcode</code></td><td>Barkod</td><td>longtext</td></tr>
+<tr><td><code>item_name</code></td><td>Stok adı</td><td>varchar (140)</td></tr>
+<tr><td><code>sequence_id</code></td><td>Sıra numarası</td><td>int</td></tr>
+<tr><td><code>quality_inspection</code></td><td>Kalite muayenesi</td><td>varchar (140)</td></tr>
+<tr><td><code>hour_rate</code></td><td>Saat ücreti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_corrective_job_card</code></td><td>Düzeltici iş kartı mı?</td><td>tinyint</td></tr>
+<tr><td><code>for_job_card</code></td><td>İş kartı için</td><td>varchar (140)</td></tr>
+<tr><td><code>for_operation</code></td><td>Operasyon için</td><td>varchar (140)</td></tr>
+<tr><td><code>serial_no</code></td><td>Seri numarası</td><td>text</td></tr>
+<tr><td><code>batch_no</code></td><td>Parti numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>quality_inspection_template</code></td><td>Kalite muayenesi şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>workstation_type</code></td><td>İş istasyonu türü</td><td>varchar (140)</td></tr>
+<tr><td><code>expected_start_date</code></td><td>Beklenen başlangıç tarihi</td><td>datetime (6)</td></tr>
+<tr><td><code>expected_end_date</code></td><td>Beklenen bitiş tarihi</td><td>datetime (6)</td></tr>
+<tr><td><code>serial_and_batch_bundle</code></td><td>Seri ve parti paketi</td><td>varchar (140)</td></tr>
+<tr><td><code>process_loss_qty</code></td><td>Proses fire miktarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>time_required</code></td><td>Beklenen süre (dakika)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>actual_start_date</code></td><td>Gerçekleşen başlangıç tarihi</td><td>datetime (6)</td></tr>
+<tr><td><code>actual_end_date</code></td><td>Gerçekleşen bitiş tarihi</td><td>datetime (6)</td></tr>
+<tr><td><code>finished_good</code></td><td>Üretilecek stok</td><td>varchar (140)</td></tr>
+<tr><td><code>target_warehouse</code></td><td>Hedef depo</td><td>varchar (140)</td></tr>
+<tr><td><code>operation_row_id</code></td><td>Operasyon satırının kimliği</td><td>int</td></tr>
+<tr><td><code>source_warehouse</code></td><td>Kaynak depo</td><td>varchar (140)</td></tr>
+<tr><td><code>semi_fg_bom</code></td><td>Üretim ürün ağacı</td><td>varchar (140)</td></tr>
+<tr><td><code>is_subcontracted</code></td><td>Fason mu?</td><td>tinyint</td></tr>
+<tr><td><code>manufactured_qty</code></td><td>Üretilen miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>skip_material_transfer</code></td><td>Yarı mamule aktarımı atla</td><td>tinyint</td></tr>
+<tr><td><code>backflush_from_wip_warehouse</code></td><td>Malzemeyi yarı mamul deposundan düş</td><td>tinyint</td></tr>
+<tr><td><code>is_paused</code></td><td>Duraklatıldı mı?</td><td>tinyint</td></tr>
+<tr><td><code>track_semi_finished_goods</code></td><td>Operasyon başına üretilen ürün</td><td>tinyint</td></tr>
+<tr><td><code>pending_qty</code></td><td>Bekleyen miktar</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>work_order</code></td><td><a href="tabWork_Order.html"><code>tabWork Order</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>bom_no</code></td><td><a href="tabBOM.html"><code>tabBOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>workstation</code></td><td><a href="tabWorkstation.html"><code>tabWorkstation</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>operation</code></td><td><a href="tabOperation.html"><code>tabOperation</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>stock_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>wip_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabJob_Card.html"><code>tabJob Card</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>production_item</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>quality_inspection</code></td><td><a href="tabQuality_Inspection.html"><code>tabQuality Inspection</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>for_job_card</code></td><td><a href="tabJob_Card.html"><code>tabJob Card</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>for_operation</code></td><td><a href="tabOperation.html"><code>tabOperation</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>batch_no</code></td><td><a href="tabBatch.html"><code>tabBatch</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>quality_inspection_template</code></td><td><a href="tabQuality_Inspection_Template.html"><code>tabQuality Inspection Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>workstation_type</code></td><td><a href="tabWorkstation_Type.html"><code>tabWorkstation Type</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>serial_and_batch_bundle</code></td><td><a href="tabSerial_and_Batch_Bundle.html"><code>tabSerial and Batch Bundle</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>finished_good</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>target_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>source_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>semi_fg_bom</code></td><td><a href="tabBOM.html"><code>tabBOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabJob_Card_Time_Log.html"><code>tabJob Card Time Log</code></a></td><td>parent ile eşleşir, parentfield = &#x27;time_logs&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabJob_Card_Item.html"><code>tabJob Card Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabJob_Card_Operation.html"><code>tabJob Card Operation</code></a></td><td>parent ile eşleşir, parentfield = &#x27;sub_operations&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabJob_Card_Time_Log.html"><code>tabJob Card Time Log</code></a></td><td>parent ile eşleşir, parentfield = &#x27;employee&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabJob_Card_Scheduled_Time.html"><code>tabJob Card Scheduled Time</code></a></td><td>parent ile eşleşir, parentfield = &#x27;scheduled_time_logs&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabJob_Card_Secondary_Item.html"><code>tabJob Card Secondary Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;secondary_items&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabMaterial_Request.html"><code>tabMaterial Request</code></a>, <a href="tabJob_Card_Item.html"><code>tabJob Card Item</code></a>, <a href="tabJob_Card_Operation.html"><code>tabJob Card Operation</code></a>, <a href="tabJob_Card_Time_Log.html"><code>tabJob Card Time Log</code></a>, <a href="tabJob_Card_Scheduled_Time.html"><code>tabJob Card Scheduled Time</code></a>, <a href="tabJob_Card_Secondary_Item.html"><code>tabJob Card Secondary Item</code></a>, <a href="tabSubcontracting_Order_Item.html"><code>tabSubcontracting Order Item</code></a>, <a href="tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/12-uretim.md#tabjob-card">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabJob_Card.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

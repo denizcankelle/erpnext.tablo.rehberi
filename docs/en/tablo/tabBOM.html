@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBOM table: Bill of materials | ERPNext</title>
+<meta name="description" content="ERPNext table tabBOM: Bill of materials. Descriptions and types of its 55 fields: name, docstatus, item, item_name, image, uom.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBOM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBOM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBOM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBOM", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBOM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m11">Manufacturing</a></nav>
+<h1><code>tabBOM</code> table</h1>
+<p>Bill of materials. Part of the Manufacturing module in the ERPNext database.</p>
+<p class="not">Fields not in version 15: <code>track_semi_finished_goods</code>, <code>default_source_warehouse</code>, <code>default_target_warehouse</code>, <code>is_phantom_bom</code>, <code>secondary_items_cost</code>, <code>base_secondary_items_cost</code>, <code>cost_allocation</code>, <code>cost_allocation_per</code>, <code>backflush_based_on</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>item</code></td><td>Item to Manufacture</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Item Name</td><td>varchar (140)</td></tr>
+<tr><td><code>image</code></td><td>Image</td><td>text</td></tr>
+<tr><td><code>uom</code></td><td>Unit of Measure</td><td>varchar (140)</td></tr>
+<tr><td><code>quantity</code></td><td>Quantity (Output Qty)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_active</code></td><td>Is Active</td><td>tinyint</td></tr>
+<tr><td><code>is_default</code></td><td>Is Default</td><td>tinyint</td></tr>
+<tr><td><code>with_operations</code></td><td>With Operations</td><td>tinyint</td></tr>
+<tr><td><code>inspection_required</code></td><td>Quality Inspection Required</td><td>tinyint</td></tr>
+<tr><td><code>allow_alternative_item</code></td><td>Allow Alternative Item</td><td>tinyint</td></tr>
+<tr><td><code>set_rate_of_sub_assembly_item_based_on_bom</code></td><td>Set rate of sub-assembly item based on BOM</td><td>tinyint</td></tr>
+<tr><td><code>quality_inspection_template</code></td><td>Quality Inspection Template</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>transfer_material_against</code></td><td>Transfer Material Against (<code>Work Order</code>, <code>Job Card</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_rate</code></td><td>Conversion Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>rm_cost_as_per</code></td><td>Rate of Materials based on (<code>Valuation Rate</code>, <code>Last Purchase Rate</code>, <code>Price List</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>buying_price_list</code></td><td>Price List</td><td>varchar (140)</td></tr>
+<tr><td><code>routing</code></td><td>Routing</td><td>varchar (140)</td></tr>
+<tr><td><code>operating_cost</code></td><td>Operating cost</td><td>decimal (21,9)</td></tr>
+<tr><td><code>raw_material_cost</code></td><td>Raw Material Cost</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_operating_cost</code></td><td>Operating Cost (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_raw_material_cost</code></td><td>Raw Material Cost (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_cost</code></td><td>Total Cost</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total_cost</code></td><td>Total Cost (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Item Description</td><td>longtext</td></tr>
+<tr><td><code>show_in_website</code></td><td>Show In Website</td><td>tinyint</td></tr>
+<tr><td><code>route</code></td><td>Route</td><td>text</td></tr>
+<tr><td><code>website_image</code></td><td>Website Image</td><td>text</td></tr>
+<tr><td><code>thumbnail</code></td><td>Thumbnail</td><td>varchar (140)</td></tr>
+<tr><td><code>web_long_description</code></td><td>Website Description</td><td>longtext</td></tr>
+<tr><td><code>show_items</code></td><td>Show Items</td><td>tinyint</td></tr>
+<tr><td><code>show_operations</code></td><td>Show Operations</td><td>tinyint</td></tr>
+<tr><td><code>plc_conversion_rate</code></td><td>Price List Exchange Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>price_list_currency</code></td><td>Price List Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>has_variants</code></td><td>Has Variants</td><td>tinyint</td></tr>
+<tr><td><code>process_loss_percentage</code></td><td>% Process Loss</td><td>decimal (21,9)</td></tr>
+<tr><td><code>process_loss_qty</code></td><td>Process Loss Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>fg_based_operating_cost</code></td><td>Finished goods based operating cost</td><td>tinyint</td></tr>
+<tr><td><code>operating_cost_per_bom_quantity</code></td><td>Operating cost per BOM quantity</td><td>decimal (21,9)</td></tr>
+<tr><td><code>bom_creator</code></td><td>BOM Creator</td><td>varchar (140)</td></tr>
+<tr><td><code>bom_creator_item</code></td><td>BOM Creator Item</td><td>varchar (140)</td></tr>
+<tr><td><code>track_semi_finished_goods</code></td><td>Produce Item per Operation</td><td>tinyint</td></tr>
+<tr><td><code>default_source_warehouse</code></td><td>Default Source Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>default_target_warehouse</code></td><td>Default Target Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>is_phantom_bom</code></td><td>Is Phantom BOM</td><td>tinyint</td></tr>
+<tr><td><code>secondary_items_cost</code></td><td>Secondary Items Cost</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_secondary_items_cost</code></td><td>Secondary Items Cost (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>cost_allocation</code></td><td>Cost Allocation</td><td>decimal (21,9)</td></tr>
+<tr><td><code>cost_allocation_per</code></td><td>% Cost Allocation</td><td>decimal (21,9)</td></tr>
+<tr><td><code>backflush_based_on</code></td><td>Based On (<code>BOM</code>, <code>Material Transferred for Manufacture</code>)</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>item</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>quality_inspection_template</code></td><td><a href="tabQuality_Inspection_Template.html"><code>tabQuality Inspection Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>buying_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>matches name</td></tr>
+<tr><td><code>routing</code></td><td><a href="tabRouting.html"><code>tabRouting</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabBOM.html"><code>tabBOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>price_list_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>bom_creator</code></td><td><a href="tabBOM_Creator.html"><code>tabBOM Creator</code></a></td><td>matches name</td></tr>
+<tr><td><code>default_source_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>default_target_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBOM_Operation.html"><code>tabBOM Operation</code></a></td><td>matches parent, parentfield = &#x27;operations&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBOM_Item.html"><code>tabBOM Item</code></a></td><td>matches parent, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBOM_Explosion_Item.html"><code>tabBOM Explosion Item</code></a></td><td>matches parent, parentfield = &#x27;exploded_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBOM_Secondary_Item.html"><code>tabBOM Secondary Item</code></a></td><td>matches parent, parentfield = &#x27;secondary_items&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabSales_Order_Item.html"><code>tabSales Order Item</code></a>, <a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabItem.html"><code>tabItem</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabQuality_Inspection.html"><code>tabQuality Inspection</code></a>, <a href="tabBOM_Item.html"><code>tabBOM Item</code></a>, <a href="tabBOM_Operation.html"><code>tabBOM Operation</code></a>, <a href="tabBOM_Explosion_Item.html"><code>tabBOM Explosion Item</code></a>, <a href="tabBOM_Secondary_Item.html"><code>tabBOM Secondary Item</code></a>, <a href="tabBOM_Creator_Item.html"><code>tabBOM Creator Item</code></a>, <a href="tabBOM_Update_Log.html"><code>tabBOM Update Log</code></a>, <a href="tabWork_Order.html"><code>tabWork Order</code></a>, <a href="tabWork_Order_Operation.html"><code>tabWork Order Operation</code></a>, <a href="tabJob_Card.html"><code>tabJob Card</code></a>, <a href="tabProduction_Plan_Item.html"><code>tabProduction Plan Item</code></a>, <a href="tabProduction_Plan_Sub_Assembly_Item.html"><code>tabProduction Plan Sub Assembly Item</code></a>, <a href="tabMaterial_Request_Plan_Item.html"><code>tabMaterial Request Plan Item</code></a>, <a href="tabMaster_Production_Schedule_Item.html"><code>tabMaster Production Schedule Item</code></a>, <a href="tabSubcontracting_BOM.html"><code>tabSubcontracting BOM</code></a>, <a href="tabSubcontracting_Order_Item.html"><code>tabSubcontracting Order Item</code></a>, <a href="tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a>, <a href="tabSubcontracting_Inward_Order_Item.html"><code>tabSubcontracting Inward Order Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/12-uretim.md#tabbom">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabBOM.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

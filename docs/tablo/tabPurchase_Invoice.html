@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPurchase Invoice tablosu: Alış faturası | ERPNext</title>
+<meta name="description" content="ERPNext tabPurchase Invoice tablosu: Alış faturası. 128 alanın Türkçe açıklaması ve tipi: name, docstatus, naming_series, supplier, supplier_name, tax_id.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPurchase_Invoice.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPurchase_Invoice.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPurchase_Invoice.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPurchase Invoice", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPurchase_Invoice.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m1">Fatura ve Vergi</a></nav>
+<h1><code>tabPurchase Invoice</code> tablosu</h1>
+<p>Alış faturası. ERPNext veritabanında, Fatura ve Vergi modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>ACC-PINV-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>sender</code>, <code>claimed_landed_cost_amount</code>, <code>tax_withholding_group</code>, <code>ignore_tax_withholding_threshold</code>, <code>override_tax_withholding_entries</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier</code></td><td>Tedarikçi</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_name</code></td><td>Tedarikçi adı</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_id</code></td><td>Vergi numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>due_date</code></td><td>Vade tarihi</td><td>date</td></tr>
+<tr><td><code>is_paid</code></td><td>Ödendi mi?</td><td>tinyint</td></tr>
+<tr><td><code>is_return</code></td><td>İade mi (borç dekontu)?</td><td>tinyint</td></tr>
+<tr><td><code>apply_tds</code></td><td>Stopaj hesabına kat</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Kayıt tarihi</td><td>date</td></tr>
+<tr><td><code>posting_time</code></td><td>Kayıt saati</td><td>time (6)</td></tr>
+<tr><td><code>set_posting_time</code></td><td>Kayıt tarihini ve saatini elle gir</td><td>tinyint</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>on_hold</code></td><td>Faturayı beklet</td><td>tinyint</td></tr>
+<tr><td><code>release_date</code></td><td>Serbest bırakma tarihi</td><td>date</td></tr>
+<tr><td><code>hold_comment</code></td><td>Bekletme nedeni</td><td>text</td></tr>
+<tr><td><code>bill_no</code></td><td>Tedarikçi faturasının numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>bill_date</code></td><td>Tedarikçi faturasının tarihi</td><td>date</td></tr>
+<tr><td><code>return_against</code></td><td>İade edilen alış faturası</td><td>varchar (140)</td></tr>
+<tr><td><code>update_billed_amount_in_purchase_order</code></td><td>Satınalma siparişindeki faturalanan tutarı güncelle</td><td>tinyint</td></tr>
+<tr><td><code>update_billed_amount_in_purchase_receipt</code></td><td>Alış irsaliyesindeki faturalanan tutarı güncelle</td><td>tinyint</td></tr>
+<tr><td><code>supplier_address</code></td><td>Seçilen tedarikçi adresi</td><td>varchar (140)</td></tr>
+<tr><td><code>address_display</code></td><td>Adres</td><td>longtext</td></tr>
+<tr><td><code>contact_person</code></td><td>İlgili kişi (görünen ad)</td><td>varchar (140)</td></tr>
+<tr><td><code>contact_display</code></td><td>İlgili kişi</td><td>text</td></tr>
+<tr><td><code>contact_mobile</code></td><td>Cep numarası</td><td>text</td></tr>
+<tr><td><code>contact_email</code></td><td>İlgili kişinin e-postası</td><td>text</td></tr>
+<tr><td><code>shipping_address</code></td><td>Seçilen teslimat adresi</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_address_display</code></td><td>Teslimat adresi bilgisi</td><td>longtext</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_rate</code></td><td>Döviz kuru</td><td>decimal (21,9)</td></tr>
+<tr><td><code>buying_price_list</code></td><td>Fiyat listesi</td><td>varchar (140)</td></tr>
+<tr><td><code>price_list_currency</code></td><td>Fiyat listesinin para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>plc_conversion_rate</code></td><td>Fiyat listesi kuru</td><td>decimal (21,9)</td></tr>
+<tr><td><code>ignore_pricing_rule</code></td><td>Fiyat kuralını uygulama</td><td>tinyint</td></tr>
+<tr><td><code>set_warehouse</code></td><td>Kabul deposunu toplu ata</td><td>varchar (140)</td></tr>
+<tr><td><code>rejected_warehouse</code></td><td>Ret deposu</td><td>varchar (140)</td></tr>
+<tr><td><code>is_subcontracted</code></td><td>Fason mu?</td><td>tinyint</td></tr>
+<tr><td><code>update_stock</code></td><td>Stoku güncelle</td><td>tinyint</td></tr>
+<tr><td><code>scan_barcode</code></td><td>Barkod okutma alanı</td><td>varchar (140)</td></tr>
+<tr><td><code>total_qty</code></td><td>Toplam miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total</code></td><td>Toplam (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_net_total</code></td><td>Net toplam (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total</code></td><td>Toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>net_total</code></td><td>Net toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_net_weight</code></td><td>Toplam net ağırlık</td><td>decimal (21,9)</td></tr>
+<tr><td><code>tax_category</code></td><td>Vergi kategorisi</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_rule</code></td><td>Kargo kuralı</td><td>varchar (140)</td></tr>
+<tr><td><code>taxes_and_charges</code></td><td>Alış vergi ve masraf şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>other_charges_calculation</code></td><td>Vergi ve masraf hesabı</td><td>longtext</td></tr>
+<tr><td><code>base_taxes_and_charges_added</code></td><td>Eklenen vergi ve masraflar (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_taxes_and_charges_deducted</code></td><td>Düşülen vergi ve masraflar (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total_taxes_and_charges</code></td><td>Vergi ve masraflar toplamı (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>taxes_and_charges_added</code></td><td>Eklenen vergi ve masraflar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>taxes_and_charges_deducted</code></td><td>Düşülen vergi ve masraflar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_taxes_and_charges</code></td><td>Vergi ve masraflar toplamı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>apply_discount_on</code></td><td>Ek indirimin uygulanacağı tutar (<code>Grand Total</code> Genel toplam, <code>Net Total</code> Net toplam)</td><td>varchar (140)</td></tr>
+<tr><td><code>base_discount_amount</code></td><td>Ek indirim tutarı (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>additional_discount_percentage</code></td><td>Ek indirim yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>discount_amount</code></td><td>Ek indirim tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_grand_total</code></td><td>Genel toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_rounding_adjustment</code></td><td>Yuvarlama düzeltmesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_rounded_total</code></td><td>Yuvarlanmış toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_in_words</code></td><td>Yazıyla</td><td>varchar (240)</td></tr>
+<tr><td><code>grand_total</code></td><td>Genel toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>rounding_adjustment</code></td><td>Yuvarlama düzeltmesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>rounded_total</code></td><td>Yuvarlanmış toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>in_words</code></td><td>Yazıyla</td><td>varchar (240)</td></tr>
+<tr><td><code>total_advance</code></td><td>Avans toplamı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>outstanding_amount</code></td><td>Açık tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>disable_rounded_total</code></td><td>Yuvarlanmış toplamı kapat</td><td>tinyint</td></tr>
+<tr><td><code>mode_of_payment</code></td><td>Ödeme şekli</td><td>varchar (140)</td></tr>
+<tr><td><code>cash_bank_account</code></td><td>Kasa veya banka hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>clearance_date</code></td><td>Bankada gerçekleşme (valör) tarihi</td><td>date</td></tr>
+<tr><td><code>paid_amount</code></td><td>Ödenen tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_paid_amount</code></td><td>Ödenen tutar (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>write_off_amount</code></td><td>Silinen tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_write_off_amount</code></td><td>Silinen tutar (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>write_off_account</code></td><td>Silme (zarar yazma) hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>write_off_cost_center</code></td><td>Silme masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>allocate_advances_automatically</code></td><td>Avansları getir ve dağıt (FIFO)</td><td>tinyint</td></tr>
+<tr><td><code>payment_terms_template</code></td><td>Ödeme koşulu şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>tc_name</code></td><td>Koşullar</td><td>varchar (140)</td></tr>
+<tr><td><code>terms</code></td><td>Şartlar ve koşullar</td><td>longtext</td></tr>
+<tr><td><code>letter_head</code></td><td>Antet</td><td>varchar (140)</td></tr>
+<tr><td><code>group_same_items</code></td><td>Aynı stokları grupla</td><td>tinyint</td></tr>
+<tr><td><code>select_print_heading</code></td><td>Baskı başlığı</td><td>varchar (140)</td></tr>
+<tr><td><code>language</code></td><td>Baskı dili</td><td>varchar (140)</td></tr>
+<tr><td><code>is_internal_supplier</code></td><td>Grup içi tedarikçi mi?</td><td>tinyint</td></tr>
+<tr><td><code>credit_to</code></td><td>Alacaklandırılan hesap</td><td>varchar (140)</td></tr>
+<tr><td><code>party_account_currency</code></td><td>Cari hesabın para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>is_opening</code></td><td>Açılış fişi mi? (<code>No</code> Hayır, <code>Yes</code> Evet)</td><td>varchar (140)</td></tr>
+<tr><td><code>against_expense_account</code></td><td>Karşı gider hesabı</td><td>text</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Return</code> İade, <code>Debit Note Issued</code> Borç dekontu kesildi, <code>Submitted</code> Onaylandı, <code>Paid</code> Ödendi, <code>Partly Paid</code> Kısmen ödendi, <code>Unpaid</code> Ödenmedi, <code>Overdue</code> Gecikti, <code>Cancelled</code> İptal edildi, <code>Internal Transfer</code> Hesaplar arası aktarım)</td><td>varchar (140)</td></tr>
+<tr><td><code>inter_company_invoice_reference</code></td><td>Şirketler arası fatura bağlantısı</td><td>varchar (140)</td></tr>
+<tr><td><code>remarks</code></td><td>Açıklamalar</td><td>text</td></tr>
+<tr><td><code>from_date</code></td><td>Başlangıç tarihi</td><td>date</td></tr>
+<tr><td><code>to_date</code></td><td>Bitiş tarihi bilgisi</td><td>date</td></tr>
+<tr><td><code>auto_repeat</code></td><td>Otomatik tekrar kaydı</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_address</code></td><td>Seçilen fatura adresi</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_address_display</code></td><td>Fatura adresi</td><td>longtext</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>unrealized_profit_loss_account</code></td><td>Gerçekleşmemiş kâr veya zarar hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>represents_company</code></td><td>Temsil ettiği şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>set_from_warehouse</code></td><td>Çıkış deposunu toplu ata</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_warehouse</code></td><td>Tedarikçi deposu</td><td>varchar (140)</td></tr>
+<tr><td><code>per_received</code></td><td>Teslim alınma yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>ignore_default_payment_terms_template</code></td><td>Varsayılan ödeme koşulunu kullanma</td><td>tinyint</td></tr>
+<tr><td><code>subscription</code></td><td>Abonelik</td><td>varchar (140)</td></tr>
+<tr><td><code>is_old_subcontracting_flow</code></td><td>Eski fason yapısı mı?</td><td>tinyint</td></tr>
+<tr><td><code>incoterm</code></td><td>Teslim şekli (Incoterm)</td><td>varchar (140)</td></tr>
+<tr><td><code>named_place</code></td><td>Teslim yeri</td><td>varchar (140)</td></tr>
+<tr><td><code>only_include_allocated_payments</code></td><td>Yalnızca dağıtılan ödemeleri al</td><td>tinyint</td></tr>
+<tr><td><code>use_company_roundoff_cost_center</code></td><td>Yuvarlamada şirketin yuvarlama masraf merkezini kullan</td><td>tinyint</td></tr>
+<tr><td><code>use_transaction_date_exchange_rate</code></td><td>İşlem tarihindeki kuru kullan</td><td>tinyint</td></tr>
+<tr><td><code>supplier_group</code></td><td>Tedarikçi grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>update_outstanding_for_self</code></td><td>Açık tutarı kendi üzerinde güncelle</td><td>tinyint</td></tr>
+<tr><td><code>sender</code></td><td>Gönderen</td><td>varchar (140)</td></tr>
+<tr><td><code>dispatch_address_display</code></td><td>Sevk adresi</td><td>longtext</td></tr>
+<tr><td><code>dispatch_address</code></td><td>Seçilen sevk adresi</td><td>varchar (140)</td></tr>
+<tr><td><code>claimed_landed_cost_amount</code></td><td>Dağıtılan ek alış maliyeti (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td>Stopaj grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>ignore_tax_withholding_threshold</code></td><td>Stopaj alt sınırını dikkate alma</td><td>tinyint</td></tr>
+<tr><td><code>override_tax_withholding_entries</code></td><td>Stopaj kayıtlarını elle düzenle</td><td>tinyint</td></tr>
+<tr><td><code>title</code></td><td>Başlık</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>return_against</code></td><td><a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>contact_person</code></td><td><a href="tabContact.html"><code>tabContact</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>shipping_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>buying_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>price_list_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>set_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>rejected_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tax_category</code></td><td><a href="tabTax_Category.html"><code>tabTax Category</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>shipping_rule</code></td><td><a href="tabShipping_Rule.html"><code>tabShipping Rule</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>taxes_and_charges</code></td><td><a href="tabPurchase_Taxes_and_Charges_Template.html"><code>tabPurchase Taxes and Charges Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>mode_of_payment</code></td><td><a href="tabMode_of_Payment.html"><code>tabMode of Payment</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cash_bank_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>write_off_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>write_off_cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>payment_terms_template</code></td><td><a href="tabPayment_Terms_Template.html"><code>tabPayment Terms Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tc_name</code></td><td><a href="tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>credit_to</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>party_account_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>inter_company_invoice_reference</code></td><td><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>auto_repeat</code></td><td><a href="tabAuto_Repeat.html"><code>tabAuto Repeat</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>billing_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>unrealized_profit_loss_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>represents_company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>set_from_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>subscription</code></td><td><a href="tabSubscription.html"><code>tabSubscription</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>incoterm</code></td><td><a href="tabIncoterm.html"><code>tabIncoterm</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier_group</code></td><td><a href="tabSupplier_Group.html"><code>tabSupplier Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>dispatch_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td><a href="tabTax_Withholding_Group.html"><code>tabTax Withholding Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPricing_Rule_Detail.html"><code>tabPricing Rule Detail</code></a></td><td>parent ile eşleşir, parentfield = &#x27;pricing_rules&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPurchase_Receipt_Item_Supplied.html"><code>tabPurchase Receipt Item Supplied</code></a></td><td>parent ile eşleşir, parentfield = &#x27;supplied_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPurchase_Taxes_and_Charges.html"><code>tabPurchase Taxes and Charges</code></a></td><td>parent ile eşleşir, parentfield = &#x27;taxes&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPurchase_Invoice_Advance.html"><code>tabPurchase Invoice Advance</code></a></td><td>parent ile eşleşir, parentfield = &#x27;advances&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPayment_Schedule.html"><code>tabPayment Schedule</code></a></td><td>parent ile eşleşir, parentfield = &#x27;payment_schedule&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabItem_Wise_Tax_Detail.html"><code>tabItem Wise Tax Detail</code></a></td><td>parent ile eşleşir, parentfield = &#x27;item_wise_tax_details&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a></td><td>parent ile eşleşir, parentfield = &#x27;tax_withholding_entries&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabPurchase_Invoice_Advance.html"><code>tabPurchase Invoice Advance</code></a>, <a href="tabPurchase_Taxes_and_Charges.html"><code>tabPurchase Taxes and Charges</code></a>, <a href="tabItem_Wise_Tax_Detail.html"><code>tabItem Wise Tax Detail</code></a>, <a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a>, <a href="tabPayment_Schedule.html"><code>tabPayment Schedule</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPricing_Rule_Detail.html"><code>tabPricing Rule Detail</code></a>, <a href="tabPurchase_Receipt_Item_Supplied.html"><code>tabPurchase Receipt Item Supplied</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabLanded_Cost_Vendor_Invoice.html"><code>tabLanded Cost Vendor Invoice</code></a>, <a href="tabAsset.html"><code>tabAsset</code></a>, <a href="tabAsset_Repair_Purchase_Invoice.html"><code>tabAsset Repair Purchase Invoice</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/02-fatura-vergi.md#tabpurchase-invoice">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabPurchase_Invoice.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

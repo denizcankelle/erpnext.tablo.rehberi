@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBank Transaction table: Bank statement transactions | ERPNext</title>
+<meta name="description" content="ERPNext table tabBank Transaction: Bank statement transactions. Descriptions and types of its 26 fields: name, docstatus, naming_series, date, status, bank_account.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Transaction.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Transaction.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Transaction.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBank Transaction", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Transaction.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m2">Payments and Banking</a></nav>
+<h1><code>tabBank Transaction</code> table</h1>
+<p>Bank statement transactions. Part of the Payments and Banking module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>ACC-BTN-.YYYY.-</code></p>
+<p class="not">Fields not in version 15: <code>is_rule_evaluated</code>, <code>matched_transaction_rule</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>date</code></td><td>Date</td><td>date</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Pending</code>, <code>Settled</code>, <code>Unreconciled</code>, <code>Reconciled</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account</code></td><td>Bank Account</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>text</td></tr>
+<tr><td><code>reference_number</code></td><td>Reference Number</td><td>text</td></tr>
+<tr><td><code>transaction_id</code></td><td>Transaction ID</td><td>varchar (140)</td></tr>
+<tr><td><code>allocated_amount</code></td><td>Allocated Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>unallocated_amount</code></td><td>Unallocated Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>party_type</code></td><td>Party Type</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Party; document type is in <code>party_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>deposit</code></td><td>Deposit</td><td>decimal (21,9)</td></tr>
+<tr><td><code>withdrawal</code></td><td>Withdrawal</td><td>decimal (21,9)</td></tr>
+<tr><td><code>transaction_type</code></td><td>Transaction Type</td><td>varchar (50)</td></tr>
+<tr><td><code>bank_party_name</code></td><td>Party Name/Account Holder (Bank Statement)</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_party_iban</code></td><td>Party IBAN (Bank Statement)</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_party_account_number</code></td><td>Party Account No. (Bank Statement)</td><td>varchar (140)</td></tr>
+<tr><td><code>included_fee</code></td><td>Included Fee</td><td>decimal (21,9)</td></tr>
+<tr><td><code>excluded_fee</code></td><td>Excluded Fee</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_rule_evaluated</code></td><td>Is Rule Evaluated</td><td>tinyint</td></tr>
+<tr><td><code>matched_transaction_rule</code></td><td>Matched Transaction Rule</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabBank_Transaction.html"><code>tabBank Transaction</code></a></td><td>matches name</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>matched_transaction_rule</code></td><td><a href="tabBank_Transaction_Rule.html"><code>tabBank Transaction Rule</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBank_Transaction_Payments.html"><code>tabBank Transaction Payments</code></a></td><td>matches parent, parentfield = &#x27;payment_entries&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabBank_Transaction_Payments.html"><code>tabBank Transaction Payments</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/03-odeme-banka.md#tabbank-transaction">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabBank_Transaction.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

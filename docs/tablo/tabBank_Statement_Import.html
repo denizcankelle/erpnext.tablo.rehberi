@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBank Statement Import tablosu: Banka ekstresi yükleme | ERPNext</title>
+<meta name="description" content="ERPNext tabBank Statement Import tablosu: Banka ekstresi yükleme. 18 alanın Türkçe açıklaması ve tipi: name, company, bank_account, bank, import_file, template_options.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Statement_Import.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Statement_Import.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Statement_Import.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBank Statement Import", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Statement_Import.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m2">Ödeme ve Banka</a></nav>
+<h1><code>tabBank Statement Import</code> tablosu</h1>
+<p>Banka ekstresi yükleme. ERPNext veritabanında, Ödeme ve Banka modülünde yer alır.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>use_csv_sniffer</code>, <code>import_mt940_fromat</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account</code></td><td>Banka hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>bank</code></td><td>Banka</td><td>varchar (140)</td></tr>
+<tr><td><code>import_file</code></td><td>Yüklenen dosya</td><td>text</td></tr>
+<tr><td><code>template_options</code></td><td>Şablon seçenekleri</td><td>longtext</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Pending</code> Bekliyor, <code>Success</code> Başarılı, <code>Partial Success</code> Kısmen başarılı, <code>Error</code> Hata)</td><td>varchar (140)</td></tr>
+<tr><td><code>template_warnings</code></td><td>Şablon uyarıları</td><td>longtext</td></tr>
+<tr><td><code>show_failed_logs</code></td><td>Hatalı kayıtları göster</td><td>tinyint</td></tr>
+<tr><td><code>google_sheets_url</code></td><td>Google E-Tablolar&#x27;dan al</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Belge türü</td><td>varchar (140)</td></tr>
+<tr><td><code>import_type</code></td><td>Yükleme türü (<code>Insert New Records</code> Yeni kayıt ekle, <code>Update Existing Records</code> Var olan kayıtları güncelle)</td><td>varchar (140)</td></tr>
+<tr><td><code>submit_after_import</code></td><td>Yükledikten sonra onayla</td><td>tinyint</td></tr>
+<tr><td><code>mute_emails</code></td><td>E-posta gönderme</td><td>tinyint</td></tr>
+<tr><td><code>custom_delimiters</code></td><td>Özel ayırıcı kullan</td><td>tinyint</td></tr>
+<tr><td><code>delimiter_options</code></td><td>Ayırıcı seçenekleri</td><td>varchar (140)</td></tr>
+<tr><td><code>use_csv_sniffer</code></td><td>CSV biçimini otomatik algıla</td><td>tinyint</td></tr>
+<tr><td><code>import_mt940_fromat</code></td><td>MT940 dosyası olarak al</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>bank</code></td><td><a href="tabBank.html"><code>tabBank</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/03-odeme-banka.md#tabbank-statement-import">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabBank_Statement_Import.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

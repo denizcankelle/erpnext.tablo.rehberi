@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBank Account table: Bank accounts of the company and parties | ERPNext</title>
+<meta name="description" content="ERPNext table tabBank Account: Bank accounts of the company and parties. Descriptions and types of its 20 fields: name, account_name, account, bank, account_type, account_subtype.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Account.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Account.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Account.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBank Account", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Account.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m2">Payments and Banking</a></nav>
+<h1><code>tabBank Account</code> table</h1>
+<p>Bank accounts of the company and parties. Part of the Payments and Banking module in the ERPNext database.</p>
+<p class="not">Fields not in version 15: <code>statement_password</code>, <code>is_credit_card</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>account_name</code></td><td>Account Name</td><td>varchar (140)</td></tr>
+<tr><td><code>account</code></td><td>Company Account</td><td>varchar (140)</td></tr>
+<tr><td><code>bank</code></td><td>Bank</td><td>varchar (140)</td></tr>
+<tr><td><code>account_type</code></td><td>Account Type</td><td>varchar (140)</td></tr>
+<tr><td><code>account_subtype</code></td><td>Account Subtype</td><td>varchar (140)</td></tr>
+<tr><td><code>is_default</code></td><td>Is Default Account</td><td>tinyint</td></tr>
+<tr><td><code>is_company_account</code></td><td>Is Company Account</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>party_type</code></td><td>Party Type</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Party; document type is in <code>party_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>iban</code></td><td>IBAN</td><td>varchar (34)</td></tr>
+<tr><td><code>bank_account_no</code></td><td>Bank Account No</td><td>varchar (30)</td></tr>
+<tr><td><code>statement_password</code></td><td>Statement PDF Password</td><td>text</td></tr>
+<tr><td><code>integration_id</code></td><td>Integration ID</td><td>varchar (140)</td></tr>
+<tr><td><code>last_integration_date</code></td><td>Last Integration Date</td><td>date</td></tr>
+<tr><td><code>mask</code></td><td>Mask</td><td>varchar (140)</td></tr>
+<tr><td><code>branch_code</code></td><td>Branch Code</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Disabled</td><td>tinyint</td></tr>
+<tr><td><code>is_credit_card</code></td><td>Is Credit Card</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>bank</code></td><td><a href="tabBank.html"><code>tabBank</code></a></td><td>matches name</td></tr>
+<tr><td><code>account_type</code></td><td><a href="tabBank_Account_Type.html"><code>tabBank Account Type</code></a></td><td>matches name</td></tr>
+<tr><td><code>account_subtype</code></td><td><a href="tabBank_Account_Subtype.html"><code>tabBank Account Subtype</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabJournal_Entry_Account.html"><code>tabJournal Entry Account</code></a>, <a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a>, <a href="tabPayment_Request.html"><code>tabPayment Request</code></a>, <a href="tabPayment_Order.html"><code>tabPayment Order</code></a>, <a href="tabPayment_Order_Reference.html"><code>tabPayment Order Reference</code></a>, <a href="tabBank_Account_Balance.html"><code>tabBank Account Balance</code></a>, <a href="tabBank_Transaction.html"><code>tabBank Transaction</code></a>, <a href="tabBank_Statement_Import.html"><code>tabBank Statement Import</code></a>, <a href="tabBank_Statement_Import_Log.html"><code>tabBank Statement Import Log</code></a>, <a href="tabBank_Guarantee.html"><code>tabBank Guarantee</code></a>, <a href="tabCustomer.html"><code>tabCustomer</code></a>, <a href="tabSupplier.html"><code>tabSupplier</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/03-odeme-banka.md#tabbank-account">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabBank_Account.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

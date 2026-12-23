@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSerial No tablosu: Seri numaraları | ERPNext</title>
+<meta name="description" content="ERPNext tabSerial No tablosu: Seri numaraları. 25 alanın Türkçe açıklaması ve tipi: name, serial_no, item_code, item_name, description, item_group.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSerial_No.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSerial_No.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSerial_No.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSerial No", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSerial_No.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
+<h1><code>tabSerial No</code> tablosu</h1>
+<p>Seri numaraları. ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>serial_no</code> alanından gelir.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>reference_doctype</code>, <code>reference_name</code>, <code>posting_date</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>serial_no</code></td><td>Seri numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>item_code</code></td><td>Stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Stok adı</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>item_group</code></td><td>Stok grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>brand</code></td><td>Marka</td><td>varchar (140)</td></tr>
+<tr><td><code>asset</code></td><td>Varlık</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_status</code></td><td>Varlık durumu (<code>Issue</code> Verme, <code>Receipt</code> Alma, <code>Transfer</code> Aktarım)</td><td>varchar (140)</td></tr>
+<tr><td><code>location</code></td><td>Yer</td><td>varchar (140)</td></tr>
+<tr><td><code>employee</code></td><td>Çalışan</td><td>varchar (140)</td></tr>
+<tr><td><code>maintenance_status</code></td><td>Bakım durumu (<code>Under Warranty</code> Garantide, <code>Out of Warranty</code> Garantisi bitti, <code>Under AMC</code> Bakım sözleşmesinde, <code>Out of AMC</code> Bakım sözleşmesi bitti)</td><td>varchar (140)</td></tr>
+<tr><td><code>warranty_period</code></td><td>Garanti süresi (gün)</td><td>int</td></tr>
+<tr><td><code>warranty_expiry_date</code></td><td>Garanti bitiş tarihi</td><td>date</td></tr>
+<tr><td><code>amc_expiry_date</code></td><td>Bakım sözleşmesinin (AMC) bitiş tarihi</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>work_order</code></td><td>İş emri</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Depo</td><td>varchar (140)</td></tr>
+<tr><td><code>batch_no</code></td><td>Parti numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_rate</code></td><td>Giriş birim maliyeti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Active</code> Etkin, <code>Inactive</code> Pasif, <code>Consumed</code> Tüketildi, <code>Delivered</code> Teslim edildi, <code>Expired</code> Süresi doldu)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Müşteri</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Kaynak belgenin türü</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Kaynak belgenin adı; belge türü <code>reference_doctype</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Kayıt tarihi</td><td>date</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item_group</code></td><td><a href="tabItem_Group.html"><code>tabItem Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>brand</code></td><td><a href="tabBrand.html"><code>tabBrand</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>asset</code></td><td><a href="tabAsset.html"><code>tabAsset</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>location</code></td><td><a href="tabLocation.html"><code>tabLocation</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>employee</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>work_order</code></td><td><a href="tabWork_Order.html"><code>tabWork Order</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>batch_no</code></td><td><a href="tabBatch.html"><code>tabBatch</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSerial_and_Batch_Entry.html"><code>tabSerial and Batch Entry</code></a>, <a href="tabQuality_Inspection.html"><code>tabQuality Inspection</code></a>, <a href="tabWarranty_Claim.html"><code>tabWarranty Claim</code></a>, <a href="tabMaintenance_Visit_Purpose.html"><code>tabMaintenance Visit Purpose</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tabserial-no">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabSerial_No.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

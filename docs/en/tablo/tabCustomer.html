@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabCustomer table: Customers | ERPNext</title>
+<meta name="description" content="ERPNext table tabCustomer: Customers. Descriptions and types of its 47 fields: name, naming_series, customer_name, alias, gender, customer_type.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCustomer.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCustomer.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCustomer.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabCustomer", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCustomer.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m5">Selling</a></nav>
+<h1><code>tabCustomer</code> table</h1>
+<p>Customers. Part of the Selling module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>CUST-.YYYY.-</code></p>
+<p class="not">Fields not in version 15: <code>alias</code>, <code>on_hold</code>, <code>release_date</code>, <code>restrict_to_companies</code>, <code>tax_withholding_group</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_name</code></td><td>Customer Name</td><td>varchar (140)</td></tr>
+<tr><td><code>alias</code></td><td>Alias</td><td>varchar (140)</td></tr>
+<tr><td><code>gender</code></td><td>Gender</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_type</code></td><td>Customer Type (<code>Company</code>, <code>Individual</code>, <code>Partnership</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>default_bank_account</code></td><td>Company Bank Account</td><td>varchar (140)</td></tr>
+<tr><td><code>lead_name</code></td><td>Lead</td><td>varchar (140)</td></tr>
+<tr><td><code>image</code></td><td>Image</td><td>text</td></tr>
+<tr><td><code>account_manager</code></td><td>Account Manager</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_group</code></td><td>Customer Group</td><td>varchar (140)</td></tr>
+<tr><td><code>territory</code></td><td>Territory</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_id</code></td><td>Tax ID</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_category</code></td><td>Tax Category</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Disabled</td><td>tinyint</td></tr>
+<tr><td><code>is_internal_customer</code></td><td>Is Internal Customer</td><td>tinyint</td></tr>
+<tr><td><code>represents_company</code></td><td>Represents Company</td><td>varchar (140)</td></tr>
+<tr><td><code>default_currency</code></td><td>Billing Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>default_price_list</code></td><td>Price List</td><td>varchar (140)</td></tr>
+<tr><td><code>language</code></td><td>Print Language</td><td>varchar (140)</td></tr>
+<tr><td><code>website</code></td><td>Website</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_primary_contact</code></td><td>Customer Primary Contact</td><td>varchar (140)</td></tr>
+<tr><td><code>mobile_no</code></td><td>Mobile No</td><td>varchar (140)</td></tr>
+<tr><td><code>email_id</code></td><td>Email ID</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_primary_address</code></td><td>Customer Primary Address</td><td>varchar (140)</td></tr>
+<tr><td><code>primary_address</code></td><td>Primary Address</td><td>longtext</td></tr>
+<tr><td><code>payment_terms</code></td><td>Payment Terms Template</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_details</code></td><td>Customer Details</td><td>text</td></tr>
+<tr><td><code>market_segment</code></td><td>Market Segment</td><td>varchar (140)</td></tr>
+<tr><td><code>industry</code></td><td>Industry</td><td>varchar (140)</td></tr>
+<tr><td><code>is_frozen</code></td><td>Is Frozen</td><td>tinyint</td></tr>
+<tr><td><code>on_hold</code></td><td>Block Customer</td><td>tinyint</td></tr>
+<tr><td><code>release_date</code></td><td>Release Date</td><td>date</td></tr>
+<tr><td><code>loyalty_program</code></td><td>Loyalty Program</td><td>varchar (140)</td></tr>
+<tr><td><code>loyalty_program_tier</code></td><td>Loyalty Program Tier</td><td>varchar (140)</td></tr>
+<tr><td><code>default_sales_partner</code></td><td>Sales Partner</td><td>varchar (140)</td></tr>
+<tr><td><code>default_commission_rate</code></td><td>Commission Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>customer_pos_id</code></td><td>Customer POS ID</td><td>varchar (140)</td></tr>
+<tr><td><code>so_required</code></td><td>Allow sales invoice creation without sales order</td><td>tinyint</td></tr>
+<tr><td><code>dn_required</code></td><td>Allow sales invoice creation without delivery note</td><td>tinyint</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td>Tax Withholding Category</td><td>varchar (140)</td></tr>
+<tr><td><code>opportunity_name</code></td><td>Opportunity</td><td>varchar (140)</td></tr>
+<tr><td><code>restrict_to_companies</code></td><td>Restrict to Companies</td><td>tinyint</td></tr>
+<tr><td><code>prospect_name</code></td><td>Prospect</td><td>varchar (140)</td></tr>
+<tr><td><code>first_name</code></td><td>First Name</td><td>varchar (140)</td></tr>
+<tr><td><code>last_name</code></td><td>Last Name</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td>Tax Withholding Group</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>gender</code></td><td><a href="tabGender.html"><code>tabGender</code></a></td><td>matches name</td></tr>
+<tr><td><code>default_bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>matches name</td></tr>
+<tr><td><code>lead_name</code></td><td><a href="tabLead.html"><code>tabLead</code></a></td><td>matches name</td></tr>
+<tr><td><code>account_manager</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer_group</code></td><td><a href="tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>territory</code></td><td><a href="tabTerritory.html"><code>tabTerritory</code></a></td><td>matches name</td></tr>
+<tr><td><code>tax_category</code></td><td><a href="tabTax_Category.html"><code>tabTax Category</code></a></td><td>matches name</td></tr>
+<tr><td><code>represents_company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>default_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>default_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>matches name</td></tr>
+<tr><td><code>language</code></td><td><a href="tabLanguage.html"><code>tabLanguage</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer_primary_contact</code></td><td><a href="tabContact.html"><code>tabContact</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer_primary_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>payment_terms</code></td><td><a href="tabPayment_Terms_Template.html"><code>tabPayment Terms Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>market_segment</code></td><td><a href="tabMarket_Segment.html"><code>tabMarket Segment</code></a></td><td>matches name</td></tr>
+<tr><td><code>industry</code></td><td><a href="tabIndustry_Type.html"><code>tabIndustry Type</code></a></td><td>matches name</td></tr>
+<tr><td><code>loyalty_program</code></td><td><a href="tabLoyalty_Program.html"><code>tabLoyalty Program</code></a></td><td>matches name</td></tr>
+<tr><td><code>default_sales_partner</code></td><td><a href="tabSales_Partner.html"><code>tabSales Partner</code></a></td><td>matches name</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td><a href="tabTax_Withholding_Category.html"><code>tabTax Withholding Category</code></a></td><td>matches name</td></tr>
+<tr><td><code>opportunity_name</code></td><td><a href="tabOpportunity.html"><code>tabOpportunity</code></a></td><td>matches name</td></tr>
+<tr><td><code>prospect_name</code></td><td><a href="tabProspect.html"><code>tabProspect</code></a></td><td>matches name</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td><a href="tabTax_Withholding_Group.html"><code>tabTax Withholding Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabAllowed_To_Transact_With.html"><code>tabAllowed To Transact With</code></a></td><td>matches parent, parentfield = &#x27;companies&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabParty_Account.html"><code>tabParty Account</code></a></td><td>matches parent, parentfield = &#x27;accounts&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSales_Team.html"><code>tabSales Team</code></a></td><td>matches parent, parentfield = &#x27;sales_team&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCustomer_Credit_Limit.html"><code>tabCustomer Credit Limit</code></a></td><td>matches parent, parentfield = &#x27;credit_limits&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCompany_Restriction.html"><code>tabCompany Restriction</code></a></td><td>matches parent, parentfield = &#x27;allowed_companies&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSupplier_Number_At_Customer.html"><code>tabSupplier Number At Customer</code></a></td><td>matches parent, parentfield = &#x27;supplier_numbers&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabTax_Rule.html"><code>tabTax Rule</code></a>, <a href="tabDiscounted_Invoice.html"><code>tabDiscounted Invoice</code></a>, <a href="tabDunning.html"><code>tabDunning</code></a>, <a href="tabProcess_Statement_Of_Accounts_Customer.html"><code>tabProcess Statement Of Accounts Customer</code></a>, <a href="tabBank_Guarantee.html"><code>tabBank Guarantee</code></a>, <a href="tabParty_Account.html"><code>tabParty Account</code></a>, <a href="tabPOS_Profile.html"><code>tabPOS Profile</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPOS_Invoice_Reference.html"><code>tabPOS Invoice Reference</code></a>, <a href="tabSales_Invoice_Reference.html"><code>tabSales Invoice Reference</code></a>, <a href="tabPOS_Invoice_Merge_Log.html"><code>tabPOS Invoice Merge Log</code></a>, <a href="tabLoyalty_Point_Entry.html"><code>tabLoyalty Point Entry</code></a>, <a href="tabItem_Price.html"><code>tabItem Price</code></a>, <a href="tabPricing_Rule.html"><code>tabPricing Rule</code></a>, <a href="tabCustomer_Item.html"><code>tabCustomer Item</code></a>, <a href="tabCoupon_Code.html"><code>tabCoupon Code</code></a>, <a href="tabCustomer_Credit_Limit.html"><code>tabCustomer Credit Limit</code></a>, <a href="tabSupplier_Number_At_Customer.html"><code>tabSupplier Number At Customer</code></a>, <a href="tabAllowed_To_Transact_With.html"><code>tabAllowed To Transact With</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabProforma_Invoice.html"><code>tabProforma Invoice</code></a>, <a href="tabInstallation_Note.html"><code>tabInstallation Note</code></a>, <a href="tabSales_Team.html"><code>tabSales Team</code></a>, <a href="tabBlanket_Order.html"><code>tabBlanket Order</code></a>, <a href="tabLead.html"><code>tabLead</code></a>, <a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a>, <a href="tabItem_Customer_Detail.html"><code>tabItem Customer Detail</code></a>, <a href="tabCompany_Restriction.html"><code>tabCompany Restriction</code></a>, <a href="tabWarehouse.html"><code>tabWarehouse</code></a>, <a href="tabMaterial_Request.html"><code>tabMaterial Request</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabSerial_No.html"><code>tabSerial No</code></a>, <a href="tabPick_List.html"><code>tabPick List</code></a>, <a href="tabShipment.html"><code>tabShipment</code></a>, <a href="tabDelivery_Stop.html"><code>tabDelivery Stop</code></a>, <a href="tabProduction_Plan.html"><code>tabProduction Plan</code></a>, <a href="tabProduction_Plan_Sales_Order.html"><code>tabProduction Plan Sales Order</code></a>, <a href="tabSubcontracting_Inward_Order.html"><code>tabSubcontracting Inward Order</code></a>, <a href="tabAsset.html"><code>tabAsset</code></a>, <a href="tabProject.html"><code>tabProject</code></a>, <a href="tabTimesheet.html"><code>tabTimesheet</code></a>, <a href="tabIssue.html"><code>tabIssue</code></a>, <a href="tabWarranty_Claim.html"><code>tabWarranty Claim</code></a>, <a href="tabMaintenance_Schedule.html"><code>tabMaintenance Schedule</code></a>, <a href="tabMaintenance_Visit.html"><code>tabMaintenance Visit</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/06-satis.md#tabcustomer">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabCustomer.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabCommunication tablosu: Yazışmalar (e-posta ve diğerleri) | ERPNext</title>
+<meta name="description" content="ERPNext tabCommunication tablosu: Yazışmalar (e-posta ve diğerleri). 35 alanın Türkçe açıklaması ve tipi: name, subject, communication_medium, sender, recipients, cc.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCommunication.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCommunication.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCommunication.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabCommunication", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCommunication.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m17">Adres, Kişi ve İletişim</a></nav>
+<h1><code>tabCommunication</code> tablosu</h1>
+<p>Yazışmalar (e-posta ve diğerleri). ERPNext veritabanında, Adres, Kişi ve İletişim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Konu</td><td>text</td></tr>
+<tr><td><code>communication_medium</code></td><td>Tür (<code>Email</code> E-posta, <code>Chat</code> Yazışma, <code>Phone</code> Telefon, <code>SMS</code>, <code>Event</code> Etkinlik, <code>Meeting</code> Toplantı, <code>Visit</code> Ziyaret, <code>Other</code> Diğer)</td><td>varchar (140)</td></tr>
+<tr><td><code>sender</code></td><td>Başlangıç</td><td>varchar (255)</td></tr>
+<tr><td><code>recipients</code></td><td>Bitiş</td><td>longtext</td></tr>
+<tr><td><code>cc</code></td><td>Kopya (CC)</td><td>longtext</td></tr>
+<tr><td><code>bcc</code></td><td>Gizli kopya (BCC)</td><td>longtext</td></tr>
+<tr><td><code>phone_no</code></td><td>Telefon numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>delivery_status</code></td><td>Teslimat durumu (<code>Sent</code> Gönderildi, <code>Bounced</code> Geri döndü, <code>Opened</code> Açıldı, <code>Marked As Spam</code> İstenmeyen olarak işaretlendi, <code>Rejected</code> Ret, <code>Delayed</code> Gecikti, <code>Soft-Bounced</code> Geçici olarak geri döndü, <code>Clicked</code> Tıklandı, <code>Recipient Unsubscribed</code> Alıcı abonelikten çıktı, <code>Error</code> Hata, <code>Expired</code> Süresi doldu, <code>Sending</code> Gönderiliyor, <code>Read</code> Okundu, <code>Scheduled</code> Planlandı)</td><td>varchar (140)</td></tr>
+<tr><td><code>content</code></td><td>Mesaj</td><td>longtext</td></tr>
+<tr><td><code>text_content</code></td><td>Metin içeriği</td><td>longtext</td></tr>
+<tr><td><code>communication_type</code></td><td>İletişim türü (<code>Communication</code> Yazışma, <code>Automated Message</code> Otomatik mesaj)</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Open</code> Açık, <code>Replied</code> Yanıtlandı, <code>Closed</code> Kapatıldı, <code>Linked</code> Bağlandı)</td><td>varchar (140)</td></tr>
+<tr><td><code>sent_or_received</code></td><td>Gönderilen veya alınan (<code>Sent</code> Gönderildi, <code>Received</code> Teslim alındı)</td><td>varchar (140)</td></tr>
+<tr><td><code>communication_date</code></td><td>Tarih</td><td>datetime (6)</td></tr>
+<tr><td><code>read_receipt</code></td><td>Okundu bilgisi gönderildi</td><td>tinyint</td></tr>
+<tr><td><code>sender_full_name</code></td><td>Gönderenin adı soyadı</td><td>varchar (140)</td></tr>
+<tr><td><code>read_by_recipient</code></td><td>Alıcı okudu</td><td>tinyint</td></tr>
+<tr><td><code>read_by_recipient_on</code></td><td>Alıcının okuma zamanı</td><td>datetime (6)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Referans belgenin türü</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Referans kaydın adı; belge türü <code>reference_doctype</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_owner</code></td><td>Referans kaydın sahibi</td><td>varchar (140)</td></tr>
+<tr><td><code>email_account</code></td><td>E-posta hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>in_reply_to</code></td><td>Yanıtlanan kayıt</td><td>varchar (140)</td></tr>
+<tr><td><code>user</code></td><td>Kullanıcı</td><td>varchar (140)</td></tr>
+<tr><td><code>unread_notification_sent</code></td><td>Okunmadı bildirimi gönderildi</td><td>tinyint</td></tr>
+<tr><td><code>seen</code></td><td>Görüldü</td><td>tinyint</td></tr>
+<tr><td><code>_user_tags</code></td><td>Kullanıcı etiketleri</td><td>varchar (140)</td></tr>
+<tr><td><code>message_id</code></td><td>Mesaj kimliği</td><td>text</td></tr>
+<tr><td><code>uid</code></td><td>Tekil kimlik (UID)</td><td>bigint</td></tr>
+<tr><td><code>email_status</code></td><td>E-posta durumu (<code>Open</code> Açık, <code>Spam</code> İstenmeyen, <code>Trash</code> Çöp)</td><td>varchar (140)</td></tr>
+<tr><td><code>has_attachment</code></td><td>Ek dosyası var</td><td>tinyint</td></tr>
+<tr><td><code>email_template</code></td><td>E-posta şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>imap_folder</code></td><td>IMAP klasörü</td><td>varchar (140)</td></tr>
+<tr><td><code>send_after</code></td><td>Gönderim zamanı</td><td>datetime (6)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>in_reply_to</code></td><td><a href="tabCommunication.html"><code>tabCommunication</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>email_template</code></td><td><a href="tabEmail_Template.html"><code>tabEmail Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCommunication_Link.html"><code>tabCommunication Link</code></a></td><td>parent ile eşleşir, parentfield = &#x27;timeline_links&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabCommunication_Link.html"><code>tabCommunication Link</code></a>, <a href="tabEmail_Queue.html"><code>tabEmail Queue</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/18-adres-iletisim.md#tabcommunication">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabCommunication.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

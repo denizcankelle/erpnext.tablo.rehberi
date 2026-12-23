@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPick List tablosu: Depo toplama listesi | ERPNext</title>
+<meta name="description" content="ERPNext tabPick List tablosu: Depo toplama listesi. 22 alanın Türkçe açıklaması ve tipi: name, docstatus, company, parent_warehouse, customer, work_order.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPick_List.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPick_List.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPick_List.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPick List", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPick_List.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
+<h1><code>tabPick List</code> tablosu</h1>
+<p>Depo toplama listesi. ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>STO-PICK-.YYYY.-</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>parent_warehouse</code></td><td>Depo</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Müşteri</td><td>varchar (140)</td></tr>
+<tr><td><code>work_order</code></td><td>İş emri</td><td>varchar (140)</td></tr>
+<tr><td><code>for_qty</code></td><td>Mamul stokunun miktarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>purpose</code></td><td>İşlemin amacı (<code>Material Transfer for Manufacture</code> Üretim için malzeme aktarımı, <code>Material Transfer</code> Malzeme aktarımı, <code>Delivery</code> Teslimat)</td><td>varchar (140)</td></tr>
+<tr><td><code>material_request</code></td><td>Malzeme talebi</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>group_same_items</code></td><td>Aynı stokları grupla</td><td>tinyint</td></tr>
+<tr><td><code>scan_barcode</code></td><td>Barkod okutma alanı</td><td>varchar (140)</td></tr>
+<tr><td><code>scan_mode</code></td><td>Okutma kipi</td><td>tinyint</td></tr>
+<tr><td><code>prompt_qty</code></td><td>Miktarı sor</td><td>tinyint</td></tr>
+<tr><td><code>customer_name</code></td><td>Müşteri adı</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Open</code> Açık, <code>Partly Delivered</code> Kısmen teslim edildi, <code>Partially Transferred</code> Kısmen aktarıldı, <code>Completed</code> Tamamlandı, <code>Cancelled</code> İptal edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>consider_rejected_warehouses</code></td><td>Ret depolarını dikkate al</td><td>tinyint</td></tr>
+<tr><td><code>pick_manually</code></td><td>Elle topla</td><td>tinyint</td></tr>
+<tr><td><code>ignore_pricing_rule</code></td><td>Fiyat kuralını uygulama</td><td>tinyint</td></tr>
+<tr><td><code>delivery_status</code></td><td>Teslimat durumu (<code>Not Delivered</code> Teslim edilmedi, <code>Fully Delivered</code> Tamamen teslim edildi, <code>Partly Delivered</code> Kısmen teslim edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>per_delivered</code></td><td>Teslim edilen yüzde</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>parent_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>work_order</code></td><td><a href="tabWork_Order.html"><code>tabWork Order</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPick_List.html"><code>tabPick List</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>material_request</code></td><td><a href="tabMaterial_Request.html"><code>tabMaterial Request</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPick_List_Item.html"><code>tabPick List Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;locations&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice_Item.html"><code>tabSales Invoice Item</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabDelivery_Note_Item.html"><code>tabDelivery Note Item</code></a>, <a href="tabPick_List_Item.html"><code>tabPick List Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tabpick-list">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabPick_List.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

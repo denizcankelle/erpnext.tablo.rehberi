@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabToDo table: To-dos and assignments | ERPNext</title>
+<meta name="description" content="ERPNext table tabToDo: To-dos and assignments. Descriptions and types of its 14 fields: name, status, priority, color, date, description.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabToDo.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabToDo.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabToDo.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabToDo", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabToDo.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m17">Addresses, Contacts and Communication</a></nav>
+<h1><code>tabToDo</code> table</h1>
+<p>To-dos and assignments. Part of the Addresses, Contacts and Communication module in the ERPNext database.</p>
+<p class="not"><code>name</code> is random and has no meaning.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Open</code>, <code>Closed</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>priority</code></td><td>Priority (<code>High</code>, <code>Medium</code>, <code>Low</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>color</code></td><td>Color</td><td>varchar (140)</td></tr>
+<tr><td><code>date</code></td><td>Due Date</td><td>date</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>longtext</td></tr>
+<tr><td><code>reference_type</code></td><td>Reference Type</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Reference Name; document type is in <code>reference_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>role</code></td><td>Role</td><td>varchar (140)</td></tr>
+<tr><td><code>assigned_by</code></td><td>Assigned By</td><td>varchar (140)</td></tr>
+<tr><td><code>assigned_by_full_name</code></td><td>Assigned By Full Name</td><td>varchar (140)</td></tr>
+<tr><td><code>sender</code></td><td>Sender</td><td>varchar (140)</td></tr>
+<tr><td><code>assignment_rule</code></td><td>Assignment Rule</td><td>varchar (140)</td></tr>
+<tr><td><code>allocated_to</code></td><td>Allocated To</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>reference_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>role</code></td><td><a href="tabRole.html"><code>tabRole</code></a></td><td>matches name</td></tr>
+<tr><td><code>assigned_by</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>allocated_to</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/18-adres-iletisim.md#tabtodo">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabToDo.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

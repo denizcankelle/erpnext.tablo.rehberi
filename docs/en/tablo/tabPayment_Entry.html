@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPayment Entry table: Receipt, payment and internal transfer entry | ERPNext</title>
+<meta name="description" content="ERPNext table tabPayment Entry: Receipt, payment and internal transfer entry. Descriptions and types of its 66 fields: name, docstatus, naming_series, payment_type, posting_date, company.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPayment_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPayment_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPayment Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPayment_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m2">Payments and Banking</a></nav>
+<h1><code>tabPayment Entry</code> table</h1>
+<p>Receipt, payment and internal transfer entry. Part of the Payments and Banking module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>ACC-PAY-.YYYY.-</code></p>
+<p class="not">Fields not in version 15: <code>apply_tds</code>, <code>tax_withholding_group</code>, <code>ignore_tax_withholding_threshold</code>, <code>override_tax_withholding_entries</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_type</code></td><td>Payment Type (<code>Receive</code>, <code>Pay</code>, <code>Internal Transfer</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Posting Date</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>mode_of_payment</code></td><td>Mode of payment</td><td>varchar (140)</td></tr>
+<tr><td><code>party_type</code></td><td>Party Type</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Party; document type is in <code>party_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>party_name</code></td><td>Party Name</td><td>varchar (140)</td></tr>
+<tr><td><code>contact_person</code></td><td>Contact</td><td>varchar (140)</td></tr>
+<tr><td><code>contact_email</code></td><td>Email</td><td>varchar (140)</td></tr>
+<tr><td><code>paid_from</code></td><td>Account Paid From</td><td>varchar (140)</td></tr>
+<tr><td><code>paid_from_account_currency</code></td><td>Account Currency (From)</td><td>varchar (140)</td></tr>
+<tr><td><code>paid_to</code></td><td>Account Paid To</td><td>varchar (140)</td></tr>
+<tr><td><code>paid_to_account_currency</code></td><td>Account Currency (To)</td><td>varchar (140)</td></tr>
+<tr><td><code>paid_amount</code></td><td>Paid Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>source_exchange_rate</code></td><td>Source Exchange Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_paid_amount</code></td><td>Paid Amount (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>received_amount</code></td><td>Received Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>target_exchange_rate</code></td><td>Target Exchange Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_received_amount</code></td><td>Received Amount (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_allocated_amount</code></td><td>Total Allocated Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total_allocated_amount</code></td><td>Total Allocated Amount (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>unallocated_amount</code></td><td>Unallocated Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>difference_amount</code></td><td>Difference Amount (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>reference_no</code></td><td>Cheque/Reference No</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_date</code></td><td>Cheque/Reference Date</td><td>date</td></tr>
+<tr><td><code>clearance_date</code></td><td>Clearance Date</td><td>date</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>remarks</code></td><td>Remarks</td><td>text</td></tr>
+<tr><td><code>letter_head</code></td><td>Letter Head</td><td>varchar (140)</td></tr>
+<tr><td><code>print_heading</code></td><td>Print Heading</td><td>varchar (140)</td></tr>
+<tr><td><code>bank</code></td><td>Bank</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account_no</code></td><td>Bank Account No</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_order</code></td><td>Payment Order</td><td>varchar (140)</td></tr>
+<tr><td><code>auto_repeat</code></td><td>Auto Repeat</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>title</code></td><td>Title</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account</code></td><td>Company Bank Account</td><td>varchar (140)</td></tr>
+<tr><td><code>party_bank_account</code></td><td>Party Bank Account</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_order_status</code></td><td>Payment Order Status (<code>Initiated</code>, <code>Payment Ordered</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Draft</code>, <code>Submitted</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>custom_remarks</code></td><td>Custom Remarks</td><td>tinyint</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td>Tax Withholding Category</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_taxes_and_charges_template</code></td><td>Purchase Taxes and Charges Template</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_taxes_and_charges_template</code></td><td>Sales Taxes and Charges Template</td><td>varchar (140)</td></tr>
+<tr><td><code>base_total_taxes_and_charges</code></td><td>Total Taxes and Charges (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_taxes_and_charges</code></td><td>Total Taxes and Charges</td><td>decimal (21,9)</td></tr>
+<tr><td><code>paid_amount_after_tax</code></td><td>Paid Amount After Tax</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_paid_amount_after_tax</code></td><td>Paid Amount After Tax (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>received_amount_after_tax</code></td><td>Received Amount After Tax</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_received_amount_after_tax</code></td><td>Received Amount After Tax (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>paid_from_account_type</code></td><td>Paid From Account Type</td><td>varchar (140)</td></tr>
+<tr><td><code>paid_to_account_type</code></td><td>Paid To Account Type</td><td>varchar (140)</td></tr>
+<tr><td><code>book_advance_payments_in_separate_party_account</code></td><td>Book Advance Payments in Separate Party Account</td><td>tinyint</td></tr>
+<tr><td><code>base_in_words</code></td><td>In Words (Company Currency)</td><td>text</td></tr>
+<tr><td><code>in_words</code></td><td>In Words</td><td>text</td></tr>
+<tr><td><code>reconcile_on_advance_payment_date</code></td><td>Reconcile on Advance Payment Date</td><td>tinyint</td></tr>
+<tr><td><code>is_opening</code></td><td>Is Opening (<code>No</code>, <code>Yes</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>apply_tds</code></td><td>Consider for Tax Withholding</td><td>tinyint</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td>Tax Withholding Group</td><td>varchar (140)</td></tr>
+<tr><td><code>ignore_tax_withholding_threshold</code></td><td>Ignore Tax Withholding Threshold</td><td>tinyint</td></tr>
+<tr><td><code>override_tax_withholding_entries</code></td><td>Edit Tax Withholding Entries</td><td>tinyint</td></tr>
+<tr><td><code>payment_term_discounts_calculated</code></td><td>Payment Term Discounts Calculated</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>mode_of_payment</code></td><td><a href="tabMode_of_Payment.html"><code>tabMode of Payment</code></a></td><td>matches name</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>contact_person</code></td><td><a href="tabContact.html"><code>tabContact</code></a></td><td>matches name</td></tr>
+<tr><td><code>paid_from</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>paid_from_account_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>paid_to</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>paid_to_account_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>matches name</td></tr>
+<tr><td><code>payment_order</code></td><td><a href="tabPayment_Order.html"><code>tabPayment Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>auto_repeat</code></td><td><a href="tabAuto_Repeat.html"><code>tabAuto Repeat</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>matches name</td></tr>
+<tr><td><code>party_bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>matches name</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td><a href="tabTax_Withholding_Category.html"><code>tabTax Withholding Category</code></a></td><td>matches name</td></tr>
+<tr><td><code>purchase_taxes_and_charges_template</code></td><td><a href="tabPurchase_Taxes_and_Charges_Template.html"><code>tabPurchase Taxes and Charges Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>sales_taxes_and_charges_template</code></td><td><a href="tabSales_Taxes_and_Charges_Template.html"><code>tabSales Taxes and Charges Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td><a href="tabTax_Withholding_Group.html"><code>tabTax Withholding Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPayment_Entry_Reference.html"><code>tabPayment Entry Reference</code></a></td><td>matches parent, parentfield = &#x27;references&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPayment_Entry_Deduction.html"><code>tabPayment Entry Deduction</code></a></td><td>matches parent, parentfield = &#x27;deductions&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabAdvance_Taxes_and_Charges.html"><code>tabAdvance Taxes and Charges</code></a></td><td>matches parent, parentfield = &#x27;taxes&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a></td><td>matches parent, parentfield = &#x27;tax_withholding_entries&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabAdvance_Taxes_and_Charges.html"><code>tabAdvance Taxes and Charges</code></a>, <a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a>, <a href="tabPayment_Entry_Reference.html"><code>tabPayment Entry Reference</code></a>, <a href="tabPayment_Entry_Deduction.html"><code>tabPayment Entry Deduction</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/03-odeme-banka.md#tabpayment-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabPayment_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPayment Ledger Entry tablosu: Alıcı ve satıcı hesaplarının cari hareketleri; açık tutar buradan hesaplanır | ERPNext</title>
+<meta name="description" content="ERPNext tabPayment Ledger Entry tablosu: Alıcı ve satıcı hesaplarının cari hareketleri; açık tutar buradan hesaplanır. 21 alanın Türkçe açıklaması ve tipi: name, posting_date, account_type, account, party_type, party.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Ledger_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Ledger_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPayment_Ledger_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPayment Ledger Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Ledger_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>tabPayment Ledger Entry</code> tablosu</h1>
+<p>Alıcı ve satıcı hesaplarının cari hareketleri; açık tutar buradan hesaplanır. ERPNext veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Kayıt tarihi</td><td>date</td></tr>
+<tr><td><code>account_type</code></td><td>Hesap türü (<code>Receivable</code> Alacak (alıcılar), <code>Payable</code> Borç (satıcılar))</td><td>varchar (140)</td></tr>
+<tr><td><code>account</code></td><td>Hesap</td><td>varchar (140)</td></tr>
+<tr><td><code>party_type</code></td><td>Cari türü</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Cari; belge türü <code>party_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>voucher_type</code></td><td>Fiş türü</td><td>varchar (140)</td></tr>
+<tr><td><code>voucher_no</code></td><td>Fiş numarası; belge türü <code>voucher_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>against_voucher_type</code></td><td>Bağlı fişin türü</td><td>varchar (140)</td></tr>
+<tr><td><code>against_voucher_no</code></td><td>Bağlı fişin numarası; belge türü <code>against_voucher_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>amount</code></td><td>Tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>account_currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>amount_in_account_currency</code></td><td>Hesabın para birimiyle tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>delinked</code></td><td>Bağı kaldırıldı (geçersiz hareket); raporda <code>delinked = 0</code> süzün</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>due_date</code></td><td>Vade tarihi</td><td>date</td></tr>
+<tr><td><code>finance_book</code></td><td>Mali defter</td><td>varchar (140)</td></tr>
+<tr><td><code>remarks</code></td><td>Açıklamalar</td><td>text</td></tr>
+<tr><td><code>voucher_detail_no</code></td><td>Fiş satırının numarası</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>voucher_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>against_voucher_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>account_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>finance_book</code></td><td><a href="tabFinance_Book.html"><code>tabFinance Book</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#tabpayment-ledger-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabPayment_Ledger_Entry.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

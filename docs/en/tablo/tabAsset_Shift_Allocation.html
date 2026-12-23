@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAsset Shift Allocation table: Shifts of an asset by period | ERPNext</title>
+<meta name="description" content="ERPNext table tabAsset Shift Allocation: Shifts of an asset by period. Descriptions and types of its 7 fields: name, docstatus, amended_from, asset, finance_book, previous_depreciation_schedule.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset_Shift_Allocation.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAsset_Shift_Allocation.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset_Shift_Allocation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAsset Shift Allocation", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset_Shift_Allocation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m13">Fixed Assets</a></nav>
+<h1><code>tabAsset Shift Allocation</code> table</h1>
+<p>Shifts of an asset by period. Part of the Fixed Assets module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>ACC-ASA-.YYYY.-</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>asset</code></td><td>Asset</td><td>varchar (140)</td></tr>
+<tr><td><code>finance_book</code></td><td>Finance Book</td><td>varchar (140)</td></tr>
+<tr><td><code>previous_depreciation_schedule</code></td><td>Previous Depreciation Schedule</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Naming Series</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>amended_from</code></td><td><a href="tabAsset_Shift_Allocation.html"><code>tabAsset Shift Allocation</code></a></td><td>matches name</td></tr>
+<tr><td><code>asset</code></td><td><a href="tabAsset.html"><code>tabAsset</code></a></td><td>matches name</td></tr>
+<tr><td><code>finance_book</code></td><td><a href="tabFinance_Book.html"><code>tabFinance Book</code></a></td><td>matches name</td></tr>
+<tr><td><code>previous_depreciation_schedule</code></td><td><a href="tabAsset_Depreciation_Schedule.html"><code>tabAsset Depreciation Schedule</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabDepreciation_Schedule.html"><code>tabDepreciation Schedule</code></a></td><td>matches parent, parentfield = &#x27;depreciation_schedule&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabDepreciation_Schedule.html"><code>tabDepreciation Schedule</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/14-duran-varlik.md#tabasset-shift-allocation">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabAsset_Shift_Allocation.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

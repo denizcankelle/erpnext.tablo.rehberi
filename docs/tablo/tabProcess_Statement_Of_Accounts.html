@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabProcess Statement Of Accounts tablosu: Müşterilere toplu hesap ekstresi gönderimi | ERPNext</title>
+<meta name="description" content="ERPNext tabProcess Statement Of Accounts tablosu: Müşterilere toplu hesap ekstresi gönderimi. 39 alanın Türkçe açıklaması ve tipi: name, frequency, company, from_date, to_date, customer_collection.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProcess_Statement_Of_Accounts.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProcess_Statement_Of_Accounts.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProcess_Statement_Of_Accounts.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabProcess Statement Of Accounts", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProcess_Statement_Of_Accounts.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m1">Fatura ve Vergi</a></nav>
+<h1><code>tabProcess Statement Of Accounts</code> tablosu</h1>
+<p>Müşterilere toplu hesap ekstresi gönderimi. ERPNext veritabanında, Fatura ve Vergi modülünde yer alır.</p>
+<p class="not"><code>name</code> değerini kullanıcı yazar.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>show_future_payments</code>, <code>print_format</code>, <code>show_opening_entries</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>frequency</code></td><td>Sıklık (<code>Daily</code> Günlük, <code>Weekly</code> Haftalık, <code>Biweekly</code> İki haftada bir, <code>Monthly</code> Aylık, <code>Quarterly</code> Üç aylık)</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>from_date</code></td><td>Başlangıç tarihi</td><td>date</td></tr>
+<tr><td><code>to_date</code></td><td>Bitiş tarihi bilgisi</td><td>date</td></tr>
+<tr><td><code>customer_collection</code></td><td>Müşteri seçme ölçütü (<code>Customer Group</code> Müşteri grubu, <code>Territory</code> Bölge, <code>Sales Partner</code> Satış ortağı, <code>Sales Person</code> Satış elemanı)</td><td>varchar (140)</td></tr>
+<tr><td><code>collection_name</code></td><td>Alıcı; belge türü <code>customer_collection</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>account</code></td><td>Hesap</td><td>varchar (140)</td></tr>
+<tr><td><code>finance_book</code></td><td>Mali defter</td><td>varchar (140)</td></tr>
+<tr><td><code>orientation</code></td><td>Sayfa yönü (<code>Landscape</code> Yatay, <code>Portrait</code> Dikey)</td><td>varchar (140)</td></tr>
+<tr><td><code>start_date</code></td><td>Başlama tarihi</td><td>date</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>include_ageing</code></td><td>Yaşlandırma özetini ekle</td><td>tinyint</td></tr>
+<tr><td><code>ageing_based_on</code></td><td>Yaşlandırmanın esası (<code>Due Date</code> Vade tarihi, <code>Posting Date</code> Kayıt tarihi)</td><td>varchar (140)</td></tr>
+<tr><td><code>enable_auto_email</code></td><td>Otomatik e-postayı aç</td><td>tinyint</td></tr>
+<tr><td><code>primary_mandatory</code></td><td>Ana ilgili kişiye gönder</td><td>tinyint</td></tr>
+<tr><td><code>filter_duration</code></td><td>Süzgeç süresi (ay)</td><td>int</td></tr>
+<tr><td><code>subject</code></td><td>Konu</td><td>varchar (140)</td></tr>
+<tr><td><code>body</code></td><td>Gövde</td><td>longtext</td></tr>
+<tr><td><code>letter_head</code></td><td>Antet</td><td>varchar (140)</td></tr>
+<tr><td><code>terms_and_conditions</code></td><td>Şartlar ve koşullar</td><td>varchar (140)</td></tr>
+<tr><td><code>include_break</code></td><td>Her ekstreden sonra sayfa sonu</td><td>tinyint</td></tr>
+<tr><td><code>show_net_values_in_party_account</code></td><td>Cari hesapta net değerleri göster</td><td>tinyint</td></tr>
+<tr><td><code>sender</code></td><td>Gönderen</td><td>varchar (140)</td></tr>
+<tr><td><code>report</code></td><td>Rapor (<code>General Ledger</code> Muhasebe defteri, <code>Accounts Receivable</code> Alıcılar)</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Kayıt tarihi</td><td>date</td></tr>
+<tr><td><code>payment_terms_template</code></td><td>Ödeme koşulu şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_partner</code></td><td>Satış ortağı</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_person</code></td><td>Satış elemanı</td><td>varchar (140)</td></tr>
+<tr><td><code>territory</code></td><td>Bölge</td><td>varchar (140)</td></tr>
+<tr><td><code>based_on_payment_terms</code></td><td>Ödeme koşullarına göre</td><td>tinyint</td></tr>
+<tr><td><code>pdf_name</code></td><td>PDF adı</td><td>varchar (140)</td></tr>
+<tr><td><code>ignore_exchange_rate_revaluation_journals</code></td><td>Kur değerleme fişlerini gösterme</td><td>tinyint</td></tr>
+<tr><td><code>ignore_cr_dr_notes</code></td><td>Sistemin oluşturduğu dekontları gösterme</td><td>tinyint</td></tr>
+<tr><td><code>show_remarks</code></td><td>Açıklamaları göster</td><td>tinyint</td></tr>
+<tr><td><code>categorize_by</code></td><td>Gruplama ölçütü (<code>Categorize by Voucher</code> Fişe göre grupla, <code>Categorize by Voucher (Consolidated)</code> Fişe göre grupla (birleştirilmiş))</td><td>varchar (140)</td></tr>
+<tr><td><code>show_future_payments</code></td><td>İleri tarihli ödemeleri göster</td><td>tinyint</td></tr>
+<tr><td><code>print_format</code></td><td>Baskı biçimi</td><td>varchar (140)</td></tr>
+<tr><td><code>show_opening_entries</code></td><td>Açılış kayıtlarını göster</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>finance_book</code></td><td><a href="tabFinance_Book.html"><code>tabFinance Book</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>terms_and_conditions</code></td><td><a href="tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>payment_terms_template</code></td><td><a href="tabPayment_Terms_Template.html"><code>tabPayment Terms Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>sales_partner</code></td><td><a href="tabSales_Partner.html"><code>tabSales Partner</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>sales_person</code></td><td><a href="tabSales_Person.html"><code>tabSales Person</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>territory</code></td><td><a href="tabTerritory.html"><code>tabTerritory</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPSOA_Cost_Center.html"><code>tabPSOA Cost Center</code></a></td><td>parent ile eşleşir, parentfield = &#x27;cost_center&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPSOA_Project.html"><code>tabPSOA Project</code></a></td><td>parent ile eşleşir, parentfield = &#x27;project&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProcess_Statement_Of_Accounts_CC.html"><code>tabProcess Statement Of Accounts CC</code></a></td><td>parent ile eşleşir, parentfield = &#x27;cc_to&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProcess_Statement_Of_Accounts_Customer.html"><code>tabProcess Statement Of Accounts Customer</code></a></td><td>parent ile eşleşir, parentfield = &#x27;customers&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabProcess_Statement_Of_Accounts_Customer.html"><code>tabProcess Statement Of Accounts Customer</code></a>, <a href="tabProcess_Statement_Of_Accounts_CC.html"><code>tabProcess Statement Of Accounts CC</code></a>, <a href="tabPSOA_Cost_Center.html"><code>tabPSOA Cost Center</code></a>, <a href="tabPSOA_Project.html"><code>tabPSOA Project</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/02-fatura-vergi.md#tabprocess-statement-of-accounts">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabProcess_Statement_Of_Accounts.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

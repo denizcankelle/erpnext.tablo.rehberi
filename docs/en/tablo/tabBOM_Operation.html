@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBOM Operation table: Operations of a BOM | ERPNext</title>
+<meta name="description" content="ERPNext table tabBOM Operation: Operations of a BOM. Descriptions and types of its 32 fields: name, parent, parenttype, parentfield, idx, operation.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBOM_Operation.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBOM_Operation.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBOM_Operation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBOM Operation", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBOM_Operation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m11">Manufacturing</a></nav>
+<h1><code>tabBOM Operation</code> table</h1>
+<p>Operations of a BOM. Part of the Manufacturing module in the ERPNext database.</p>
+<p class="not">Child table; it is linked to its parent document by the <code>parent</code> field.</p>
+<p class="not">Fields not in version 15: <code>finished_good</code>, <code>bom_no</code>, <code>finished_good_qty</code>, <code>is_final_finished_good</code>, <code>wip_warehouse</code>, <code>fg_warehouse</code>, <code>source_warehouse</code>, <code>is_subcontracted</code>, <code>skip_material_transfer</code>, <code>backflush_from_wip_warehouse</code>, <code>quality_inspection_required</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Name of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Document type of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Name of the child table field on the parent</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>operation</code></td><td>Operation</td><td>varchar (140)</td></tr>
+<tr><td><code>workstation</code></td><td>Workstation</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>longtext</td></tr>
+<tr><td><code>hour_rate</code></td><td>Hour Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>time_in_mins</code></td><td>Operation Time</td><td>decimal (21,9)</td></tr>
+<tr><td><code>fixed_time</code></td><td>Fixed time</td><td>tinyint</td></tr>
+<tr><td><code>operating_cost</code></td><td>Operating cost</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_hour_rate</code></td><td>Base hour rate(Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_operating_cost</code></td><td>Operating Cost (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>image</code></td><td>Image</td><td>text</td></tr>
+<tr><td><code>batch_size</code></td><td>Batch Size</td><td>decimal (21,9)</td></tr>
+<tr><td><code>sequence_id</code></td><td>Sequence ID</td><td>int</td></tr>
+<tr><td><code>cost_per_unit</code></td><td>Cost per Unit</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_cost_per_unit</code></td><td>Base Cost per Unit</td><td>decimal (21,9)</td></tr>
+<tr><td><code>set_cost_based_on_bom_qty</code></td><td>Set operating cost based on BOM Quantity</td><td>tinyint</td></tr>
+<tr><td><code>workstation_type</code></td><td>Workstation Type</td><td>varchar (140)</td></tr>
+<tr><td><code>finished_good</code></td><td>Output Item</td><td>varchar (140)</td></tr>
+<tr><td><code>bom_no</code></td><td>Output Item BOM</td><td>varchar (140)</td></tr>
+<tr><td><code>finished_good_qty</code></td><td>Output Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_final_finished_good</code></td><td>Last Step</td><td>tinyint</td></tr>
+<tr><td><code>wip_warehouse</code></td><td>WIP Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>fg_warehouse</code></td><td>Finished Goods Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>source_warehouse</code></td><td>Source Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>is_subcontracted</code></td><td>Is Subcontracted</td><td>tinyint</td></tr>
+<tr><td><code>skip_material_transfer</code></td><td>Skip Material Transfer</td><td>tinyint</td></tr>
+<tr><td><code>backflush_from_wip_warehouse</code></td><td>Backflush Materials From WIP Warehouse</td><td>tinyint</td></tr>
+<tr><td><code>quality_inspection_required</code></td><td>Quality Inspection Required</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabBOM.html"><code>tabBOM</code></a></td><td>matches name, parenttype = &#x27;BOM&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabRouting.html"><code>tabRouting</code></a></td><td>matches name, parenttype = &#x27;Routing&#x27;</td></tr>
+<tr><td><code>operation</code></td><td><a href="tabOperation.html"><code>tabOperation</code></a></td><td>matches name</td></tr>
+<tr><td><code>workstation</code></td><td><a href="tabWorkstation.html"><code>tabWorkstation</code></a></td><td>matches name</td></tr>
+<tr><td><code>workstation_type</code></td><td><a href="tabWorkstation_Type.html"><code>tabWorkstation Type</code></a></td><td>matches name</td></tr>
+<tr><td><code>finished_good</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>bom_no</code></td><td><a href="tabBOM.html"><code>tabBOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>wip_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>fg_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>source_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabBOM.html"><code>tabBOM</code></a>, <a href="tabRouting.html"><code>tabRouting</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/12-uretim.md#tabbom-operation">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabBOM_Operation.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

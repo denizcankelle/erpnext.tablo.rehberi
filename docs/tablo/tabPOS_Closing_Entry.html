@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPOS Closing Entry tablosu: Kasa (POS) kapanışı | ERPNext</title>
+<meta name="description" content="ERPNext tabPOS Closing Entry tablosu: Kasa (POS) kapanışı. 17 alanın Türkçe açıklaması ve tipi: name, docstatus, period_start_date, period_end_date, posting_date, company.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPOS_Closing_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPOS_Closing_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Closing_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPOS Closing Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPOS_Closing_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m3">Perakende Satış (POS)</a></nav>
+<h1><code>tabPOS Closing Entry</code> tablosu</h1>
+<p>Kasa (POS) kapanışı. ERPNext veritabanında, Perakende Satış (POS) modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>POS-CLO-.YYYY.-.#####</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>total_taxes_and_charges</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>period_start_date</code></td><td>Dönem başlangıç tarihi</td><td>datetime (6)</td></tr>
+<tr><td><code>period_end_date</code></td><td>Dönem bitiş tarihi</td><td>datetime (6)</td></tr>
+<tr><td><code>posting_date</code></td><td>Kayıt tarihi</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>pos_profile</code></td><td>POS profili</td><td>varchar (140)</td></tr>
+<tr><td><code>user</code></td><td>Kasiyer</td><td>varchar (140)</td></tr>
+<tr><td><code>grand_total</code></td><td>Genel toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>net_total</code></td><td>Net toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_quantity</code></td><td>Toplam miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>pos_opening_entry</code></td><td>POS açılış kaydı</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Submitted</code> Onaylandı, <code>Queued</code> Kuyrukta, <code>Failed</code> Başarısız, <code>Cancelled</code> İptal edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>error_message</code></td><td>Hata</td><td>text</td></tr>
+<tr><td><code>posting_time</code></td><td>Kayıt saati</td><td>time (6)</td></tr>
+<tr><td><code>total_taxes_and_charges</code></td><td>Vergi ve masraflar toplamı</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>pos_profile</code></td><td><a href="tabPOS_Profile.html"><code>tabPOS Profile</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPOS_Closing_Entry.html"><code>tabPOS Closing Entry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>pos_opening_entry</code></td><td><a href="tabPOS_Opening_Entry.html"><code>tabPOS Opening Entry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Closing_Entry_Detail.html"><code>tabPOS Closing Entry Detail</code></a></td><td>parent ile eşleşir, parentfield = &#x27;payment_reconciliation&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Closing_Entry_Taxes.html"><code>tabPOS Closing Entry Taxes</code></a></td><td>parent ile eşleşir, parentfield = &#x27;taxes&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Invoice_Reference.html"><code>tabPOS Invoice Reference</code></a></td><td>parent ile eşleşir, parentfield = &#x27;pos_invoices&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSales_Invoice_Reference.html"><code>tabSales Invoice Reference</code></a></td><td>parent ile eşleşir, parentfield = &#x27;sales_invoices&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPOS_Invoice_Reference.html"><code>tabPOS Invoice Reference</code></a>, <a href="tabSales_Invoice_Reference.html"><code>tabSales Invoice Reference</code></a>, <a href="tabPOS_Invoice_Merge_Log.html"><code>tabPOS Invoice Merge Log</code></a>, <a href="tabPOS_Closing_Entry_Detail.html"><code>tabPOS Closing Entry Detail</code></a>, <a href="tabPOS_Closing_Entry_Taxes.html"><code>tabPOS Closing Entry Taxes</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/04-perakende.md#tabpos-closing-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabPOS_Closing_Entry.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

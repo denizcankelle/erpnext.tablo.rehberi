@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBank Statement Import table: Bank statement import | ERPNext</title>
+<meta name="description" content="ERPNext table tabBank Statement Import: Bank statement import. Descriptions and types of its 18 fields: name, company, bank_account, bank, import_file, template_options.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Statement_Import.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Statement_Import.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Statement_Import.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBank Statement Import", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Statement_Import.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m2">Payments and Banking</a></nav>
+<h1><code>tabBank Statement Import</code> table</h1>
+<p>Bank statement import. Part of the Payments and Banking module in the ERPNext database.</p>
+<p class="not">Fields not in version 15: <code>use_csv_sniffer</code>, <code>import_mt940_fromat</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account</code></td><td>Bank Account</td><td>varchar (140)</td></tr>
+<tr><td><code>bank</code></td><td>Bank</td><td>varchar (140)</td></tr>
+<tr><td><code>import_file</code></td><td>Import File</td><td>text</td></tr>
+<tr><td><code>template_options</code></td><td>Template Options</td><td>longtext</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Pending</code>, <code>Success</code>, <code>Partial Success</code>, <code>Error</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>template_warnings</code></td><td>Template Warnings</td><td>longtext</td></tr>
+<tr><td><code>show_failed_logs</code></td><td>Show Failed Logs</td><td>tinyint</td></tr>
+<tr><td><code>google_sheets_url</code></td><td>Import from Google Sheets</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>import_type</code></td><td>Import Type (<code>Insert New Records</code>, <code>Update Existing Records</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>submit_after_import</code></td><td>Submit After Import</td><td>tinyint</td></tr>
+<tr><td><code>mute_emails</code></td><td>Don&#x27;t Send Emails</td><td>tinyint</td></tr>
+<tr><td><code>custom_delimiters</code></td><td>Custom delimiters</td><td>tinyint</td></tr>
+<tr><td><code>delimiter_options</code></td><td>Delimiter options</td><td>varchar (140)</td></tr>
+<tr><td><code>use_csv_sniffer</code></td><td>Use CSV Sniffer</td><td>tinyint</td></tr>
+<tr><td><code>import_mt940_fromat</code></td><td>Import as MT940 format</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>matches name</td></tr>
+<tr><td><code>bank</code></td><td><a href="tabBank.html"><code>tabBank</code></a></td><td>matches name</td></tr>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/03-odeme-banka.md#tabbank-statement-import">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabBank_Statement_Import.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

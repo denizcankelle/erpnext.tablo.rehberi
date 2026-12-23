@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabDocType tablosu: Belge türü tanımları (tabloların sözlüğü) | ERPNext</title>
+<meta name="description" content="ERPNext tabDocType tablosu: Belge türü tanımları (tabloların sözlüğü). 12 alanın Türkçe açıklaması ve tipi: name, module, is_submittable, istable, issingle, custom.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDocType.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDocType.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDocType.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabDocType", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDocType.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem, Yetki ve İş Akışı</a></nav>
+<h1><code>tabDocType</code> tablosu</h1>
+<p>Belge türü tanımları (tabloların sözlüğü). ERPNext veritabanında, Sistem, Yetki ve İş Akışı modülünde yer alır.</p>
+<p class="not"><code>name</code> değerini kullanıcı yazar.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>module</code></td><td>Modül</td><td>varchar (140)</td></tr>
+<tr><td><code>is_submittable</code></td><td>Onaylanabilir mi?</td><td>tinyint</td></tr>
+<tr><td><code>istable</code></td><td>Alt tablo mu?</td><td>tinyint</td></tr>
+<tr><td><code>issingle</code></td><td>Tek kayıtlı ayar mı?</td><td>tinyint</td></tr>
+<tr><td><code>custom</code></td><td>Sonradan mı eklendi?</td><td>tinyint</td></tr>
+<tr><td><code>autoname</code></td><td>Otomatik adlandırma kuralı</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>title_field</code></td><td>Başlık alanı</td><td>varchar (140)</td></tr>
+<tr><td><code>engine</code></td><td>Veritabanı motoru</td><td>varchar (140)</td></tr>
+<tr><td><code>is_tree</code></td><td>Ağaç yapısında mı?</td><td>tinyint</td></tr>
+<tr><td><code>is_virtual</code></td><td>Sanal mı?</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>module</code></td><td><a href="tabModule_Def.html"><code>tabModule Def</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabGL_Entry.html"><code>tabGL Entry</code></a>, <a href="tabJournal_Entry_Account.html"><code>tabJournal Entry Account</code></a>, <a href="tabJournal_Entry_Template_Account.html"><code>tabJournal Entry Template Account</code></a>, <a href="tabPayment_Ledger_Entry.html"><code>tabPayment Ledger Entry</code></a>, <a href="tabAdvance_Payment_Ledger_Entry.html"><code>tabAdvance Payment Ledger Entry</code></a>, <a href="tabClosed_Document.html"><code>tabClosed Document</code></a>, <a href="tabAccounting_Dimension.html"><code>tabAccounting Dimension</code></a>, <a href="tabAccounting_Dimension_Detail.html"><code>tabAccounting Dimension Detail</code></a>, <a href="tabAllowed_Dimension.html"><code>tabAllowed Dimension</code></a>, <a href="tabExchange_Rate_Revaluation_Account.html"><code>tabExchange Rate Revaluation Account</code></a>, <a href="tabRepost_Accounting_Ledger_Items.html"><code>tabRepost Accounting Ledger Items</code></a>, <a href="tabRepost_Allowed_Types.html"><code>tabRepost Allowed Types</code></a>, <a href="tabRepost_Payment_Ledger.html"><code>tabRepost Payment Ledger</code></a>, <a href="tabRepost_Payment_Ledger_Items.html"><code>tabRepost Payment Ledger Items</code></a>, <a href="tabSales_Invoice_Advance.html"><code>tabSales Invoice Advance</code></a>, <a href="tabPurchase_Invoice_Advance.html"><code>tabPurchase Invoice Advance</code></a>, <a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a>, <a href="tabOpening_Invoice_Creation_Tool_Item.html"><code>tabOpening Invoice Creation Tool Item</code></a>, <a href="tabSubscription.html"><code>tabSubscription</code></a>, <a href="tabSubscription_Invoice.html"><code>tabSubscription Invoice</code></a>, <a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a>, <a href="tabPayment_Entry_Reference.html"><code>tabPayment Entry Reference</code></a>, <a href="tabPayment_Request.html"><code>tabPayment Request</code></a>, <a href="tabPayment_Order_Reference.html"><code>tabPayment Order Reference</code></a>, <a href="tabUnreconcile_Payment.html"><code>tabUnreconcile Payment</code></a>, <a href="tabUnreconcile_Payment_Entries.html"><code>tabUnreconcile Payment Entries</code></a>, <a href="tabProcess_Payment_Reconciliation.html"><code>tabProcess Payment Reconciliation</code></a>, <a href="tabProcess_Payment_Reconciliation_Log_Allocations.html"><code>tabProcess Payment Reconciliation Log Allocations</code></a>, <a href="tabBank_Account.html"><code>tabBank Account</code></a>, <a href="tabBank_Transaction.html"><code>tabBank Transaction</code></a>, <a href="tabBank_Transaction_Payments.html"><code>tabBank Transaction Payments</code></a>, <a href="tabBank_Transaction_Rule.html"><code>tabBank Transaction Rule</code></a>, <a href="tabBank_Statement_Import.html"><code>tabBank Statement Import</code></a>, <a href="tabBank_Clearance_Detail.html"><code>tabBank Clearance Detail</code></a>, <a href="tabBank_Guarantee.html"><code>tabBank Guarantee</code></a>, <a href="tabParty_Link.html"><code>tabParty Link</code></a>, <a href="tabParty_Type.html"><code>tabParty Type</code></a>, <a href="tabLoyalty_Point_Entry.html"><code>tabLoyalty Point Entry</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabQuotation_Item.html"><code>tabQuotation Item</code></a>, <a href="tabOpportunity.html"><code>tabOpportunity</code></a>, <a href="tabAppointment.html"><code>tabAppointment</code></a>, <a href="tabInventory_Dimension.html"><code>tabInventory Dimension</code></a>, <a href="tabStock_Ledger_Entry.html"><code>tabStock Ledger Entry</code></a>, <a href="tabBatch.html"><code>tabBatch</code></a>, <a href="tabSerial_No.html"><code>tabSerial No</code></a>, <a href="tabSerial_and_Batch_Bundle.html"><code>tabSerial and Batch Bundle</code></a>, <a href="tabRepost_Item_Valuation.html"><code>tabRepost Item Valuation</code></a>, <a href="tabAsset_Movement.html"><code>tabAsset Movement</code></a>, <a href="tabService_Level_Agreement.html"><code>tabService Level Agreement</code></a>, <a href="tabSupport_Search_Source.html"><code>tabSupport Search Source</code></a>, <a href="tabMaintenance_Visit_Purpose.html"><code>tabMaintenance Visit Purpose</code></a>, <a href="tabTransaction_Deletion_Record_Details.html"><code>tabTransaction Deletion Record Details</code></a>, <a href="tabTransaction_Deletion_Record_Item.html"><code>tabTransaction Deletion Record Item</code></a>, <a href="tabTransaction_Deletion_Record_To_Delete.html"><code>tabTransaction Deletion Record To Delete</code></a>, <a href="tabDynamic_Link.html"><code>tabDynamic Link</code></a>, <a href="tabCommunication.html"><code>tabCommunication</code></a>, <a href="tabCommunication_Link.html"><code>tabCommunication Link</code></a>, <a href="tabEmail_Queue.html"><code>tabEmail Queue</code></a>, <a href="tabEmail_Template.html"><code>tabEmail Template</code></a>, <a href="tabEvent.html"><code>tabEvent</code></a>, <a href="tabEvent_Participants.html"><code>tabEvent Participants</code></a>, <a href="tabToDo.html"><code>tabToDo</code></a>, <a href="tabComment.html"><code>tabComment</code></a>, <a href="tabUser_Permission.html"><code>tabUser Permission</code></a>, <a href="tabDocShare.html"><code>tabDocShare</code></a>, <a href="tabFile.html"><code>tabFile</code></a>, <a href="tabVersion.html"><code>tabVersion</code></a>, <a href="tabTag_Link.html"><code>tabTag Link</code></a>, <a href="tabWorkflow.html"><code>tabWorkflow</code></a>, <a href="tabWorkflow_Action.html"><code>tabWorkflow Action</code></a>, <a href="tabAuto_Repeat.html"><code>tabAuto Repeat</code></a>, <a href="tabNotification_Log.html"><code>tabNotification Log</code></a>, <a href="tabActivity_Log.html"><code>tabActivity Log</code></a>, <a href="tabError_Log.html"><code>tabError Log</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/19-sistem.md#tabdoctype">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabDocType.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
