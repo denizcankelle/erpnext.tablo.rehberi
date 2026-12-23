@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabStock Entry table: Stock entry (receipt, issue, transfer, manufacture) | ERPNext</title>
+<meta name="description" content="ERPNext table tabStock Entry: Stock entry (receipt, issue, transfer, manufacture). Descriptions and types of its 57 fields: name, docstatus, naming_series, stock_entry_type, outgoing_stock_entry, source_stock_entry.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabStock_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabStock_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabStock_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabStock Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabStock_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m9">Stock Transactions and Warehouse</a></nav>
+<h1><code>tabStock Entry</code> table</h1>
+<p>Stock entry (receipt, issue, transfer, manufacture). Part of the Stock Transactions and Warehouse module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>MAT-STE-.YYYY.-</code></p>
+<p class="not">Fields not in version 15: <code>is_additional_transfer_entry</code>, <code>subcontracting_inward_order</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>stock_entry_type</code></td><td>Stock Entry Type</td><td>varchar (140)</td></tr>
+<tr><td><code>outgoing_stock_entry</code></td><td>Stock Entry (Outward GIT)</td><td>varchar (140)</td></tr>
+<tr><td><code>source_stock_entry</code></td><td>Source Stock Entry (Manufacture)</td><td>varchar (140)</td></tr>
+<tr><td><code>purpose</code></td><td>Purpose (<code>Material Issue</code>, <code>Material Receipt</code>, <code>Material Transfer</code>, <code>Material Transfer for Manufacture</code>, <code>Material Consumption for Manufacture</code>, <code>Manufacture</code>, <code>Repack</code>, <code>Send to Subcontractor</code>, <code>Disassemble</code>, <code>Receive from Customer</code>, <code>Return Raw Material to Customer</code>, <code>Subcontracting Delivery</code>, <code>Subcontracting Return</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>work_order</code></td><td>Work Order</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_order</code></td><td>Purchase Order</td><td>varchar (140)</td></tr>
+<tr><td><code>subcontracting_order</code></td><td>Subcontracting Order</td><td>varchar (140)</td></tr>
+<tr><td><code>delivery_note_no</code></td><td>Delivery Note No</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_invoice_no</code></td><td>Sales Invoice No</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_receipt_no</code></td><td>Purchase Receipt No</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Posting Date</td><td>date</td></tr>
+<tr><td><code>posting_time</code></td><td>Posting Time</td><td>time (6)</td></tr>
+<tr><td><code>set_posting_time</code></td><td>Edit Posting Date and Time</td><td>tinyint</td></tr>
+<tr><td><code>inspection_required</code></td><td>Inspection Required</td><td>tinyint</td></tr>
+<tr><td><code>from_bom</code></td><td>From BOM</td><td>tinyint</td></tr>
+<tr><td><code>bom_no</code></td><td>BOM No</td><td>varchar (140)</td></tr>
+<tr><td><code>fg_completed_qty</code></td><td>Finished Good Quantity</td><td>decimal (21,9)</td></tr>
+<tr><td><code>use_multi_level_bom</code></td><td>Use Multi-Level BOM</td><td>tinyint</td></tr>
+<tr><td><code>from_warehouse</code></td><td>Default Source Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>source_warehouse_address</code></td><td>Source Warehouse Address Link</td><td>varchar (140)</td></tr>
+<tr><td><code>source_address_display</code></td><td>Source Warehouse Address</td><td>longtext</td></tr>
+<tr><td><code>to_warehouse</code></td><td>Default Target Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>target_warehouse_address</code></td><td>Target Warehouse Address Link</td><td>varchar (140)</td></tr>
+<tr><td><code>target_address_display</code></td><td>Target Warehouse Address</td><td>longtext</td></tr>
+<tr><td><code>scan_barcode</code></td><td>Scan Barcode</td><td>varchar (140)</td></tr>
+<tr><td><code>total_incoming_value</code></td><td>Total Incoming Value (Receipt)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_outgoing_value</code></td><td>Total Outgoing Value (Consumption)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>value_difference</code></td><td>Total Value Difference (Incoming - Outgoing)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_additional_costs</code></td><td>Total Additional Costs</td><td>decimal (21,9)</td></tr>
+<tr><td><code>supplier</code></td><td>Supplier</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_name</code></td><td>Supplier Name</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_address</code></td><td>Supplier Address</td><td>varchar (140)</td></tr>
+<tr><td><code>address_display</code></td><td>Address</td><td>longtext</td></tr>
+<tr><td><code>select_print_heading</code></td><td>Print Heading</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head</code></td><td>Letter Head</td><td>varchar (140)</td></tr>
+<tr><td><code>is_opening</code></td><td>Is Opening (<code>No</code>, <code>Yes</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>remarks</code></td><td>Remarks</td><td>text</td></tr>
+<tr><td><code>per_transferred</code></td><td>Per Transferred</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_amount</code></td><td>Total Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>job_card</code></td><td>Job Card</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>credit_note</code></td><td>Credit Note</td><td>varchar (140)</td></tr>
+<tr><td><code>pick_list</code></td><td>Pick List</td><td>varchar (140)</td></tr>
+<tr><td><code>add_to_transit</code></td><td>Add to Transit</td><td>tinyint</td></tr>
+<tr><td><code>apply_putaway_rule</code></td><td>Apply Putaway Rule</td><td>tinyint</td></tr>
+<tr><td><code>is_return</code></td><td>Is Return</td><td>tinyint</td></tr>
+<tr><td><code>process_loss_qty</code></td><td>Process Loss Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>process_loss_percentage</code></td><td>% Process Loss</td><td>decimal (21,9)</td></tr>
+<tr><td><code>asset_repair</code></td><td>Asset Repair</td><td>varchar (140)</td></tr>
+<tr><td><code>is_additional_transfer_entry</code></td><td>Is Additional Transfer Entry</td><td>tinyint</td></tr>
+<tr><td><code>subcontracting_inward_order</code></td><td>Subcontracting Inward Order</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>stock_entry_type</code></td><td><a href="tabStock_Entry_Type.html"><code>tabStock Entry Type</code></a></td><td>matches name</td></tr>
+<tr><td><code>outgoing_stock_entry</code></td><td><a href="tabStock_Entry.html"><code>tabStock Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>source_stock_entry</code></td><td><a href="tabStock_Entry.html"><code>tabStock Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>work_order</code></td><td><a href="tabWork_Order.html"><code>tabWork Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>purchase_order</code></td><td><a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>subcontracting_order</code></td><td><a href="tabSubcontracting_Order.html"><code>tabSubcontracting Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>delivery_note_no</code></td><td><a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a></td><td>matches name</td></tr>
+<tr><td><code>sales_invoice_no</code></td><td><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>matches name</td></tr>
+<tr><td><code>purchase_receipt_no</code></td><td><a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a></td><td>matches name</td></tr>
+<tr><td><code>bom_no</code></td><td><a href="tabBOM.html"><code>tabBOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>from_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>source_warehouse_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>to_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>target_warehouse_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>job_card</code></td><td><a href="tabJob_Card.html"><code>tabJob Card</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabStock_Entry.html"><code>tabStock Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>credit_note</code></td><td><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>pick_list</code></td><td><a href="tabPick_List.html"><code>tabPick List</code></a></td><td>matches name</td></tr>
+<tr><td><code>asset_repair</code></td><td><a href="tabAsset_Repair.html"><code>tabAsset Repair</code></a></td><td>matches name</td></tr>
+<tr><td><code>subcontracting_inward_order</code></td><td><a href="tabSubcontracting_Inward_Order.html"><code>tabSubcontracting Inward Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a></td><td>matches parent, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a></td><td>matches parent, parentfield = &#x27;additional_costs&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/10-stok-hareket.md#tabstock-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabStock_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

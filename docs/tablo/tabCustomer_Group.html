@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabCustomer Group tablosu: Müşteri grupları | ERPNext</title>
+<meta name="description" content="ERPNext tabCustomer Group tablosu: Müşteri grupları. 9 alanın Türkçe açıklaması ve tipi: name, customer_group_name, parent_customer_group, is_group, default_price_list, payment_terms.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCustomer_Group.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCustomer_Group.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCustomer_Group.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabCustomer Group", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCustomer_Group.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m5">Satış</a></nav>
+<h1><code>tabCustomer Group</code> tablosu</h1>
+<p>Müşteri grupları. ERPNext veritabanında, Satış modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>customer_group_name</code> alanından gelir.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_group_name</code></td><td>Müşteri grubu adı</td><td>varchar (140)</td></tr>
+<tr><td><code>parent_customer_group</code></td><td>Üst müşteri grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>is_group</code></td><td>Üst (grup) kayıt mı?</td><td>tinyint</td></tr>
+<tr><td><code>default_price_list</code></td><td>Varsayılan fiyat listesi</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_terms</code></td><td>Varsayılan ödeme koşulu şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>lft</code></td><td>Ağaçtaki sol sıra değeri</td><td>int</td></tr>
+<tr><td><code>rgt</code></td><td>Ağaçtaki sağ sıra değeri</td><td>int</td></tr>
+<tr><td><code>old_parent</code></td><td>Önceki üst kayıt (sistem)</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>parent_customer_group</code></td><td><a href="tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>default_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>payment_terms</code></td><td><a href="tabPayment_Terms_Template.html"><code>tabPayment Terms Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>old_parent</code></td><td><a href="tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabParty_Account.html"><code>tabParty Account</code></a></td><td>parent ile eşleşir, parentfield = &#x27;accounts&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCustomer_Credit_Limit.html"><code>tabCustomer Credit Limit</code></a></td><td>parent ile eşleşir, parentfield = &#x27;credit_limits&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabTax_Rule.html"><code>tabTax Rule</code></a>, <a href="tabParty_Account.html"><code>tabParty Account</code></a>, <a href="tabPOS_Customer_Group.html"><code>tabPOS Customer Group</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPOS_Invoice_Merge_Log.html"><code>tabPOS Invoice Merge Log</code></a>, <a href="tabLoyalty_Program.html"><code>tabLoyalty Program</code></a>, <a href="tabPricing_Rule.html"><code>tabPricing Rule</code></a>, <a href="tabCustomer_Group_Item.html"><code>tabCustomer Group Item</code></a>, <a href="tabCustomer.html"><code>tabCustomer</code></a>, <a href="tabCustomer_Credit_Limit.html"><code>tabCustomer Credit Limit</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabInstallation_Note.html"><code>tabInstallation Note</code></a>, <a href="tabProspect.html"><code>tabProspect</code></a>, <a href="tabOpportunity.html"><code>tabOpportunity</code></a>, <a href="tabItem_Customer_Detail.html"><code>tabItem Customer Detail</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabWarranty_Claim.html"><code>tabWarranty Claim</code></a>, <a href="tabMaintenance_Schedule.html"><code>tabMaintenance Schedule</code></a>, <a href="tabMaintenance_Visit.html"><code>tabMaintenance Visit</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/06-satis.md#tabcustomer-group">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabCustomer_Group.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

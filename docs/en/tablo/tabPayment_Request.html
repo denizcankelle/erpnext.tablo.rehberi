@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPayment Request table: Payment Request | ERPNext</title>
+<meta name="description" content="ERPNext table tabPayment Request: Payment Request. Descriptions and types of its 42 fields: name, docstatus, payment_request_type, transaction_date, naming_series, mode_of_payment.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPayment_Request.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPayment_Request.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPayment_Request.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPayment Request", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPayment_Request.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m2">Payments and Banking</a></nav>
+<h1><code>tabPayment Request</code> table</h1>
+<p>Payment Request. Part of the Payments and Banking module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>ACC-PRQ-.YYYY.-</code></p>
+<p class="not">Fields not in version 15: <code>failed_reason</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>payment_request_type</code></td><td>Payment Request Type (<code>Outward</code>, <code>Inward</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>transaction_date</code></td><td>Transaction Date</td><td>date</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>mode_of_payment</code></td><td>Mode of payment</td><td>varchar (140)</td></tr>
+<tr><td><code>party_type</code></td><td>Party Type</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Party; document type is in <code>party_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Reference Doctype</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Reference Name; document type is in <code>reference_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>grand_total</code></td><td>Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_a_subscription</code></td><td>Is a Subscription</td><td>tinyint</td></tr>
+<tr><td><code>currency</code></td><td>Transaction Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account</code></td><td>Bank Account</td><td>varchar (140)</td></tr>
+<tr><td><code>bank</code></td><td>Bank</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account_no</code></td><td>Bank Account No</td><td>varchar (140)</td></tr>
+<tr><td><code>account</code></td><td>Account</td><td>varchar (140)</td></tr>
+<tr><td><code>iban</code></td><td>IBAN</td><td>varchar (140)</td></tr>
+<tr><td><code>branch_code</code></td><td>Branch Code</td><td>varchar (140)</td></tr>
+<tr><td><code>swift_number</code></td><td>SWIFT number</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>print_format</code></td><td>Print Format</td><td>varchar (140)</td></tr>
+<tr><td><code>email_to</code></td><td>To</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_gateway_account</code></td><td>Payment Gateway Account</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Draft</code>, <code>Requested</code>, <code>Initiated</code>, <code>Partially Paid</code>, <code>Payment Ordered</code>, <code>Paid</code>, <code>Failed</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>make_sales_invoice</code></td><td>Make Sales Invoice</td><td>tinyint</td></tr>
+<tr><td><code>message</code></td><td>Message</td><td>text</td></tr>
+<tr><td><code>mute_email</code></td><td>Mute Email</td><td>tinyint</td></tr>
+<tr><td><code>payment_url</code></td><td>Payment URL</td><td>varchar (500)</td></tr>
+<tr><td><code>payment_gateway</code></td><td>Payment Gateway</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_account</code></td><td>Payment Account</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_channel</code></td><td>Payment Channel (<code>Email</code>, <code>Phone</code>, <code>Other</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_order</code></td><td>Payment Order</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>failed_reason</code></td><td>Reason for Failure</td><td>varchar (140)</td></tr>
+<tr><td><code>outstanding_amount</code></td><td>Outstanding Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>party_account_currency</code></td><td>Party Account Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>party_name</code></td><td>Party Name</td><td>varchar (140)</td></tr>
+<tr><td><code>phone_number</code></td><td>Phone Number</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>mode_of_payment</code></td><td><a href="tabMode_of_Payment.html"><code>tabMode of Payment</code></a></td><td>matches name</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>matches name</td></tr>
+<tr><td><code>bank</code></td><td><a href="tabBank.html"><code>tabBank</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>payment_gateway_account</code></td><td><a href="tabPayment_Gateway_Account.html"><code>tabPayment Gateway Account</code></a></td><td>matches name</td></tr>
+<tr><td><code>payment_order</code></td><td><a href="tabPayment_Order.html"><code>tabPayment Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPayment_Request.html"><code>tabPayment Request</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>party_account_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSubscription_Plan_Detail.html"><code>tabSubscription Plan Detail</code></a></td><td>matches parent, parentfield = &#x27;subscription_plans&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPayment_Reference.html"><code>tabPayment Reference</code></a></td><td>matches parent, parentfield = &#x27;payment_reference&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSubscription_Plan_Detail.html"><code>tabSubscription Plan Detail</code></a>, <a href="tabPayment_Entry_Reference.html"><code>tabPayment Entry Reference</code></a>, <a href="tabPayment_Reference.html"><code>tabPayment Reference</code></a>, <a href="tabPayment_Order_Reference.html"><code>tabPayment Order Reference</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/03-odeme-banka.md#tabpayment-request">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabPayment_Request.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

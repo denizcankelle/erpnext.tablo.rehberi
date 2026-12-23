@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabCommunication table: Communications (email and others) | ERPNext</title>
+<meta name="description" content="ERPNext table tabCommunication: Communications (email and others). Descriptions and types of its 35 fields: name, subject, communication_medium, sender, recipients, cc.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCommunication.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCommunication.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCommunication.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabCommunication", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCommunication.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m17">Addresses, Contacts and Communication</a></nav>
+<h1><code>tabCommunication</code> table</h1>
+<p>Communications (email and others). Part of the Addresses, Contacts and Communication module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>text</td></tr>
+<tr><td><code>communication_medium</code></td><td>Type (<code>Email</code>, <code>Chat</code>, <code>Phone</code>, <code>SMS</code>, <code>Event</code>, <code>Meeting</code>, <code>Visit</code>, <code>Other</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>sender</code></td><td>From</td><td>varchar (255)</td></tr>
+<tr><td><code>recipients</code></td><td>To</td><td>longtext</td></tr>
+<tr><td><code>cc</code></td><td>CC</td><td>longtext</td></tr>
+<tr><td><code>bcc</code></td><td>BCC</td><td>longtext</td></tr>
+<tr><td><code>phone_no</code></td><td>Phone No</td><td>varchar (140)</td></tr>
+<tr><td><code>delivery_status</code></td><td>Delivery Status (<code>Sent</code>, <code>Bounced</code>, <code>Opened</code>, <code>Marked As Spam</code>, <code>Rejected</code>, <code>Delayed</code>, <code>Soft-Bounced</code>, <code>Clicked</code>, <code>Recipient Unsubscribed</code>, <code>Error</code>, <code>Expired</code>, <code>Sending</code>, <code>Read</code>, <code>Scheduled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>content</code></td><td>Message</td><td>longtext</td></tr>
+<tr><td><code>text_content</code></td><td>Text Content</td><td>longtext</td></tr>
+<tr><td><code>communication_type</code></td><td>Communication Type (<code>Communication</code>, <code>Automated Message</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Open</code>, <code>Replied</code>, <code>Closed</code>, <code>Linked</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>sent_or_received</code></td><td>Sent or Received (<code>Sent</code>, <code>Received</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>communication_date</code></td><td>Date</td><td>datetime (6)</td></tr>
+<tr><td><code>read_receipt</code></td><td>Sent Read Receipt</td><td>tinyint</td></tr>
+<tr><td><code>sender_full_name</code></td><td>From Full Name</td><td>varchar (140)</td></tr>
+<tr><td><code>read_by_recipient</code></td><td>Read by Recipient</td><td>tinyint</td></tr>
+<tr><td><code>read_by_recipient_on</code></td><td>Read by Recipient On</td><td>datetime (6)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Reference Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Reference Name; document type is in <code>reference_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>reference_owner</code></td><td>Reference Owner</td><td>varchar (140)</td></tr>
+<tr><td><code>email_account</code></td><td>Email Account</td><td>varchar (140)</td></tr>
+<tr><td><code>in_reply_to</code></td><td>In Reply To</td><td>varchar (140)</td></tr>
+<tr><td><code>user</code></td><td>User</td><td>varchar (140)</td></tr>
+<tr><td><code>unread_notification_sent</code></td><td>Unread Notification Sent</td><td>tinyint</td></tr>
+<tr><td><code>seen</code></td><td>Seen</td><td>tinyint</td></tr>
+<tr><td><code>_user_tags</code></td><td>User Tags</td><td>varchar (140)</td></tr>
+<tr><td><code>message_id</code></td><td>Message ID</td><td>text</td></tr>
+<tr><td><code>uid</code></td><td>Unique ID (UID)</td><td>bigint</td></tr>
+<tr><td><code>email_status</code></td><td>Email Status (<code>Open</code>, <code>Spam</code>, <code>Trash</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>has_attachment</code></td><td>Has Attachment</td><td>tinyint</td></tr>
+<tr><td><code>email_template</code></td><td>Email Template</td><td>varchar (140)</td></tr>
+<tr><td><code>imap_folder</code></td><td>IMAP Folder</td><td>varchar (140)</td></tr>
+<tr><td><code>send_after</code></td><td>Send After</td><td>datetime (6)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>in_reply_to</code></td><td><a href="tabCommunication.html"><code>tabCommunication</code></a></td><td>matches name</td></tr>
+<tr><td><code>user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>email_template</code></td><td><a href="tabEmail_Template.html"><code>tabEmail Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCommunication_Link.html"><code>tabCommunication Link</code></a></td><td>matches parent, parentfield = &#x27;timeline_links&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabCommunication_Link.html"><code>tabCommunication Link</code></a>, <a href="tabEmail_Queue.html"><code>tabEmail Queue</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/18-adres-iletisim.md#tabcommunication">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabCommunication.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

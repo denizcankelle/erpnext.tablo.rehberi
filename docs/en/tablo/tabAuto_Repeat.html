@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAuto Repeat table: Automatic repetition of documents | ERPNext</title>
+<meta name="description" content="ERPNext table tabAuto Repeat: Automatic repetition of documents. Descriptions and types of its 19 fields: name, reference_doctype, reference_document, start_date, end_date, disabled.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAuto_Repeat.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAuto_Repeat.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAuto_Repeat.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAuto Repeat", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAuto_Repeat.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m18">System, Permissions and Workflow</a></nav>
+<h1><code>tabAuto Repeat</code> table</h1>
+<p>Automatic repetition of documents. Part of the System, Permissions and Workflow module in the ERPNext database.</p>
+<p class="not">Fields not in version 15: <code>generate_separate_documents_for_each_assignee</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Reference Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_document</code></td><td>Reference Document; document type is in <code>reference_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>start_date</code></td><td>Start Date</td><td>date</td></tr>
+<tr><td><code>end_date</code></td><td>End Date</td><td>date</td></tr>
+<tr><td><code>disabled</code></td><td>Disabled</td><td>tinyint</td></tr>
+<tr><td><code>frequency</code></td><td>Frequency (<code>Daily</code>, <code>Weekly</code>, <code>Fortnightly</code>, <code>Monthly</code>, <code>Quarterly</code>, <code>Half-yearly</code>, <code>Yearly</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>repeat_on_day</code></td><td>Repeat on Day</td><td>int</td></tr>
+<tr><td><code>next_schedule_date</code></td><td>Next Schedule Date</td><td>date</td></tr>
+<tr><td><code>notify_by_email</code></td><td>Notify by Email</td><td>tinyint</td></tr>
+<tr><td><code>recipients</code></td><td>Recipients</td><td>text</td></tr>
+<tr><td><code>template</code></td><td>Template</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>varchar (140)</td></tr>
+<tr><td><code>message</code></td><td>Message</td><td>text</td></tr>
+<tr><td><code>print_format</code></td><td>Print Format</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Active</code>, <code>Disabled</code>, <code>Completed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>repeat_on_last_day</code></td><td>Repeat on Last Day of the Month</td><td>tinyint</td></tr>
+<tr><td><code>submit_on_creation</code></td><td>Submit on Creation</td><td>tinyint</td></tr>
+<tr><td><code>generate_separate_documents_for_each_assignee</code></td><td>Generate Separate Documents For Each Assignee</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>template</code></td><td><a href="tabEmail_Template.html"><code>tabEmail Template</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a>, <a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a>, <a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabSupplier_Quotation.html"><code>tabSupplier Quotation</code></a>, <a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a>, <a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/19-sistem.md#tabauto-repeat">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabAuto_Repeat.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

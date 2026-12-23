@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabDelivery Note Item table: Item lines of a delivery note | ERPNext</title>
+<meta name="description" content="ERPNext table tabDelivery Note Item: Item lines of a delivery note. Descriptions and types of its 78 fields: name, parent, parenttype, parentfield, idx, barcode.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDelivery_Note_Item.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDelivery_Note_Item.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDelivery_Note_Item.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabDelivery Note Item", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDelivery_Note_Item.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m9">Stock Transactions and Warehouse</a></nav>
+<h1><code>tabDelivery Note Item</code> table</h1>
+<p>Item lines of a delivery note. Part of the Stock Transactions and Warehouse module in the ERPNext database.</p>
+<p class="not">Child table; it is linked to its parent document by the <code>parent</code> field.</p>
+<p class="not"><code>name</code> is random and has no meaning.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Name of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Document type of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Name of the child table field on the parent</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>barcode</code></td><td>Barcode</td><td>varchar (140)</td></tr>
+<tr><td><code>item_code</code></td><td>Item Code</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Item Name</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_item_code</code></td><td>Customer&#x27;s Item Code</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>longtext</td></tr>
+<tr><td><code>image</code></td><td>Image</td><td>text</td></tr>
+<tr><td><code>qty</code></td><td>Quantity</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_uom</code></td><td>Stock UOM</td><td>varchar (140)</td></tr>
+<tr><td><code>uom</code></td><td>UOM</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_factor</code></td><td>UOM Conversion Factor</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_qty</code></td><td>Qty in Stock UOM</td><td>decimal (21,9)</td></tr>
+<tr><td><code>price_list_rate</code></td><td>Price List Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_price_list_rate</code></td><td>Price List Rate (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>margin_type</code></td><td>Margin Type (<code>Percentage</code>, <code>Amount</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>margin_rate_or_amount</code></td><td>Margin Rate or Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>rate_with_margin</code></td><td>Rate With Margin</td><td>decimal (21,9)</td></tr>
+<tr><td><code>discount_percentage</code></td><td>Discount (%) on Price List Rate with Margin</td><td>decimal (21,9)</td></tr>
+<tr><td><code>discount_amount</code></td><td>Discount Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_rate_with_margin</code></td><td>Rate With Margin (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>rate</code></td><td>Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amount</code></td><td>Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_rate</code></td><td>Rate (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_amount</code></td><td>Amount (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>pricing_rules</code></td><td>Pricing Rules</td><td>text</td></tr>
+<tr><td><code>is_free_item</code></td><td>Is Free Item</td><td>tinyint</td></tr>
+<tr><td><code>net_rate</code></td><td>Net Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>net_amount</code></td><td>Net Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_net_rate</code></td><td>Net Rate (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_net_amount</code></td><td>Net Amount (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>weight_per_unit</code></td><td>Weight Per Unit</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_weight</code></td><td>Total Weight</td><td>decimal (21,9)</td></tr>
+<tr><td><code>weight_uom</code></td><td>Weight UOM</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>target_warehouse</code></td><td>Target Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>quality_inspection</code></td><td>Quality Inspection</td><td>varchar (140)</td></tr>
+<tr><td><code>actual_qty</code></td><td>Qty (Warehouse)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>actual_batch_qty</code></td><td>Available Batch Qty at From Warehouse</td><td>decimal (21,9)</td></tr>
+<tr><td><code>item_group</code></td><td>Item Group</td><td>varchar (140)</td></tr>
+<tr><td><code>brand</code></td><td>Brand Name</td><td>varchar (140)</td></tr>
+<tr><td><code>item_tax_rate</code></td><td>Item Tax Rate</td><td>text</td></tr>
+<tr><td><code>expense_account</code></td><td>Expense Account</td><td>varchar (140)</td></tr>
+<tr><td><code>item_tax_template</code></td><td>Item Tax Template</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>allow_zero_valuation_rate</code></td><td>Allow Zero Valuation Rate</td><td>tinyint</td></tr>
+<tr><td><code>against_sales_order</code></td><td>Against Sales Order</td><td>varchar (140)</td></tr>
+<tr><td><code>against_sales_invoice</code></td><td>Against Sales Invoice</td><td>varchar (140)</td></tr>
+<tr><td><code>so_detail</code></td><td>Against Sales Order Item</td><td>varchar (140)</td></tr>
+<tr><td><code>si_detail</code></td><td>Against Sales Invoice Item</td><td>varchar (140)</td></tr>
+<tr><td><code>installed_qty</code></td><td>Installed Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>billed_amt</code></td><td>Billed Amt</td><td>decimal (21,9)</td></tr>
+<tr><td><code>page_break</code></td><td>Page Break</td><td>tinyint</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>dn_detail</code></td><td>Against Delivery Note Item</td><td>varchar (140)</td></tr>
+<tr><td><code>returned_qty</code></td><td>Returned Qty in Stock UOM</td><td>decimal (21,9)</td></tr>
+<tr><td><code>incoming_rate</code></td><td>Incoming Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_uom_rate</code></td><td>Rate of Stock UOM</td><td>decimal (21,9)</td></tr>
+<tr><td><code>grant_commission</code></td><td>Grant Commission</td><td>tinyint</td></tr>
+<tr><td><code>pick_list_item</code></td><td>Pick List Item</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_order</code></td><td>Purchase Order</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_order_item</code></td><td>Purchase Order Item</td><td>varchar (140)</td></tr>
+<tr><td><code>has_item_scanned</code></td><td>Has Item Scanned</td><td>tinyint</td></tr>
+<tr><td><code>material_request</code></td><td>Material Request</td><td>varchar (140)</td></tr>
+<tr><td><code>material_request_item</code></td><td>Material Request Item</td><td>varchar (140)</td></tr>
+<tr><td><code>received_qty</code></td><td>Received Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>packed_qty</code></td><td>Packed Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>serial_and_batch_bundle</code></td><td>Serial and Batch Bundle</td><td>varchar (140)</td></tr>
+<tr><td><code>serial_no</code></td><td>Serial No</td><td>text</td></tr>
+<tr><td><code>batch_no</code></td><td>Batch No</td><td>varchar (140)</td></tr>
+<tr><td><code>use_serial_batch_fields</code></td><td>Use Serial No / Batch Fields</td><td>tinyint</td></tr>
+<tr><td><code>distributed_discount_amount</code></td><td>Distributed Discount Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>mapped_additional_discount_amount</code></td><td>Additional Discount per Stock Unit</td><td>decimal (21,9)</td></tr>
+<tr><td><code>company_total_stock</code></td><td>Qty (Company)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>against_pick_list</code></td><td>Against Pick List</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a></td><td>matches name, parenttype = &#x27;Delivery Note&#x27;</td></tr>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>stock_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>weight_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>target_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>quality_inspection</code></td><td><a href="tabQuality_Inspection.html"><code>tabQuality Inspection</code></a></td><td>matches name</td></tr>
+<tr><td><code>item_group</code></td><td><a href="tabItem_Group.html"><code>tabItem Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>brand</code></td><td><a href="tabBrand.html"><code>tabBrand</code></a></td><td>matches name</td></tr>
+<tr><td><code>expense_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>item_tax_template</code></td><td><a href="tabItem_Tax_Template.html"><code>tabItem Tax Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>against_sales_order</code></td><td><a href="tabSales_Order.html"><code>tabSales Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>against_sales_invoice</code></td><td><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>purchase_order</code></td><td><a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>material_request</code></td><td><a href="tabMaterial_Request.html"><code>tabMaterial Request</code></a></td><td>matches name</td></tr>
+<tr><td><code>serial_and_batch_bundle</code></td><td><a href="tabSerial_and_Batch_Bundle.html"><code>tabSerial and Batch Bundle</code></a></td><td>matches name</td></tr>
+<tr><td><code>batch_no</code></td><td><a href="tabBatch.html"><code>tabBatch</code></a></td><td>matches name</td></tr>
+<tr><td><code>against_pick_list</code></td><td><a href="tabPick_List.html"><code>tabPick List</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/10-stok-hareket.md#tabdelivery-note-item">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabDelivery_Note_Item.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabTimesheet Detail tablosu: Zaman çizelgesinin satırları | ERPNext</title>
+<meta name="description" content="ERPNext tabTimesheet Detail tablosu: Zaman çizelgesinin satırları. 26 alanın Türkçe açıklaması ve tipi: name, parent, parenttype, parentfield, idx, activity_type.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTimesheet_Detail.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTimesheet_Detail.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTimesheet_Detail.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabTimesheet Detail", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTimesheet_Detail.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m14">Proje ve Zaman Çizelgesi</a></nav>
+<h1><code>tabTimesheet Detail</code> tablosu</h1>
+<p>Zaman çizelgesinin satırları. ERPNext veritabanında, Proje ve Zaman Çizelgesi modülünde yer alır.</p>
+<p class="not">Satır tablosudur; üst belgeye <code>parent</code> alanıyla bağlanır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Bağlı olduğu kaydın adı</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Bağlı olduğu belge türü</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Üst belgedeki satır alanının adı</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Satır sırası</td><td>int</td></tr>
+<tr><td><code>activity_type</code></td><td>Aktivite türü</td><td>varchar (140)</td></tr>
+<tr><td><code>from_time</code></td><td>Başlangıç saati</td><td>datetime (6)</td></tr>
+<tr><td><code>expected_hours</code></td><td>Beklenen saat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>hours</code></td><td>Saat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>to_time</code></td><td>Bitiş saati</td><td>datetime (6)</td></tr>
+<tr><td><code>completed</code></td><td>Tamamlandı</td><td>tinyint</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>task</code></td><td>Görev</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_hours</code></td><td>Faturalanan saat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>billing_rate</code></td><td>Fatura birim ücreti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>billing_amount</code></td><td>Fatura tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>costing_rate</code></td><td>Maliyet birim ücreti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>costing_amount</code></td><td>Maliyet tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>sales_invoice</code></td><td>Satış faturası</td><td>varchar (140)</td></tr>
+<tr><td><code>is_billable</code></td><td>Faturalanabilir mi?</td><td>tinyint</td></tr>
+<tr><td><code>project_name</code></td><td>Proje adı</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>base_billing_rate</code></td><td>Fatura birim ücreti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_billing_amount</code></td><td>Fatura tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_costing_rate</code></td><td>Maliyet birim ücreti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_costing_amount</code></td><td>Maliyet tutarı</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabTimesheet.html"><code>tabTimesheet</code></a></td><td>name ile eşleşir, parenttype = &#x27;Timesheet&#x27;</td></tr>
+<tr><td><code>activity_type</code></td><td><a href="tabActivity_Type.html"><code>tabActivity Type</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>task</code></td><td><a href="tabTask.html"><code>tabTask</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>sales_invoice</code></td><td><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabTimesheet.html"><code>tabTimesheet</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/15-proje.md#tabtimesheet-detail">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabTimesheet_Detail.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

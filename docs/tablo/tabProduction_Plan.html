@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabProduction Plan tablosu: Üretim planı belgesi | ERPNext</title>
+<meta name="description" content="ERPNext tabProduction Plan tablosu: Üretim planı belgesi. 32 alanın Türkçe açıklaması ve tipi: name, docstatus, naming_series, company, get_items_from, posting_date.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProduction_Plan.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProduction_Plan.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProduction_Plan.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabProduction Plan", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProduction_Plan.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim</a></nav>
+<h1><code>tabProduction Plan</code> tablosu</h1>
+<p>Üretim planı belgesi. ERPNext veritabanında, Üretim modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>MFG-PP-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>raw_material_group_warehouse</code>, <code>reserve_stock</code>, <code>consider_process_loss</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Numara serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>get_items_from</code></td><td>Satırların alındığı kaynak (<code>Sales Order</code> Satış siparişi, <code>Material Request</code> Malzeme talebi)</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Kayıt tarihi</td><td>date</td></tr>
+<tr><td><code>item_code</code></td><td>Stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Müşteri</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Depo</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>from_date</code></td><td>Başlangıç tarihi</td><td>date</td></tr>
+<tr><td><code>to_date</code></td><td>Bitiş tarihi bilgisi</td><td>date</td></tr>
+<tr><td><code>include_non_stock_items</code></td><td>Stok dışı kalemleri dahil et</td><td>tinyint</td></tr>
+<tr><td><code>include_subcontracted_items</code></td><td>Fason ürünleri dahil et</td><td>tinyint</td></tr>
+<tr><td><code>ignore_existing_ordered_qty</code></td><td>Hesaplamada öngörülen miktarı dikkate al (hammadde)</td><td>tinyint</td></tr>
+<tr><td><code>total_planned_qty</code></td><td>Planlanan toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_produced_qty</code></td><td>Üretilen toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Submitted</code> Onaylandı, <code>Not Started</code> Başlamadı, <code>In Process</code> İnceleniyor, <code>Completed</code> Tamamlandı, <code>Closed</code> Kapatıldı, <code>Cancelled</code> İptal edildi, <code>Material Requested</code> Malzeme talep edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>for_warehouse</code></td><td>Depo için</td><td>varchar (140)</td></tr>
+<tr><td><code>raw_material_group_warehouse</code></td><td>Hammadde grup deposu</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_order_status</code></td><td>Satış siparişi durumu (<code>To Deliver and Bill</code> Teslim edilecek ve faturalanacak, <code>To Bill</code> Faturalanacak, <code>To Deliver</code> Teslim edilecek)</td><td>varchar (140)</td></tr>
+<tr><td><code>include_safety_stock</code></td><td>İhtiyaç hesabına emniyet stokunu kat</td><td>tinyint</td></tr>
+<tr><td><code>combine_items</code></td><td>Satış siparişi satırlarını birleştir</td><td>tinyint</td></tr>
+<tr><td><code>from_delivery_date</code></td><td>İlk teslim tarihi</td><td>date</td></tr>
+<tr><td><code>to_delivery_date</code></td><td>Son teslim tarihi</td><td>date</td></tr>
+<tr><td><code>combine_sub_items</code></td><td>Yarı mamulleri birleştir</td><td>tinyint</td></tr>
+<tr><td><code>skip_available_sub_assembly_item</code></td><td>Hesaplamada öngörülen miktarı dikkate al</td><td>tinyint</td></tr>
+<tr><td><code>sub_assembly_warehouse</code></td><td>Yarı mamul deposu</td><td>varchar (140)</td></tr>
+<tr><td><code>consider_minimum_order_qty</code></td><td>En az sipariş miktarını dikkate al</td><td>tinyint</td></tr>
+<tr><td><code>reserve_stock</code></td><td>Stoku rezerve et</td><td>tinyint</td></tr>
+<tr><td><code>consider_process_loss</code></td><td>Proses firesini dikkate al</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabProduction_Plan.html"><code>tabProduction Plan</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>for_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>raw_material_group_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>sub_assembly_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Sales_Order.html"><code>tabProduction Plan Sales Order</code></a></td><td>parent ile eşleşir, parentfield = &#x27;sales_orders&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Material_Request.html"><code>tabProduction Plan Material Request</code></a></td><td>parent ile eşleşir, parentfield = &#x27;material_requests&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Item.html"><code>tabProduction Plan Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;po_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabMaterial_Request_Plan_Item.html"><code>tabMaterial Request Plan Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;mr_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Material_Request_Warehouse.html"><code>tabProduction Plan Material Request Warehouse</code></a></td><td>parent ile eşleşir, parentfield = &#x27;warehouses&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Item_Reference.html"><code>tabProduction Plan Item Reference</code></a></td><td>parent ile eşleşir, parentfield = &#x27;prod_plan_references&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProduction_Plan_Sub_Assembly_Item.html"><code>tabProduction Plan Sub Assembly Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;sub_assembly_items&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a>, <a href="tabWork_Order.html"><code>tabWork Order</code></a>, <a href="tabProduction_Plan_Item.html"><code>tabProduction Plan Item</code></a>, <a href="tabProduction_Plan_Item_Reference.html"><code>tabProduction Plan Item Reference</code></a>, <a href="tabProduction_Plan_Sub_Assembly_Item.html"><code>tabProduction Plan Sub Assembly Item</code></a>, <a href="tabProduction_Plan_Sales_Order.html"><code>tabProduction Plan Sales Order</code></a>, <a href="tabProduction_Plan_Material_Request.html"><code>tabProduction Plan Material Request</code></a>, <a href="tabProduction_Plan_Material_Request_Warehouse.html"><code>tabProduction Plan Material Request Warehouse</code></a>, <a href="tabMaterial_Request_Plan_Item.html"><code>tabMaterial Request Plan Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/12-uretim.md#tabproduction-plan">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabProduction_Plan.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

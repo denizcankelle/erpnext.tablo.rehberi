@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAccount tablosu: Hesap planı | ERPNext</title>
+<meta name="description" content="ERPNext tabAccount tablosu: Hesap planı. 19 alanın Türkçe açıklaması ve tipi: name, account_name, account_number, is_group, company, root_type.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAccount.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAccount.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAccount.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAccount", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAccount.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>tabAccount</code> tablosu</h1>
+<p>Hesap planı. ERPNext veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>account_category</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>account_name</code></td><td>Hesap adı</td><td>varchar (140)</td></tr>
+<tr><td><code>account_number</code></td><td>Hesap numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>is_group</code></td><td>Üst (grup) kayıt mı?</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>root_type</code></td><td>Kök hesap türü (<code>Asset</code> Varlık, <code>Liability</code> Borç (yükümlülük), <code>Income</code> Gelir, <code>Expense</code> Gider, <code>Equity</code> Özkaynak)</td><td>varchar (140)</td></tr>
+<tr><td><code>report_type</code></td><td>Rapor türü (<code>Balance Sheet</code> Bilanço, <code>Profit and Loss</code> Gelir tablosu)</td><td>varchar (140)</td></tr>
+<tr><td><code>account_currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>parent_account</code></td><td>Üst hesap</td><td>varchar (140)</td></tr>
+<tr><td><code>account_type</code></td><td>Hesap türü (<code>Accumulated Depreciation</code> Birikmiş amortisman, <code>Asset Received But Not Billed</code> Teslim alınan, faturalanmayan varlık, <code>Bank</code> Banka, <code>Cash</code> Nakit, <code>Chargeable</code> Yansıtılan masraf, <code>Capital Work in Progress</code> Yapılmakta olan yatırım, <code>Cost of Goods Sold</code> Satılan malın maliyeti, <code>Current Asset</code> Dönen varlık, <code>Current Liability</code> Kısa vadeli borç, <code>Depreciation</code> Amortisman, <code>Direct Expense</code> Doğrudan gider, <code>Direct Income</code> Doğrudan gelir ve 19 kod daha)</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_rate</code></td><td>Vergi oranı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>freeze_account</code></td><td>Dondurulmuş (<code>No</code> Hayır, <code>Yes</code> Evet)</td><td>varchar (140)</td></tr>
+<tr><td><code>balance_must_be</code></td><td>Bakiyenin olması gereken yönü (<code>Debit</code> Borç, <code>Credit</code> Alacak)</td><td>varchar (140)</td></tr>
+<tr><td><code>lft</code></td><td>Ağaçtaki sol sıra değeri</td><td>int</td></tr>
+<tr><td><code>rgt</code></td><td>Ağaçtaki sağ sıra değeri</td><td>int</td></tr>
+<tr><td><code>old_parent</code></td><td>Önceki üst kayıt</td><td>varchar (140)</td></tr>
+<tr><td><code>include_in_gross</code></td><td>Brüt toplama dahil et</td><td>tinyint</td></tr>
+<tr><td><code>disabled</code></td><td>Devre dışı bırak</td><td>tinyint</td></tr>
+<tr><td><code>account_category</code></td><td>Hesap kategorisi</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>account_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>parent_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>account_category</code></td><td><a href="tabAccount_Category.html"><code>tabAccount Category</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabGL_Entry.html"><code>tabGL Entry</code></a>, <a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a>, <a href="tabJournal_Entry_Account.html"><code>tabJournal Entry Account</code></a>, <a href="tabJournal_Entry_Template_Account.html"><code>tabJournal Entry Template Account</code></a>, <a href="tabPayment_Ledger_Entry.html"><code>tabPayment Ledger Entry</code></a>, <a href="tabAccount_Closing_Balance.html"><code>tabAccount Closing Balance</code></a>, <a href="tabPeriod_Closing_Voucher.html"><code>tabPeriod Closing Voucher</code></a>, <a href="tabAccounting_Dimension_Detail.html"><code>tabAccounting Dimension Detail</code></a>, <a href="tabApplicable_On_Account.html"><code>tabApplicable On Account</code></a>, <a href="tabExchange_Rate_Revaluation_Account.html"><code>tabExchange Rate Revaluation Account</code></a>, <a href="tabProcess_Deferred_Accounting.html"><code>tabProcess Deferred Accounting</code></a>, <a href="tabLedger_Merge.html"><code>tabLedger Merge</code></a>, <a href="tabLedger_Merge_Accounts.html"><code>tabLedger Merge Accounts</code></a>, <a href="tabBudget.html"><code>tabBudget</code></a>, <a href="tabBudget_Account.html"><code>tabBudget Account</code></a>, <a href="tabShare_Transfer.html"><code>tabShare Transfer</code></a>, <a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabSales_Invoice_Item.html"><code>tabSales Invoice Item</code></a>, <a href="tabSales_Invoice_Payment.html"><code>tabSales Invoice Payment</code></a>, <a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a>, <a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabSales_Taxes_and_Charges.html"><code>tabSales Taxes and Charges</code></a>, <a href="tabPurchase_Taxes_and_Charges.html"><code>tabPurchase Taxes and Charges</code></a>, <a href="tabAdvance_Taxes_and_Charges.html"><code>tabAdvance Taxes and Charges</code></a>, <a href="tabItem_Tax_Template_Detail.html"><code>tabItem Tax Template Detail</code></a>, <a href="tabTax_Withholding_Account.html"><code>tabTax Withholding Account</code></a>, <a href="tabSouth_Africa_VAT_Account.html"><code>tabSouth Africa VAT Account</code></a>, <a href="tabOpening_Invoice_Creation_Tool_Item.html"><code>tabOpening Invoice Creation Tool Item</code></a>, <a href="tabInvoice_Discounting.html"><code>tabInvoice Discounting</code></a>, <a href="tabDiscounted_Invoice.html"><code>tabDiscounted Invoice</code></a>, <a href="tabDunning.html"><code>tabDunning</code></a>, <a href="tabDunning_Type.html"><code>tabDunning Type</code></a>, <a href="tabProcess_Statement_Of_Accounts.html"><code>tabProcess Statement Of Accounts</code></a>, <a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a>, <a href="tabPayment_Entry_Reference.html"><code>tabPayment Entry Reference</code></a>, <a href="tabPayment_Entry_Deduction.html"><code>tabPayment Entry Deduction</code></a>, <a href="tabPayment_Order_Reference.html"><code>tabPayment Order Reference</code></a>, <a href="tabMode_of_Payment_Account.html"><code>tabMode of Payment Account</code></a>, <a href="tabProcess_Payment_Reconciliation.html"><code>tabProcess Payment Reconciliation</code></a>, <a href="tabProcess_Payment_Reconciliation_Log_Allocations.html"><code>tabProcess Payment Reconciliation Log Allocations</code></a>, <a href="tabBank_Account.html"><code>tabBank Account</code></a>, <a href="tabBank_Transaction_Rule.html"><code>tabBank Transaction Rule</code></a>, <a href="tabBank_Transaction_Rule_Accounts.html"><code>tabBank Transaction Rule Accounts</code></a>, <a href="tabBank_Guarantee.html"><code>tabBank Guarantee</code></a>, <a href="tabParty_Account.html"><code>tabParty Account</code></a>, <a href="tabPayment_Gateway_Account.html"><code>tabPayment Gateway Account</code></a>, <a href="tabPOS_Profile.html"><code>tabPOS Profile</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPOS_Invoice_Item.html"><code>tabPOS Invoice Item</code></a>, <a href="tabPOS_Closing_Entry_Taxes.html"><code>tabPOS Closing Entry Taxes</code></a>, <a href="tabLoyalty_Program.html"><code>tabLoyalty Program</code></a>, <a href="tabShipping_Rule.html"><code>tabShipping Rule</code></a>, <a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabItem_Default.html"><code>tabItem Default</code></a>, <a href="tabWarehouse.html"><code>tabWarehouse</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabDelivery_Note_Item.html"><code>tabDelivery Note Item</code></a>, <a href="tabStock_Reconciliation.html"><code>tabStock Reconciliation</code></a>, <a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a>, <a href="tabWorkstation_Operating_Component_Account.html"><code>tabWorkstation Operating Component Account</code></a>, <a href="tabSubcontracting_Order_Item.html"><code>tabSubcontracting Order Item</code></a>, <a href="tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a>, <a href="tabSubcontracting_Receipt_Supplied_Item.html"><code>tabSubcontracting Receipt Supplied Item</code></a>, <a href="tabAsset_Category_Account.html"><code>tabAsset Category Account</code></a>, <a href="tabAsset_Value_Adjustment.html"><code>tabAsset Value Adjustment</code></a>, <a href="tabAsset_Capitalization.html"><code>tabAsset Capitalization</code></a>, <a href="tabAsset_Capitalization_Asset_Item.html"><code>tabAsset Capitalization Asset Item</code></a>, <a href="tabAsset_Capitalization_Service_Item.html"><code>tabAsset Capitalization Service Item</code></a>, <a href="tabAsset_Repair_Purchase_Invoice.html"><code>tabAsset Repair Purchase Invoice</code></a>, <a href="tabCompany.html"><code>tabCompany</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#tabaccount">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabAccount.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

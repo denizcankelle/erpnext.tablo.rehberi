@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBlanket Order table: Blanket order (selling or buying) | ERPNext</title>
+<meta name="description" content="ERPNext table tabBlanket Order: Blanket order (selling or buying). Descriptions and types of its 22 fields: name, docstatus, naming_series, blanket_order_type, customer, customer_name.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBlanket_Order.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBlanket_Order.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBlanket_Order.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBlanket Order", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBlanket_Order.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m5">Selling</a></nav>
+<h1><code>tabBlanket Order</code> table</h1>
+<p>Blanket order (selling or buying). Part of the Selling module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>MFG-BLR-.YYYY.-</code></p>
+<p class="not">Fields not in version 15: <code>currency</code>, <code>conversion_rate</code>, <code>selling_price_list</code>, <code>buying_price_list</code>, <code>price_list_currency</code>, <code>plc_conversion_rate</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>blanket_order_type</code></td><td>Order Type (<code>Selling</code>, <code>Purchasing</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_name</code></td><td>Customer Name</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier</code></td><td>Supplier</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_name</code></td><td>Supplier Name</td><td>varchar (140)</td></tr>
+<tr><td><code>from_date</code></td><td>From Date</td><td>date</td></tr>
+<tr><td><code>to_date</code></td><td>To Date</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_rate</code></td><td>Exchange Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>selling_price_list</code></td><td>Price List</td><td>varchar (140)</td></tr>
+<tr><td><code>buying_price_list</code></td><td>Price List</td><td>varchar (140)</td></tr>
+<tr><td><code>price_list_currency</code></td><td>Price List Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>plc_conversion_rate</code></td><td>Price List Exchange Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>tc_name</code></td><td>Terms</td><td>varchar (140)</td></tr>
+<tr><td><code>terms</code></td><td>Terms and Conditions Details</td><td>longtext</td></tr>
+<tr><td><code>order_no</code></td><td>Order No</td><td>varchar (140)</td></tr>
+<tr><td><code>order_date</code></td><td>Order Date</td><td>date</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>selling_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>matches name</td></tr>
+<tr><td><code>buying_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>matches name</td></tr>
+<tr><td><code>price_list_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabBlanket_Order.html"><code>tabBlanket Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>tc_name</code></td><td><a href="tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBlanket_Order_Item.html"><code>tabBlanket Order Item</code></a></td><td>matches parent, parentfield = &#x27;items&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabQuotation_Item.html"><code>tabQuotation Item</code></a>, <a href="tabSales_Order_Item.html"><code>tabSales Order Item</code></a>, <a href="tabBlanket_Order_Item.html"><code>tabBlanket Order Item</code></a>, <a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/06-satis.md#tabblanket-order">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabBlanket_Order.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

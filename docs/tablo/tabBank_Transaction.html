@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBank Transaction tablosu: Banka ekstresi hareketleri | ERPNext</title>
+<meta name="description" content="ERPNext tabBank Transaction tablosu: Banka ekstresi hareketleri. 26 alanın Türkçe açıklaması ve tipi: name, docstatus, naming_series, date, status, bank_account.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Transaction.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Transaction.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBank_Transaction.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBank Transaction", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBank_Transaction.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m2">Ödeme ve Banka</a></nav>
+<h1><code>tabBank Transaction</code> tablosu</h1>
+<p>Banka ekstresi hareketleri. ERPNext veritabanında, Ödeme ve Banka modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>ACC-BTN-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>is_rule_evaluated</code>, <code>matched_transaction_rule</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>date</code></td><td>Tarih</td><td>date</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Pending</code> Bekliyor, <code>Settled</code> Kapandı, <code>Unreconciled</code> Mutabık değil, <code>Reconciled</code> Mutabık, <code>Cancelled</code> İptal edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_account</code></td><td>Banka hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>reference_number</code></td><td>Referans numarası</td><td>text</td></tr>
+<tr><td><code>transaction_id</code></td><td>İşlem kimliği</td><td>varchar (140)</td></tr>
+<tr><td><code>allocated_amount</code></td><td>Dağıtılan tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>unallocated_amount</code></td><td>Dağıtılmamış tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>party_type</code></td><td>Cari türü</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Cari; belge türü <code>party_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>deposit</code></td><td>Yatan tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>withdrawal</code></td><td>Çekilen tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>transaction_type</code></td><td>İşlem türü</td><td>varchar (50)</td></tr>
+<tr><td><code>bank_party_name</code></td><td>Cari adı veya hesap sahibi (banka ekstresi)</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_party_iban</code></td><td>Carinin IBAN&#x27;ı (banka ekstresi)</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_party_account_number</code></td><td>Cari hesap numarası (banka ekstresi)</td><td>varchar (140)</td></tr>
+<tr><td><code>included_fee</code></td><td>Dahil edilen ücret</td><td>decimal (21,9)</td></tr>
+<tr><td><code>excluded_fee</code></td><td>Hariç tutulan ücret</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_rule_evaluated</code></td><td>Kural değerlendirildi mi?</td><td>tinyint</td></tr>
+<tr><td><code>matched_transaction_rule</code></td><td>Eşleşen işlem kuralı</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>bank_account</code></td><td><a href="tabBank_Account.html"><code>tabBank Account</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabBank_Transaction.html"><code>tabBank Transaction</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>matched_transaction_rule</code></td><td><a href="tabBank_Transaction_Rule.html"><code>tabBank Transaction Rule</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBank_Transaction_Payments.html"><code>tabBank Transaction Payments</code></a></td><td>parent ile eşleşir, parentfield = &#x27;payment_entries&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabBank_Transaction_Payments.html"><code>tabBank Transaction Payments</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/03-odeme-banka.md#tabbank-transaction">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabBank_Transaction.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

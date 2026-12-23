@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabEmail Queue table: Queued and sent emails | ERPNext</title>
+<meta name="description" content="ERPNext table tabEmail Queue: Queued and sent emails. Descriptions and types of its 22 fields: name, sender, show_as_cc, message, status, error.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEmail_Queue.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabEmail_Queue.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEmail_Queue.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabEmail Queue", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEmail_Queue.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m17">Addresses, Contacts and Communication</a></nav>
+<h1><code>tabEmail Queue</code> table</h1>
+<p>Queued and sent emails. Part of the Addresses, Contacts and Communication module in the ERPNext database.</p>
+<p class="not"><code>name</code> is random and has no meaning.</p>
+<p class="not">Fields not in version 15: <code>unsubscribe_params</code>, <code>raw_html</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>sender</code></td><td>Sender</td><td>varchar (140)</td></tr>
+<tr><td><code>show_as_cc</code></td><td>Show as cc</td><td>text</td></tr>
+<tr><td><code>message</code></td><td>Message</td><td>longtext</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Not Sent</code>, <code>Sending</code>, <code>Sent</code>, <code>Partially Sent</code>, <code>Error</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>error</code></td><td>Error</td><td>longtext</td></tr>
+<tr><td><code>message_id</code></td><td>Message ID</td><td>text</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Reference Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Reference DocName</td><td>varchar (140)</td></tr>
+<tr><td><code>communication</code></td><td>Communication</td><td>varchar (140)</td></tr>
+<tr><td><code>send_after</code></td><td>Send After</td><td>datetime (6)</td></tr>
+<tr><td><code>priority</code></td><td>Priority</td><td>int</td></tr>
+<tr><td><code>add_unsubscribe_link</code></td><td>Add Unsubscribe Link</td><td>tinyint</td></tr>
+<tr><td><code>unsubscribe_method</code></td><td>Unsubscribe Method</td><td>varchar (140)</td></tr>
+<tr><td><code>email_read_tracker_url</code></td><td>Email Read Tracker URL</td><td>text</td></tr>
+<tr><td><code>expose_recipients</code></td><td>Expose Recipients</td><td>varchar (140)</td></tr>
+<tr><td><code>attachments</code></td><td>Attachments</td><td>longtext</td></tr>
+<tr><td><code>retry</code></td><td>Retry</td><td>int</td></tr>
+<tr><td><code>email_account</code></td><td>Email Account</td><td>varchar (140)</td></tr>
+<tr><td><code>unsubscribe_params</code></td><td>Unsubscribe Params</td><td>longtext</td></tr>
+<tr><td><code>raw_html</code></td><td>Send As Raw HTML</td><td>tinyint</td></tr>
+<tr><td><code>redact_message_after_send</code></td><td>Redact Message After Send</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>communication</code></td><td><a href="tabCommunication.html"><code>tabCommunication</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabEmail_Queue_Recipient.html"><code>tabEmail Queue Recipient</code></a></td><td>matches parent, parentfield = &#x27;recipients&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabEmail_Queue_Recipient.html"><code>tabEmail Queue Recipient</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/18-adres-iletisim.md#tabemail-queue">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabEmail_Queue.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

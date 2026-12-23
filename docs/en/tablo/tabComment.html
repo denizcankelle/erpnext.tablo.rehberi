@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabComment table: Document comments and timeline entries | ERPNext</title>
+<meta name="description" content="ERPNext table tabComment: Document comments and timeline entries. Descriptions and types of its 12 fields: name, comment_type, comment_email, subject, comment_by, published.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabComment.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabComment.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabComment.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabComment", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabComment.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m17">Addresses, Contacts and Communication</a></nav>
+<h1><code>tabComment</code> table</h1>
+<p>Document comments and timeline entries. Part of the Addresses, Contacts and Communication module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>comment_type</code></td><td>Comment Type (<code>Comment</code>, <code>Like</code>, <code>Info</code>, <code>Label</code>, <code>Workflow</code>, <code>Created</code>, <code>Submitted</code>, <code>Cancelled</code>, <code>Updated</code>, <code>Deleted</code>, <code>Assigned</code>, <code>Assignment Completed</code> and 9 more)</td><td>varchar (140)</td></tr>
+<tr><td><code>comment_email</code></td><td>Comment Email</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>text</td></tr>
+<tr><td><code>comment_by</code></td><td>Comment By</td><td>varchar (140)</td></tr>
+<tr><td><code>published</code></td><td>Published</td><td>tinyint</td></tr>
+<tr><td><code>seen</code></td><td>Seen</td><td>tinyint</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Reference Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Reference Name; document type is in <code>reference_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>reference_owner</code></td><td>Reference Owner</td><td>varchar (140)</td></tr>
+<tr><td><code>content</code></td><td>Content</td><td>longtext</td></tr>
+<tr><td><code>ip_address</code></td><td>IP Address</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/18-adres-iletisim.md#tabcomment">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabComment.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

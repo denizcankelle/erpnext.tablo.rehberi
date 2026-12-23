@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabProcess Payment Reconciliation tablosu: Ödemelerin arka planda faturalarla eşleştirilmesi | ERPNext</title>
+<meta name="description" content="ERPNext tabProcess Payment Reconciliation tablosu: Ödemelerin arka planda faturalarla eşleştirilmesi. 16 alanın Türkçe açıklaması ve tipi: name, docstatus, status, company, party_type, party.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProcess_Payment_Reconciliation.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProcess_Payment_Reconciliation.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProcess_Payment_Reconciliation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabProcess Payment Reconciliation", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProcess_Payment_Reconciliation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m2">Ödeme ve Banka</a></nav>
+<h1><code>tabProcess Payment Reconciliation</code> tablosu</h1>
+<p>Ödemelerin arka planda faturalarla eşleştirilmesi. ERPNext veritabanında, Ödeme ve Banka modülünde yer alır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Queued</code> Kuyrukta, <code>Running</code> Çalışıyor, <code>Paused</code> Duraklatıldı, <code>Completed</code> Tamamlandı, <code>Partially Reconciled</code> Kısmen mutabık, <code>Failed</code> Başarısız, <code>Cancelled</code> İptal edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>party_type</code></td><td>Cari türü</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Cari; belge türü <code>party_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>receivable_payable_account</code></td><td>Alıcı veya satıcı hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>from_invoice_date</code></td><td>Fatura tarihi başlangıcı</td><td>date</td></tr>
+<tr><td><code>to_invoice_date</code></td><td>Fatura tarihi bitişi</td><td>date</td></tr>
+<tr><td><code>from_payment_date</code></td><td>Ödeme tarihi başlangıcı</td><td>date</td></tr>
+<tr><td><code>to_payment_date</code></td><td>Ödeme tarihi bitişi</td><td>date</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_cash_account</code></td><td>Banka veya kasa hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>error_log</code></td><td>Hata kaydı</td><td>longtext</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>default_advance_account</code></td><td>Varsayılan avans hesabı</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>receivable_payable_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>bank_cash_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabProcess_Payment_Reconciliation.html"><code>tabProcess Payment Reconciliation</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>default_advance_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabProcess_Payment_Reconciliation_Log.html"><code>tabProcess Payment Reconciliation Log</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/03-odeme-banka.md#tabprocess-payment-reconciliation">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabProcess_Payment_Reconciliation.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

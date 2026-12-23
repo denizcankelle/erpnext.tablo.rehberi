@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBOM tablosu: Ürün ağacı (reçete) | ERPNext</title>
+<meta name="description" content="ERPNext tabBOM tablosu: Ürün ağacı (reçete). 55 alanın Türkçe açıklaması ve tipi: name, docstatus, item, item_name, image, uom.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBOM.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBOM.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBOM.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBOM", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBOM.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m11">Üretim</a></nav>
+<h1><code>tabBOM</code> tablosu</h1>
+<p>Ürün ağacı (reçete). ERPNext veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>track_semi_finished_goods</code>, <code>default_source_warehouse</code>, <code>default_target_warehouse</code>, <code>is_phantom_bom</code>, <code>secondary_items_cost</code>, <code>base_secondary_items_cost</code>, <code>cost_allocation</code>, <code>cost_allocation_per</code>, <code>backflush_based_on</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>item</code></td><td>Üretilecek stok</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Stok adı</td><td>varchar (140)</td></tr>
+<tr><td><code>image</code></td><td>Resim</td><td>text</td></tr>
+<tr><td><code>uom</code></td><td>Ölçü birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>quantity</code></td><td>Miktar (çıktı)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_active</code></td><td>Etkin mi?</td><td>tinyint</td></tr>
+<tr><td><code>is_default</code></td><td>Varsayılan mı?</td><td>tinyint</td></tr>
+<tr><td><code>with_operations</code></td><td>Operasyonlu</td><td>tinyint</td></tr>
+<tr><td><code>inspection_required</code></td><td>Kalite muayenesi gerekli</td><td>tinyint</td></tr>
+<tr><td><code>allow_alternative_item</code></td><td>Alternatif stoka izin ver</td><td>tinyint</td></tr>
+<tr><td><code>set_rate_of_sub_assembly_item_based_on_bom</code></td><td>Yarı mamul fiyatını kendi ürün ağacından al</td><td>tinyint</td></tr>
+<tr><td><code>quality_inspection_template</code></td><td>Kalite muayenesi şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>transfer_material_against</code></td><td>Malzeme aktarımının esası (<code>Work Order</code> İş emri, <code>Job Card</code> İş kartı)</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_rate</code></td><td>Çevrim kuru</td><td>decimal (21,9)</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>rm_cost_as_per</code></td><td>Malzeme fiyatında esas alınan (<code>Valuation Rate</code> Değerleme fiyatı, <code>Last Purchase Rate</code> Son alış fiyatı, <code>Price List</code> Fiyat listesi)</td><td>varchar (140)</td></tr>
+<tr><td><code>buying_price_list</code></td><td>Fiyat listesi</td><td>varchar (140)</td></tr>
+<tr><td><code>routing</code></td><td>Rota</td><td>varchar (140)</td></tr>
+<tr><td><code>operating_cost</code></td><td>Operasyon maliyeti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>raw_material_cost</code></td><td>Hammadde maliyeti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_operating_cost</code></td><td>Operasyon maliyeti (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_raw_material_cost</code></td><td>Hammadde maliyeti (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_cost</code></td><td>Toplam maliyet</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total_cost</code></td><td>Toplam maliyet (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Stok açıklaması</td><td>longtext</td></tr>
+<tr><td><code>show_in_website</code></td><td>Web sitesinde göster</td><td>tinyint</td></tr>
+<tr><td><code>route</code></td><td>Adres yolu</td><td>text</td></tr>
+<tr><td><code>website_image</code></td><td>Web sitesi resmi</td><td>text</td></tr>
+<tr><td><code>thumbnail</code></td><td>Küçük resim</td><td>varchar (140)</td></tr>
+<tr><td><code>web_long_description</code></td><td>Web sitesi açıklaması</td><td>longtext</td></tr>
+<tr><td><code>show_items</code></td><td>Stokları göster</td><td>tinyint</td></tr>
+<tr><td><code>show_operations</code></td><td>Operasyonları göster</td><td>tinyint</td></tr>
+<tr><td><code>plc_conversion_rate</code></td><td>Fiyat listesi kuru</td><td>decimal (21,9)</td></tr>
+<tr><td><code>price_list_currency</code></td><td>Fiyat listesinin para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>has_variants</code></td><td>Varyantları var</td><td>tinyint</td></tr>
+<tr><td><code>process_loss_percentage</code></td><td>Proses fire yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>process_loss_qty</code></td><td>Proses fire miktarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>fg_based_operating_cost</code></td><td>Mamule göre operasyon maliyeti</td><td>tinyint</td></tr>
+<tr><td><code>operating_cost_per_bom_quantity</code></td><td>Ürün ağacı miktarı başına operasyon maliyeti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>bom_creator</code></td><td>Ürün ağacı oluşturucu</td><td>varchar (140)</td></tr>
+<tr><td><code>bom_creator_item</code></td><td>Ürün ağacı oluşturucu satırı</td><td>varchar (140)</td></tr>
+<tr><td><code>track_semi_finished_goods</code></td><td>Operasyon başına üretilen ürün</td><td>tinyint</td></tr>
+<tr><td><code>default_source_warehouse</code></td><td>Varsayılan kaynak depo</td><td>varchar (140)</td></tr>
+<tr><td><code>default_target_warehouse</code></td><td>Varsayılan hedef depo</td><td>varchar (140)</td></tr>
+<tr><td><code>is_phantom_bom</code></td><td>Hayalet ürün ağacı mı?</td><td>tinyint</td></tr>
+<tr><td><code>secondary_items_cost</code></td><td>İkincil ürünlerin maliyeti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_secondary_items_cost</code></td><td>İkincil ürünlerin maliyeti (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>cost_allocation</code></td><td>Maliyet dağıtımı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>cost_allocation_per</code></td><td>Dağıtılan maliyet yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>backflush_based_on</code></td><td>Esas alınan (<code>BOM</code> Ürün ağacı, <code>Material Transferred for Manufacture</code> Üretime aktarılan malzeme)</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>item</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>quality_inspection_template</code></td><td><a href="tabQuality_Inspection_Template.html"><code>tabQuality Inspection Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>buying_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>routing</code></td><td><a href="tabRouting.html"><code>tabRouting</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabBOM.html"><code>tabBOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>price_list_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>bom_creator</code></td><td><a href="tabBOM_Creator.html"><code>tabBOM Creator</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>default_source_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>default_target_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBOM_Operation.html"><code>tabBOM Operation</code></a></td><td>parent ile eşleşir, parentfield = &#x27;operations&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBOM_Item.html"><code>tabBOM Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBOM_Explosion_Item.html"><code>tabBOM Explosion Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;exploded_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBOM_Secondary_Item.html"><code>tabBOM Secondary Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;secondary_items&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabSales_Order_Item.html"><code>tabSales Order Item</code></a>, <a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabItem.html"><code>tabItem</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabQuality_Inspection.html"><code>tabQuality Inspection</code></a>, <a href="tabBOM_Item.html"><code>tabBOM Item</code></a>, <a href="tabBOM_Operation.html"><code>tabBOM Operation</code></a>, <a href="tabBOM_Explosion_Item.html"><code>tabBOM Explosion Item</code></a>, <a href="tabBOM_Secondary_Item.html"><code>tabBOM Secondary Item</code></a>, <a href="tabBOM_Creator_Item.html"><code>tabBOM Creator Item</code></a>, <a href="tabBOM_Update_Log.html"><code>tabBOM Update Log</code></a>, <a href="tabWork_Order.html"><code>tabWork Order</code></a>, <a href="tabWork_Order_Operation.html"><code>tabWork Order Operation</code></a>, <a href="tabJob_Card.html"><code>tabJob Card</code></a>, <a href="tabProduction_Plan_Item.html"><code>tabProduction Plan Item</code></a>, <a href="tabProduction_Plan_Sub_Assembly_Item.html"><code>tabProduction Plan Sub Assembly Item</code></a>, <a href="tabMaterial_Request_Plan_Item.html"><code>tabMaterial Request Plan Item</code></a>, <a href="tabMaster_Production_Schedule_Item.html"><code>tabMaster Production Schedule Item</code></a>, <a href="tabSubcontracting_BOM.html"><code>tabSubcontracting BOM</code></a>, <a href="tabSubcontracting_Order_Item.html"><code>tabSubcontracting Order Item</code></a>, <a href="tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a>, <a href="tabSubcontracting_Inward_Order_Item.html"><code>tabSubcontracting Inward Order Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/12-uretim.md#tabbom">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabBOM.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

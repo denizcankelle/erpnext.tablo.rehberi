@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAsset Movement tablosu: Varlığın yer ve zimmet hareketi | ERPNext</title>
+<meta name="description" content="ERPNext tabAsset Movement tablosu: Varlığın yer ve zimmet hareketi. 8 alanın Türkçe açıklaması ve tipi: name, docstatus, company, purpose, transaction_date, reference_doctype.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAsset_Movement.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAsset_Movement.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset_Movement.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAsset Movement", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAsset_Movement.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m13">Duran Varlık</a></nav>
+<h1><code>tabAsset Movement</code> tablosu</h1>
+<p>Varlığın yer ve zimmet hareketi. ERPNext veritabanında, Duran Varlık modülünde yer alır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>purpose</code></td><td>İşlemin amacı (<code>Issue</code> Verme, <code>Receipt</code> Alma, <code>Transfer</code> Aktarım, <code>Transfer and Issue</code> Aktarım ve verme)</td><td>varchar (140)</td></tr>
+<tr><td><code>transaction_date</code></td><td>İşlem tarihi</td><td>datetime (6)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Referans belgenin türü</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Referans belgenin kimliği; belge türü <code>reference_doctype</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabAsset_Movement.html"><code>tabAsset Movement</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabAsset_Movement_Item.html"><code>tabAsset Movement Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;assets&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabAsset_Movement_Item.html"><code>tabAsset Movement Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/14-duran-varlik.md#tabasset-movement">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabAsset_Movement.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

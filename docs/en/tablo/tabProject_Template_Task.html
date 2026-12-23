@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabProject Template Task table: Tasks of a project template | ERPNext</title>
+<meta name="description" content="ERPNext table tabProject Template Task: Tasks of a project template. Descriptions and types of its 7 fields: name, parent, parenttype, parentfield, idx, task.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProject_Template_Task.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProject_Template_Task.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProject_Template_Task.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabProject Template Task", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProject_Template_Task.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m14">Projects and Timesheets</a></nav>
+<h1><code>tabProject Template Task</code> table</h1>
+<p>Tasks of a project template. Part of the Projects and Timesheets module in the ERPNext database.</p>
+<p class="not">Child table; it is linked to its parent document by the <code>parent</code> field.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Name of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Document type of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Name of the child table field on the parent</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>task</code></td><td>Task</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabProject_Template.html"><code>tabProject Template</code></a></td><td>matches name, parenttype = &#x27;Project Template&#x27;</td></tr>
+<tr><td><code>task</code></td><td><a href="tabTask.html"><code>tabTask</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabProject_Template.html"><code>tabProject Template</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/15-proje.md#tabproject-template-task">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabProject_Template_Task.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

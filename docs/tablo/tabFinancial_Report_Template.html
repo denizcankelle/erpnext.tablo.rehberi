@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabFinancial Report Template tablosu: Mali tablo şablonları | ERPNext</title>
+<meta name="description" content="ERPNext tabFinancial Report Template tablosu: Mali tablo şablonları. 5 alanın Türkçe açıklaması ve tipi: name, template_name, report_type, module, disabled.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabFinancial_Report_Template.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabFinancial_Report_Template.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabFinancial_Report_Template.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabFinancial Report Template", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabFinancial_Report_Template.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>tabFinancial Report Template</code> tablosu</h1>
+<p>Mali tablo şablonları. ERPNext veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>template_name</code> alanından gelir.</p>
+<p class="not">Sürüm 15 içinde yok, 16 ile geldi.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>template_name</code></td><td>Şablon adı</td><td>varchar (140)</td></tr>
+<tr><td><code>report_type</code></td><td>Rapor türü (<code>Profit and Loss Statement</code> Gelir tablosu, <code>Balance Sheet</code> Bilanço, <code>Cash Flow</code> Nakit akışı, <code>Custom Financial Statement</code> Özel mali tablo)</td><td>varchar (140)</td></tr>
+<tr><td><code>module</code></td><td>Modül (dışa aktarma için)</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Devre dışı</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>module</code></td><td><a href="tabModule_Def.html"><code>tabModule Def</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabFinancial_Report_Row.html"><code>tabFinancial Report Row</code></a></td><td>parent ile eşleşir, parentfield = &#x27;rows&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabFinancial_Report_Row.html"><code>tabFinancial Report Row</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#tabfinancial-report-template">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabFinancial_Report_Template.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

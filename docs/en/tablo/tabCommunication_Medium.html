@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabCommunication Medium table: Support communication channels | ERPNext</title>
+<meta name="description" content="ERPNext table tabCommunication Medium: Support communication channels. Descriptions and types of its 6 fields: name, communication_medium_type, catch_all, provider, disabled, communication_channel.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCommunication_Medium.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCommunication_Medium.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCommunication_Medium.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabCommunication Medium", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCommunication_Medium.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m15">Support and Maintenance</a></nav>
+<h1><code>tabCommunication Medium</code> table</h1>
+<p>Support communication channels. Part of the Support and Maintenance module in the ERPNext database.</p>
+<p class="not">The user types the <code>name</code> value.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>communication_medium_type</code></td><td>Communication Medium Type (<code>Voice</code>, <code>Email</code>, <code>Chat</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>catch_all</code></td><td>Catch All</td><td>varchar (140)</td></tr>
+<tr><td><code>provider</code></td><td>Provider</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Disabled</td><td>tinyint</td></tr>
+<tr><td><code>communication_channel</code></td><td>Communication Channel</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>catch_all</code></td><td><a href="tabEmployee_Group.html"><code>tabEmployee Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>provider</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabCommunication_Medium_Timeslot.html"><code>tabCommunication Medium Timeslot</code></a></td><td>matches parent, parentfield = &#x27;timeslots&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabCommunication_Medium_Timeslot.html"><code>tabCommunication Medium Timeslot</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/16-servis.md#tabcommunication-medium">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabCommunication_Medium.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

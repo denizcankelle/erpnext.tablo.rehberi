@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBudget table: Budget | ERPNext</title>
+<meta name="description" content="ERPNext table tabBudget: Budget. Descriptions and types of its 31 fields: name, docstatus, budget_against, company, cost_center, project.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBudget.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBudget.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBudget.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBudget", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBudget.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m0">General Ledger</a></nav>
+<h1><code>tabBudget</code> table</h1>
+<p>Budget. Part of the General Ledger module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>BUDGET-.########</code></p>
+<p class="not">Fields not in version 15: <code>applicable_on_cumulative_expense</code>, <code>action_if_annual_exceeded_on_cumulative_expense</code>, <code>action_if_accumulated_monthly_exceeded_on_cumulative_expense</code>, <code>account</code>, <code>budget_amount</code>, <code>revision_of</code>, <code>distribute_equally</code>, <code>from_fiscal_year</code>, <code>to_fiscal_year</code>, <code>budget_start_date</code>, <code>budget_end_date</code>, <code>distribution_frequency</code>, <code>budget_distribution_total</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>budget_against</code></td><td>Budget Against (<code>Cost Center</code>, <code>Project</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>applicable_on_material_request</code></td><td>Applicable on Material Request</td><td>tinyint</td></tr>
+<tr><td><code>action_if_annual_budget_exceeded_on_mr</code></td><td>Action if Annual Budget Exceeded on MR (<code>Stop</code>, <code>Warn</code>, <code>Ignore</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>action_if_accumulated_monthly_budget_exceeded_on_mr</code></td><td>Action if Accumulated Monthly Budget Exceeded on MR (<code>Stop</code>, <code>Warn</code>, <code>Ignore</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>applicable_on_purchase_order</code></td><td>Applicable on Purchase Order</td><td>tinyint</td></tr>
+<tr><td><code>action_if_annual_budget_exceeded_on_po</code></td><td>Action if Annual Budget Exceeded on PO (<code>Stop</code>, <code>Warn</code>, <code>Ignore</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>action_if_accumulated_monthly_budget_exceeded_on_po</code></td><td>Action if Accumulated Monthly Budget Exceeded on PO (<code>Stop</code>, <code>Warn</code>, <code>Ignore</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>applicable_on_booking_actual_expenses</code></td><td>Applicable on booking actual expenses</td><td>tinyint</td></tr>
+<tr><td><code>action_if_annual_budget_exceeded</code></td><td>Action if Annual Budget Exceeded on Actual (<code>Stop</code>, <code>Warn</code>, <code>Ignore</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>action_if_accumulated_monthly_budget_exceeded</code></td><td>Action if Accumulated Monthly Budget Exceeded on Actual (<code>Stop</code>, <code>Warn</code>, <code>Ignore</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>applicable_on_cumulative_expense</code></td><td>Applicable on Cumulative Expense</td><td>tinyint</td></tr>
+<tr><td><code>action_if_annual_exceeded_on_cumulative_expense</code></td><td>Action if Anual Budget Exceeded on Cumulative Expense (<code>Stop</code>, <code>Warn</code>, <code>Ignore</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>action_if_accumulated_monthly_exceeded_on_cumulative_expense</code></td><td>Action if Accumulative Monthly Budget Exceeded on Cumulative Expense (<code>Stop</code>, <code>Warn</code>, <code>Ignore</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>account</code></td><td>Account</td><td>varchar (140)</td></tr>
+<tr><td><code>budget_amount</code></td><td>Budget Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>revision_of</code></td><td>Revision Of</td><td>varchar (140)</td></tr>
+<tr><td><code>commitment_version</code></td><td>Commitment Version</td><td>int</td></tr>
+<tr><td><code>distribute_equally</code></td><td>Distribute Equally</td><td>tinyint</td></tr>
+<tr><td><code>from_fiscal_year</code></td><td>From Fiscal Year</td><td>varchar (140)</td></tr>
+<tr><td><code>to_fiscal_year</code></td><td>To Fiscal Year</td><td>varchar (140)</td></tr>
+<tr><td><code>budget_start_date</code></td><td>Budget Start Date</td><td>date</td></tr>
+<tr><td><code>budget_end_date</code></td><td>Budget End Date</td><td>date</td></tr>
+<tr><td><code>distribution_frequency</code></td><td>Distribution Frequency (<code>Monthly</code>, <code>Quarterly</code>, <code>Half-Yearly</code>, <code>Yearly</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>budget_distribution_total</code></td><td>Budget Distribution Total</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabBudget.html"><code>tabBudget</code></a></td><td>matches name</td></tr>
+<tr><td><code>account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>from_fiscal_year</code></td><td><a href="tabFiscal_Year.html"><code>tabFiscal Year</code></a></td><td>matches name</td></tr>
+<tr><td><code>to_fiscal_year</code></td><td><a href="tabFiscal_Year.html"><code>tabFiscal Year</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabBudget_Distribution.html"><code>tabBudget Distribution</code></a></td><td>matches parent, parentfield = &#x27;budget_distribution&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabBudget_Distribution.html"><code>tabBudget Distribution</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#tabbudget">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabBudget.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

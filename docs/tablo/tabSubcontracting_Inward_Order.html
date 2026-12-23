@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSubcontracting Inward Order tablosu: Müşteri için yapılan fason işin siparişi | ERPNext</title>
+<meta name="description" content="ERPNext tabSubcontracting Inward Order tablosu: Müşteri için yapılan fason işin siparişi. 20 alanın Türkçe açıklaması ve tipi: name, docstatus, title, naming_series, sales_order, customer.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubcontracting_Inward_Order.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubcontracting_Inward_Order.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSubcontracting_Inward_Order.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSubcontracting Inward Order", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubcontracting_Inward_Order.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m12">Fason Üretim</a></nav>
+<h1><code>tabSubcontracting Inward Order</code> tablosu</h1>
+<p>Müşteri için yapılan fason işin siparişi. ERPNext veritabanında, Fason Üretim modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>SCI-ORD-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde yok, 16 ile geldi.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>title</code></td><td>Başlık</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_order</code></td><td>Fason satış siparişi</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Müşteri</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_name</code></td><td>Müşteri adı</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>transaction_date</code></td><td>Tarih</td><td>date</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Open</code> Açık, <code>Ongoing</code> Sürüyor, <code>Produced</code> Üretildi, <code>Delivered</code> Teslim edildi, <code>Returned</code> İade edildi, <code>Cancelled</code> İptal edildi, <code>Closed</code> Kapatıldı)</td><td>varchar (140)</td></tr>
+<tr><td><code>per_delivered</code></td><td>Teslim edilen yüzde</td><td>decimal (21,9)</td></tr>
+<tr><td><code>per_produced</code></td><td>Üretilen yüzde</td><td>decimal (21,9)</td></tr>
+<tr><td><code>per_process_loss</code></td><td>Proses fire yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>set_delivery_warehouse</code></td><td>Teslimat deposunu toplu ata</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_warehouse</code></td><td>Müşteri deposu</td><td>varchar (140)</td></tr>
+<tr><td><code>per_returned</code></td><td>İade edilen yüzde</td><td>decimal (21,9)</td></tr>
+<tr><td><code>per_raw_material_returned</code></td><td>İade edilen hammadde yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>per_raw_material_received</code></td><td>Teslim alınan hammadde yüzdesi</td><td>decimal (21,9)</td></tr>
+<tr><td><code>currency</code></td><td>Müşterinin para birimi</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>sales_order</code></td><td><a href="tabSales_Order.html"><code>tabSales Order</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabSubcontracting_Inward_Order.html"><code>tabSubcontracting Inward Order</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>set_delivery_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSubcontracting_Inward_Order_Item.html"><code>tabSubcontracting Inward Order Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSubcontracting_Inward_Order_Service_Item.html"><code>tabSubcontracting Inward Order Service Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;service_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSubcontracting_Inward_Order_Received_Item.html"><code>tabSubcontracting Inward Order Received Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;received_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSubcontracting_Inward_Order_Secondary_Item.html"><code>tabSubcontracting Inward Order Secondary Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;secondary_items&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabWork_Order.html"><code>tabWork Order</code></a>, <a href="tabSubcontracting_Inward_Order_Item.html"><code>tabSubcontracting Inward Order Item</code></a>, <a href="tabSubcontracting_Inward_Order_Received_Item.html"><code>tabSubcontracting Inward Order Received Item</code></a>, <a href="tabSubcontracting_Inward_Order_Secondary_Item.html"><code>tabSubcontracting Inward Order Secondary Item</code></a>, <a href="tabSubcontracting_Inward_Order_Service_Item.html"><code>tabSubcontracting Inward Order Service Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/13-fason.md#tabsubcontracting-inward-order">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabSubcontracting_Inward_Order.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

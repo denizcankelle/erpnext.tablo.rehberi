@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabTax Rule tablosu: Uygun vergi şablonunu seçen kurallar | ERPNext</title>
+<meta name="description" content="ERPNext tabTax Rule tablosu: Uygun vergi şablonunu seçen kurallar. 26 alanın Türkçe açıklaması ve tipi: name, tax_type, use_for_shopping_cart, sales_tax_template, purchase_tax_template, customer.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTax_Rule.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTax_Rule.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTax_Rule.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabTax Rule", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTax_Rule.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m1">Fatura ve Vergi</a></nav>
+<h1><code>tabTax Rule</code> tablosu</h1>
+<p>Uygun vergi şablonunu seçen kurallar. ERPNext veritabanında, Fatura ve Vergi modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>ACC-TAX-RULE-.YYYY.-.#####</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_type</code></td><td>Vergi türü (<code>Sales</code> Satış, <code>Purchase</code> Alış)</td><td>varchar (140)</td></tr>
+<tr><td><code>use_for_shopping_cart</code></td><td>Alışveriş sepetinde kullan</td><td>tinyint</td></tr>
+<tr><td><code>sales_tax_template</code></td><td>Satış vergi şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_tax_template</code></td><td>Alış vergi şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Müşteri</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier</code></td><td>Tedarikçi</td><td>varchar (140)</td></tr>
+<tr><td><code>item</code></td><td>Stok</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_city</code></td><td>Fatura şehri</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_county</code></td><td>Fatura ilçesi</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_state</code></td><td>Fatura ili (eyalet)</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_zipcode</code></td><td>Fatura posta kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_country</code></td><td>Fatura ülkesi</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_category</code></td><td>Vergi kategorisi</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_group</code></td><td>Müşteri grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_group</code></td><td>Tedarikçi grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>item_group</code></td><td>Stok grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_city</code></td><td>Teslimat şehri</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_county</code></td><td>Teslimat ilçesi</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_state</code></td><td>Teslimat ili (eyalet)</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_zipcode</code></td><td>Teslimat posta kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_country</code></td><td>Teslimat ülkesi</td><td>varchar (140)</td></tr>
+<tr><td><code>from_date</code></td><td>Başlangıç tarihi</td><td>date</td></tr>
+<tr><td><code>to_date</code></td><td>Bitiş tarihi bilgisi</td><td>date</td></tr>
+<tr><td><code>priority</code></td><td>Öncelik</td><td>int</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>sales_tax_template</code></td><td><a href="tabSales_Taxes_and_Charges_Template.html"><code>tabSales Taxes and Charges Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>purchase_tax_template</code></td><td><a href="tabPurchase_Taxes_and_Charges_Template.html"><code>tabPurchase Taxes and Charges Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>billing_country</code></td><td><a href="tabCountry.html"><code>tabCountry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tax_category</code></td><td><a href="tabTax_Category.html"><code>tabTax Category</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer_group</code></td><td><a href="tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier_group</code></td><td><a href="tabSupplier_Group.html"><code>tabSupplier Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item_group</code></td><td><a href="tabItem_Group.html"><code>tabItem Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>shipping_country</code></td><td><a href="tabCountry.html"><code>tabCountry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/02-fatura-vergi.md#tabtax-rule">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabTax_Rule.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

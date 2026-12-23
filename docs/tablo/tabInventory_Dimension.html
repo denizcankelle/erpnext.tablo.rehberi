@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabInventory Dimension tablosu: Stok hareketlerine eklenen boyutlar | ERPNext</title>
+<meta name="description" content="ERPNext tabInventory Dimension tablosu: Stok hareketlerine eklenen boyutlar. 14 alanın Türkçe açıklaması ve tipi: name, reference_document, dimension_name, document_type, istable, condition.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabInventory_Dimension.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabInventory_Dimension.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabInventory_Dimension.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabInventory Dimension", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabInventory_Dimension.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m8">Stok Tanımları</a></nav>
+<h1><code>tabInventory Dimension</code> tablosu</h1>
+<p>Stok hareketlerine eklenen boyutlar. ERPNext veritabanında, Stok Tanımları modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>dimension_name</code> alanından gelir.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>mandatory_depends_on_backend</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_document</code></td><td>Referans belgesi</td><td>varchar (140)</td></tr>
+<tr><td><code>dimension_name</code></td><td>Boyut adı</td><td>varchar (140)</td></tr>
+<tr><td><code>document_type</code></td><td>Uygulanacağı belge</td><td>varchar (140)</td></tr>
+<tr><td><code>istable</code></td><td>Alt tablo mu?</td><td>tinyint</td></tr>
+<tr><td><code>condition</code></td><td>Koşul kuralı</td><td>longtext</td></tr>
+<tr><td><code>apply_to_all_doctypes</code></td><td>Bütün stok belgelerine uygula</td><td>tinyint</td></tr>
+<tr><td><code>target_fieldname</code></td><td>Stok hareketindeki hedef alan</td><td>varchar (140)</td></tr>
+<tr><td><code>source_fieldname</code></td><td>Kaynak alan</td><td>varchar (140)</td></tr>
+<tr><td><code>type_of_transaction</code></td><td>İşlemin yönü (<code>Inward</code> Giriş, <code>Outward</code> Çıkış, <code>Both</code> İkisi)</td><td>varchar (140)</td></tr>
+<tr><td><code>fetch_from_parent</code></td><td>Değerin alındığı alan</td><td>varchar (140)</td></tr>
+<tr><td><code>reqd</code></td><td>Zorunlu</td><td>tinyint</td></tr>
+<tr><td><code>mandatory_depends_on_backend</code></td><td>Zorunluluk koşulu</td><td>text</td></tr>
+<tr><td><code>validate_negative_stock</code></td><td>Eksi stoku denetle</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>reference_document</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>document_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/09-stok-tanim.md#tabinventory-dimension">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabInventory_Dimension.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

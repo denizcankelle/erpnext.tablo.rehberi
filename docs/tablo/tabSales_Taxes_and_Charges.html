@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSales Taxes and Charges tablosu: Satış belgelerindeki vergi ve masraf satırları | ERPNext</title>
+<meta name="description" content="ERPNext tabSales Taxes and Charges tablosu: Satış belgelerindeki vergi ve masraf satırları. 26 alanın Türkçe açıklaması ve tipi: name, parent, parenttype, parentfield, idx, charge_type.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSales_Taxes_and_Charges.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSales_Taxes_and_Charges.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSales_Taxes_and_Charges.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSales Taxes and Charges", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSales_Taxes_and_Charges.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m1">Fatura ve Vergi</a></nav>
+<h1><code>tabSales Taxes and Charges</code> tablosu</h1>
+<p>Satış belgelerindeki vergi ve masraf satırları. ERPNext veritabanında, Fatura ve Vergi modülünde yer alır.</p>
+<p class="not">Satır tablosudur; üst belgeye <code>parent</code> alanıyla bağlanır.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>set_by_item_tax_template</code>, <code>is_tax_withholding_account</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Bağlı olduğu kaydın adı</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Bağlı olduğu belge türü</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Üst belgedeki satır alanının adı</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Satır sırası</td><td>int</td></tr>
+<tr><td><code>charge_type</code></td><td>Tür (<code>Actual</code> Gerçek tutar, <code>On Net Total</code> Net toplam üzerinden, <code>On Previous Row Amount</code> Önceki satırın tutarı üzerinden, <code>On Previous Row Total</code> Önceki satırın toplamı üzerinden, <code>On Item Quantity</code> Stok miktarı üzerinden)</td><td>varchar (140)</td></tr>
+<tr><td><code>row_id</code></td><td>Referans satır no</td><td>varchar (140)</td></tr>
+<tr><td><code>account_head</code></td><td>Hesap (vergi veya masraf satırının hesabı)</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>included_in_print_rate</code></td><td>Vergi birim fiyata dahil mi?</td><td>tinyint</td></tr>
+<tr><td><code>rate</code></td><td>Vergi oranı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>tax_amount</code></td><td>Tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total</code></td><td>Toplam</td><td>decimal (21,9)</td></tr>
+<tr><td><code>tax_amount_after_discount_amount</code></td><td>İndirim sonrası vergi tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_tax_amount</code></td><td>Tutar (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total</code></td><td>Toplam (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_tax_amount_after_discount_amount</code></td><td>İndirim sonrası vergi tutarı (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>project</code></td><td>Proje</td><td>varchar (140)</td></tr>
+<tr><td><code>included_in_paid_amount</code></td><td>Ödenen tutara dahil</td><td>tinyint</td></tr>
+<tr><td><code>dont_recompute_tax</code></td><td>Vergiyi yeniden hesaplama</td><td>tinyint</td></tr>
+<tr><td><code>account_currency</code></td><td>Hesabın para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>net_amount</code></td><td>Net tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_net_amount</code></td><td>Net tutar (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>set_by_item_tax_template</code></td><td>Stok vergi şablonundan geldi</td><td>tinyint</td></tr>
+<tr><td><code>is_tax_withholding_account</code></td><td>Stopaj hesabı mı?</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a></td><td>name ile eşleşir, parenttype = &#x27;POS Invoice&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>name ile eşleşir, parenttype = &#x27;Sales Invoice&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabSales_Taxes_and_Charges_Template.html"><code>tabSales Taxes and Charges Template</code></a></td><td>name ile eşleşir, parenttype = &#x27;Sales Taxes and Charges Template&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabQuotation.html"><code>tabQuotation</code></a></td><td>name ile eşleşir, parenttype = &#x27;Quotation&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabSales_Order.html"><code>tabSales Order</code></a></td><td>name ile eşleşir, parenttype = &#x27;Sales Order&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a></td><td>name ile eşleşir, parenttype = &#x27;Delivery Note&#x27;</td></tr>
+<tr><td><code>account_head</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>account_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabSales_Taxes_and_Charges_Template.html"><code>tabSales Taxes and Charges Template</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/02-fatura-vergi.md#tabsales-taxes-and-charges">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabSales_Taxes_and_Charges.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabDowntime Entry table: Machine downtime records | ERPNext</title>
+<meta name="description" content="ERPNext table tabDowntime Entry: Machine downtime records. Descriptions and types of its 9 fields: name, workstation, from_time, to_time, operator, downtime.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDowntime_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDowntime_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDowntime_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabDowntime Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDowntime_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m11">Manufacturing</a></nav>
+<h1><code>tabDowntime Entry</code> table</h1>
+<p>Machine downtime records. Part of the Manufacturing module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>DT-</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>workstation</code></td><td>Workstation / Machine</td><td>varchar (140)</td></tr>
+<tr><td><code>from_time</code></td><td>From Time</td><td>datetime (6)</td></tr>
+<tr><td><code>to_time</code></td><td>To Time</td><td>datetime (6)</td></tr>
+<tr><td><code>operator</code></td><td>Operator</td><td>varchar (140)</td></tr>
+<tr><td><code>downtime</code></td><td>Downtime</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stop_reason</code></td><td>Stop Reason (<code>Excessive machine set up time</code>, <code>Unplanned machine maintenance</code>, <code>On-machine press checks</code>, <code>Machine operator errors</code>, <code>Machine malfunction</code>, <code>Electricity down</code>, <code>Other</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>remarks</code></td><td>Remarks</td><td>text</td></tr>
+<tr><td><code>naming_series</code></td><td>Naming Series</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>workstation</code></td><td><a href="tabWorkstation.html"><code>tabWorkstation</code></a></td><td>matches name</td></tr>
+<tr><td><code>operator</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/12-uretim.md#tabdowntime-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabDowntime_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

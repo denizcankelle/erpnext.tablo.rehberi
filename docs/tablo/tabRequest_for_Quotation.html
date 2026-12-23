@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabRequest for Quotation tablosu: Tedarikçiden teklif isteği | ERPNext</title>
+<meta name="description" content="ERPNext tabRequest for Quotation tablosu: Tedarikçiden teklif isteği. 29 alanın Türkçe açıklaması ve tipi: name, docstatus, naming_series, company, vendor, transaction_date.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabRequest_for_Quotation.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabRequest_for_Quotation.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabRequest_for_Quotation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabRequest for Quotation", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabRequest_for_Quotation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m7">Satınalma</a></nav>
+<h1><code>tabRequest for Quotation</code> tablosu</h1>
+<p>Tedarikçiden teklif isteği. ERPNext veritabanında, Satınalma modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>PUR-RFQ-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>shipping_address</code>, <code>shipping_address_display</code>, <code>title</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>vendor</code></td><td>Tedarikçi</td><td>varchar (140)</td></tr>
+<tr><td><code>transaction_date</code></td><td>Tarih</td><td>date</td></tr>
+<tr><td><code>email_template</code></td><td>E-posta şablonu</td><td>varchar (140)</td></tr>
+<tr><td><code>message_for_supplier</code></td><td>Tedarikçiye mesaj</td><td>longtext</td></tr>
+<tr><td><code>tc_name</code></td><td>Koşullar</td><td>varchar (140)</td></tr>
+<tr><td><code>terms</code></td><td>Şartlar ve koşullar</td><td>longtext</td></tr>
+<tr><td><code>select_print_heading</code></td><td>Baskı başlığı</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head</code></td><td>Antet</td><td>varchar (140)</td></tr>
+<tr><td><code>opportunity</code></td><td>Satış fırsatı</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Submitted</code> Onaylandı, <code>Cancelled</code> İptal edildi)</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>schedule_date</code></td><td>Gereken tarih</td><td>date</td></tr>
+<tr><td><code>incoterm</code></td><td>Teslim şekli (Incoterm)</td><td>varchar (140)</td></tr>
+<tr><td><code>named_place</code></td><td>Teslim yeri</td><td>varchar (140)</td></tr>
+<tr><td><code>send_attached_files</code></td><td>Ek dosyaları gönder</td><td>tinyint</td></tr>
+<tr><td><code>send_document_print</code></td><td>Belgenin baskısını gönder</td><td>tinyint</td></tr>
+<tr><td><code>billing_address</code></td><td>Şirket fatura adresi</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_address_display</code></td><td>Fatura adresinin ayrıntısı</td><td>longtext</td></tr>
+<tr><td><code>has_unit_price_items</code></td><td>Yalnızca birim fiyatlı satır var</td><td>tinyint</td></tr>
+<tr><td><code>subject</code></td><td>Konu</td><td>varchar (140)</td></tr>
+<tr><td><code>mfs_html</code></td><td>Tedarikçiye mesaj</td><td>longtext</td></tr>
+<tr><td><code>use_html</code></td><td>HTML kullan</td><td>tinyint</td></tr>
+<tr><td><code>shipping_address</code></td><td>Şirket teslimat adresi</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_address_display</code></td><td>Teslimat adresinin ayrıntısı</td><td>longtext</td></tr>
+<tr><td><code>title</code></td><td>Başlık</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>vendor</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>email_template</code></td><td><a href="tabEmail_Template.html"><code>tabEmail Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tc_name</code></td><td><a href="tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>opportunity</code></td><td><a href="tabOpportunity.html"><code>tabOpportunity</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabRequest_for_Quotation.html"><code>tabRequest for Quotation</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>incoterm</code></td><td><a href="tabIncoterm.html"><code>tabIncoterm</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>billing_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>shipping_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabRequest_for_Quotation_Supplier.html"><code>tabRequest for Quotation Supplier</code></a></td><td>parent ile eşleşir, parentfield = &#x27;suppliers&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabRequest_for_Quotation_Item.html"><code>tabRequest for Quotation Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;items&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabRequest_for_Quotation_Item.html"><code>tabRequest for Quotation Item</code></a>, <a href="tabRequest_for_Quotation_Supplier.html"><code>tabRequest for Quotation Supplier</code></a>, <a href="tabSupplier_Quotation_Item.html"><code>tabSupplier Quotation Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/08-satinalma.md#tabrequest-for-quotation">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabRequest_for_Quotation.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

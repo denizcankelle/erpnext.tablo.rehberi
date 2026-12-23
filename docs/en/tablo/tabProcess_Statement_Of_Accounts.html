@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabProcess Statement Of Accounts table: Bulk sending of customer account statements | ERPNext</title>
+<meta name="description" content="ERPNext table tabProcess Statement Of Accounts: Bulk sending of customer account statements. Descriptions and types of its 39 fields: name, frequency, company, from_date, to_date, customer_collection.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProcess_Statement_Of_Accounts.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProcess_Statement_Of_Accounts.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProcess_Statement_Of_Accounts.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabProcess Statement Of Accounts", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProcess_Statement_Of_Accounts.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m1">Invoicing and Taxes</a></nav>
+<h1><code>tabProcess Statement Of Accounts</code> table</h1>
+<p>Bulk sending of customer account statements. Part of the Invoicing and Taxes module in the ERPNext database.</p>
+<p class="not">The user types the <code>name</code> value.</p>
+<p class="not">Fields not in version 15: <code>show_future_payments</code>, <code>print_format</code>, <code>show_opening_entries</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>frequency</code></td><td>Frequency (<code>Daily</code>, <code>Weekly</code>, <code>Biweekly</code>, <code>Monthly</code>, <code>Quarterly</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>from_date</code></td><td>From Date</td><td>date</td></tr>
+<tr><td><code>to_date</code></td><td>To Date</td><td>date</td></tr>
+<tr><td><code>customer_collection</code></td><td>Select Customers By (<code>Customer Group</code>, <code>Territory</code>, <code>Sales Partner</code>, <code>Sales Person</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>collection_name</code></td><td>Recipient; document type is in <code>customer_collection</code></td><td>varchar (140)</td></tr>
+<tr><td><code>account</code></td><td>Account</td><td>varchar (140)</td></tr>
+<tr><td><code>finance_book</code></td><td>Finance Book</td><td>varchar (140)</td></tr>
+<tr><td><code>orientation</code></td><td>Orientation (<code>Landscape</code>, <code>Portrait</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>start_date</code></td><td>Start Date</td><td>date</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>include_ageing</code></td><td>Include Ageing Summary</td><td>tinyint</td></tr>
+<tr><td><code>ageing_based_on</code></td><td>Ageing Based On (<code>Due Date</code>, <code>Posting Date</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>enable_auto_email</code></td><td>Enable Auto Email</td><td>tinyint</td></tr>
+<tr><td><code>primary_mandatory</code></td><td>Send To Primary Contact</td><td>tinyint</td></tr>
+<tr><td><code>filter_duration</code></td><td>Filter Duration (Months)</td><td>int</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>varchar (140)</td></tr>
+<tr><td><code>body</code></td><td>Body</td><td>longtext</td></tr>
+<tr><td><code>letter_head</code></td><td>Letter Head</td><td>varchar (140)</td></tr>
+<tr><td><code>terms_and_conditions</code></td><td>Terms and Conditions</td><td>varchar (140)</td></tr>
+<tr><td><code>include_break</code></td><td>Page Break After Each SoA</td><td>tinyint</td></tr>
+<tr><td><code>show_net_values_in_party_account</code></td><td>Show Net Values in Party Account</td><td>tinyint</td></tr>
+<tr><td><code>sender</code></td><td>Sender</td><td>varchar (140)</td></tr>
+<tr><td><code>report</code></td><td>Report (<code>General Ledger</code>, <code>Accounts Receivable</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Posting Date</td><td>date</td></tr>
+<tr><td><code>payment_terms_template</code></td><td>Payment Terms Template</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_partner</code></td><td>Sales Partner</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_person</code></td><td>Sales Person</td><td>varchar (140)</td></tr>
+<tr><td><code>territory</code></td><td>Territory</td><td>varchar (140)</td></tr>
+<tr><td><code>based_on_payment_terms</code></td><td>Based On Payment Terms</td><td>tinyint</td></tr>
+<tr><td><code>pdf_name</code></td><td>PDF Name</td><td>varchar (140)</td></tr>
+<tr><td><code>ignore_exchange_rate_revaluation_journals</code></td><td>Ignore Exchange Rate Revaluation and Gain / Loss Journals</td><td>tinyint</td></tr>
+<tr><td><code>ignore_cr_dr_notes</code></td><td>Ignore System Generated Credit / Debit Notes</td><td>tinyint</td></tr>
+<tr><td><code>show_remarks</code></td><td>Show Remarks</td><td>tinyint</td></tr>
+<tr><td><code>categorize_by</code></td><td>Categorize By (<code>Categorize by Voucher</code>, <code>Categorize by Voucher (Consolidated)</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>show_future_payments</code></td><td>Show Future Payments</td><td>tinyint</td></tr>
+<tr><td><code>print_format</code></td><td>Print Format</td><td>varchar (140)</td></tr>
+<tr><td><code>show_opening_entries</code></td><td>Show Opening Entries</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>finance_book</code></td><td><a href="tabFinance_Book.html"><code>tabFinance Book</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>matches name</td></tr>
+<tr><td><code>terms_and_conditions</code></td><td><a href="tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>matches name</td></tr>
+<tr><td><code>payment_terms_template</code></td><td><a href="tabPayment_Terms_Template.html"><code>tabPayment Terms Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>sales_partner</code></td><td><a href="tabSales_Partner.html"><code>tabSales Partner</code></a></td><td>matches name</td></tr>
+<tr><td><code>sales_person</code></td><td><a href="tabSales_Person.html"><code>tabSales Person</code></a></td><td>matches name</td></tr>
+<tr><td><code>territory</code></td><td><a href="tabTerritory.html"><code>tabTerritory</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPSOA_Cost_Center.html"><code>tabPSOA Cost Center</code></a></td><td>matches parent, parentfield = &#x27;cost_center&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPSOA_Project.html"><code>tabPSOA Project</code></a></td><td>matches parent, parentfield = &#x27;project&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProcess_Statement_Of_Accounts_CC.html"><code>tabProcess Statement Of Accounts CC</code></a></td><td>matches parent, parentfield = &#x27;cc_to&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabProcess_Statement_Of_Accounts_Customer.html"><code>tabProcess Statement Of Accounts Customer</code></a></td><td>matches parent, parentfield = &#x27;customers&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabProcess_Statement_Of_Accounts_Customer.html"><code>tabProcess Statement Of Accounts Customer</code></a>, <a href="tabProcess_Statement_Of_Accounts_CC.html"><code>tabProcess Statement Of Accounts CC</code></a>, <a href="tabPSOA_Cost_Center.html"><code>tabPSOA Cost Center</code></a>, <a href="tabPSOA_Project.html"><code>tabPSOA Project</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/02-fatura-vergi.md#tabprocess-statement-of-accounts">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabProcess_Statement_Of_Accounts.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

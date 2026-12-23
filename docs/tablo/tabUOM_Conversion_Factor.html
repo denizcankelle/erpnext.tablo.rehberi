@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabUOM Conversion Factor tablosu: Genel birim çevrim katsayıları | ERPNext</title>
+<meta name="description" content="ERPNext tabUOM Conversion Factor tablosu: Genel birim çevrim katsayıları. 5 alanın Türkçe açıklaması ve tipi: name, category, from_uom, to_uom, value.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabUOM_Conversion_Factor.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabUOM_Conversion_Factor.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabUOM_Conversion_Factor.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabUOM Conversion Factor", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabUOM_Conversion_Factor.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m8">Stok Tanımları</a></nav>
+<h1><code>tabUOM Conversion Factor</code> tablosu</h1>
+<p>Genel birim çevrim katsayıları. ERPNext veritabanında, Stok Tanımları modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>MAT-UOM-CNV-.#####</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>category</code></td><td>Kategori</td><td>varchar (140)</td></tr>
+<tr><td><code>from_uom</code></td><td>Başlangıç</td><td>varchar (140)</td></tr>
+<tr><td><code>to_uom</code></td><td>Bitiş</td><td>varchar (140)</td></tr>
+<tr><td><code>value</code></td><td>Değer</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>category</code></td><td><a href="tabUOM_Category.html"><code>tabUOM Category</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>from_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>to_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/09-stok-tanim.md#tabuom-conversion-factor">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabUOM_Conversion_Factor.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

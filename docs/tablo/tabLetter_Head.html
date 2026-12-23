@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabLetter Head tablosu: Antetler | ERPNext</title>
+<meta name="description" content="ERPNext tabLetter Head tablosu: Antetler. 19 alanın Türkçe açıklaması ve tipi: name, letter_head_name, source, disabled, is_default, image.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLetter_Head.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLetter_Head.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabLetter_Head.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabLetter Head", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLetter_Head.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m17">Adres, Kişi ve İletişim</a></nav>
+<h1><code>tabLetter Head</code> tablosu</h1>
+<p>Antetler. ERPNext veritabanında, Adres, Kişi ve İletişim modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>letter_head_name</code> alanından gelir.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>custom_css</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head_name</code></td><td>Antet adı</td><td>varchar (140)</td></tr>
+<tr><td><code>source</code></td><td>Antetin türü (<code>Image</code> Resim, <code>HTML</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Devre dışı</td><td>tinyint</td></tr>
+<tr><td><code>is_default</code></td><td>Varsayılan antet</td><td>tinyint</td></tr>
+<tr><td><code>image</code></td><td>Resim</td><td>text</td></tr>
+<tr><td><code>content</code></td><td>Üst bölüm HTML&#x27;i</td><td>longtext</td></tr>
+<tr><td><code>footer</code></td><td>Alt bölüm HTML&#x27;i</td><td>longtext</td></tr>
+<tr><td><code>align</code></td><td>Hizalama (<code>Left</code> Ayrıldı, <code>Right</code> Sağ, <code>Center</code> Orta)</td><td>varchar (140)</td></tr>
+<tr><td><code>image_height</code></td><td>Resim yüksekliği (piksel)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>image_width</code></td><td>Resim genişliği (piksel)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>footer_image</code></td><td>Resim</td><td>text</td></tr>
+<tr><td><code>footer_image_height</code></td><td>Resim yüksekliği (piksel)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>footer_image_width</code></td><td>Resim genişliği (piksel)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>footer_align</code></td><td>Hizalama (<code>Left</code> Ayrıldı, <code>Right</code> Sağ, <code>Center</code> Orta)</td><td>varchar (140)</td></tr>
+<tr><td><code>footer_source</code></td><td>Alt bölümün türü (<code>Image</code> Resim, <code>HTML</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>header_script</code></td><td>Üst bölüm betiği</td><td>longtext</td></tr>
+<tr><td><code>footer_script</code></td><td>Alt bölüm betiği</td><td>longtext</td></tr>
+<tr><td><code>custom_css</code></td><td>Özel CSS</td><td>longtext</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a>, <a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a>, <a href="tabDunning.html"><code>tabDunning</code></a>, <a href="tabProcess_Statement_Of_Accounts.html"><code>tabProcess Statement Of Accounts</code></a>, <a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a>, <a href="tabPOS_Profile.html"><code>tabPOS Profile</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabProforma_Invoice.html"><code>tabProforma Invoice</code></a>, <a href="tabRequest_for_Quotation.html"><code>tabRequest for Quotation</code></a>, <a href="tabSupplier_Quotation.html"><code>tabSupplier Quotation</code></a>, <a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabMaterial_Request.html"><code>tabMaterial Request</code></a>, <a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabPacking_Slip.html"><code>tabPacking Slip</code></a>, <a href="tabQuality_Inspection.html"><code>tabQuality Inspection</code></a>, <a href="tabSubcontracting_Order.html"><code>tabSubcontracting Order</code></a>, <a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a>, <a href="tabCompany.html"><code>tabCompany</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/18-adres-iletisim.md#tabletter-head">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabLetter_Head.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

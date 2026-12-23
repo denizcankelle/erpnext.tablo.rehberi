@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabCoupon Code table: Coupon codes | ERPNext</title>
+<meta name="description" content="ERPNext table tabCoupon Code: Coupon codes. Descriptions and types of its 13 fields: name, coupon_name, coupon_type, customer, coupon_code, pricing_rule.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCoupon_Code.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCoupon_Code.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCoupon_Code.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabCoupon Code", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCoupon_Code.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m4">Pricing and Discounts</a></nav>
+<h1><code>tabCoupon Code</code> table</h1>
+<p>Coupon codes. Part of the Pricing and Discounts module in the ERPNext database.</p>
+<p class="not"><code>name</code> is taken from the <code>coupon_name</code> field.</p>
+<p class="not">Fields not in version 15: <code>from_external_ecomm_platform</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>coupon_name</code></td><td>Coupon Name</td><td>varchar (140)</td></tr>
+<tr><td><code>coupon_type</code></td><td>Coupon Type (<code>Promotional</code>, <code>Gift Card</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>coupon_code</code></td><td>Coupon Code</td><td>varchar (140)</td></tr>
+<tr><td><code>pricing_rule</code></td><td>Pricing Rule</td><td>varchar (140)</td></tr>
+<tr><td><code>valid_from</code></td><td>Valid From</td><td>date</td></tr>
+<tr><td><code>valid_upto</code></td><td>Valid Up To</td><td>date</td></tr>
+<tr><td><code>maximum_use</code></td><td>Maximum Use</td><td>int</td></tr>
+<tr><td><code>used</code></td><td>Used</td><td>int</td></tr>
+<tr><td><code>description</code></td><td>Coupon Description</td><td>longtext</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>from_external_ecomm_platform</code></td><td>From External Ecomm Platform</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>pricing_rule</code></td><td><a href="tabPricing_Rule.html"><code>tabPricing Rule</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabCoupon_Code.html"><code>tabCoupon Code</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/05-fiyat-iskonto.md#tabcoupon-code">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabCoupon_Code.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

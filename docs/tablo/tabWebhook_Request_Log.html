@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabWebhook Request Log tablosu: Webhook isteklerinin günlüğü | ERPNext</title>
+<meta name="description" content="ERPNext tabWebhook Request Log tablosu: Webhook isteklerinin günlüğü. 10 alanın Türkçe açıklaması ve tipi: name, url, headers, response, data, user.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabWebhook_Request_Log.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabWebhook_Request_Log.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabWebhook_Request_Log.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabWebhook Request Log", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabWebhook_Request_Log.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m18">Sistem, Yetki ve İş Akışı</a></nav>
+<h1><code>tabWebhook Request Log</code> tablosu</h1>
+<p>Webhook isteklerinin günlüğü. ERPNext veritabanında, Sistem, Yetki ve İş Akışı modülünde yer alır.</p>
+<p class="not"><code>name</code> rastgele üretilir, anlam taşımaz.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>reference_doctype</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>url</code></td><td>Web adresi</td><td>text</td></tr>
+<tr><td><code>headers</code></td><td>Üst bilgiler (headers)</td><td>longtext</td></tr>
+<tr><td><code>response</code></td><td>Yanıt</td><td>longtext</td></tr>
+<tr><td><code>data</code></td><td>Veri</td><td>longtext</td></tr>
+<tr><td><code>user</code></td><td>Kullanıcı</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_document</code></td><td>Referans belgesi</td><td>varchar (140)</td></tr>
+<tr><td><code>error</code></td><td>Hata</td><td>text</td></tr>
+<tr><td><code>webhook</code></td><td>Webhook tanımı</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Referans belge türü (DocType)</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/19-sistem.md#tabwebhook-request-log">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabWebhook_Request_Log.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

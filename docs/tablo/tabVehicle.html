@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabVehicle tablosu: Araçlar | ERPNext</title>
+<meta name="description" content="ERPNext tabVehicle tablosu: Araçlar. 22 alanın Türkçe açıklaması ve tipi: name, license_plate, make, model, last_odometer, acquisition_date.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabVehicle.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabVehicle.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabVehicle.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabVehicle", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabVehicle.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
+<h1><code>tabVehicle</code> tablosu</h1>
+<p>Araçlar. ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>license_plate</code> alanından gelir.</p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>company</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>license_plate</code></td><td>Plaka</td><td>varchar (140)</td></tr>
+<tr><td><code>make</code></td><td>Araç markası</td><td>varchar (140)</td></tr>
+<tr><td><code>model</code></td><td>Araç modeli</td><td>varchar (140)</td></tr>
+<tr><td><code>last_odometer</code></td><td>Kilometre sayacı (son)</td><td>int</td></tr>
+<tr><td><code>acquisition_date</code></td><td>Edinme tarihi</td><td>date</td></tr>
+<tr><td><code>location</code></td><td>Yer</td><td>varchar (140)</td></tr>
+<tr><td><code>chassis_no</code></td><td>Şasi numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>vehicle_value</code></td><td>Araç değeri</td><td>decimal (21,9)</td></tr>
+<tr><td><code>employee</code></td><td>Çalışan</td><td>varchar (140)</td></tr>
+<tr><td><code>insurance_company</code></td><td>Sigorta şirketi</td><td>varchar (140)</td></tr>
+<tr><td><code>policy_no</code></td><td>Poliçe numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>start_date</code></td><td>Başlama tarihi</td><td>date</td></tr>
+<tr><td><code>end_date</code></td><td>Bitiş tarihi</td><td>date</td></tr>
+<tr><td><code>fuel_type</code></td><td>Yakıt türü (<code>Petrol</code> Benzin, <code>Diesel</code> Dizel, <code>Natural Gas</code> Doğal gaz, <code>Electric</code> Elektrik)</td><td>varchar (140)</td></tr>
+<tr><td><code>uom</code></td><td>Yakıt birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>carbon_check_date</code></td><td>Son egzoz (karbon) kontrolü</td><td>date</td></tr>
+<tr><td><code>color</code></td><td>Renk</td><td>varchar (140)</td></tr>
+<tr><td><code>wheels</code></td><td>Tekerlek sayısı</td><td>int</td></tr>
+<tr><td><code>doors</code></td><td>Kapı sayısı</td><td>int</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>employee</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabVehicle.html"><code>tabVehicle</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabDelivery_Trip.html"><code>tabDelivery Trip</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tabvehicle">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabVehicle.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

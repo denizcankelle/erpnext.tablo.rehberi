@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabTask table: Tasks | ERPNext</title>
+<meta name="description" content="ERPNext table tabTask: Tasks. Descriptions and types of its 36 fields: name, subject, project, issue, type, is_group.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTask.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTask.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTask.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabTask", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTask.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m14">Projects and Timesheets</a></nav>
+<h1><code>tabTask</code> table</h1>
+<p>Tasks. Part of the Projects and Timesheets module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>TASK-.YYYY.-.#####</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>issue</code></td><td>Issue</td><td>varchar (140)</td></tr>
+<tr><td><code>type</code></td><td>Type</td><td>varchar (140)</td></tr>
+<tr><td><code>is_group</code></td><td>Is Group</td><td>tinyint</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Open</code>, <code>Working</code>, <code>Pending Review</code>, <code>Overdue</code>, <code>Template</code>, <code>Completed</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>priority</code></td><td>Priority (<code>Low</code>, <code>Medium</code>, <code>High</code>, <code>Urgent</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>color</code></td><td>Color</td><td>varchar (140)</td></tr>
+<tr><td><code>parent_task</code></td><td>Parent Task</td><td>varchar (140)</td></tr>
+<tr><td><code>exp_start_date</code></td><td>Expected Start Date</td><td>datetime (6)</td></tr>
+<tr><td><code>expected_time</code></td><td>Expected Time (in hours)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>task_weight</code></td><td>Weight</td><td>decimal (21,9)</td></tr>
+<tr><td><code>exp_end_date</code></td><td>Expected End Date</td><td>datetime (6)</td></tr>
+<tr><td><code>progress</code></td><td>% Progress</td><td>decimal (21,9)</td></tr>
+<tr><td><code>is_milestone</code></td><td>Is Milestone</td><td>tinyint</td></tr>
+<tr><td><code>description</code></td><td>Task Description</td><td>longtext</td></tr>
+<tr><td><code>depends_on_tasks</code></td><td>Depends on Tasks</td><td>longtext</td></tr>
+<tr><td><code>act_start_date</code></td><td>Actual Start Date (via Timesheet)</td><td>date</td></tr>
+<tr><td><code>actual_time</code></td><td>Actual Time in Hours (via Timesheet)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>act_end_date</code></td><td>Actual End Date (via Timesheet)</td><td>date</td></tr>
+<tr><td><code>total_costing_amount</code></td><td>Total Costing Amount (via Timesheet)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_billing_amount</code></td><td>Total Billable Amount (via Timesheet)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>review_date</code></td><td>Review Date</td><td>date</td></tr>
+<tr><td><code>closing_date</code></td><td>Closing Date</td><td>date</td></tr>
+<tr><td><code>department</code></td><td>Department</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>lft</code></td><td>Left value in the tree</td><td>int</td></tr>
+<tr><td><code>rgt</code></td><td>Right value in the tree</td><td>int</td></tr>
+<tr><td><code>old_parent</code></td><td>Previous parent</td><td>varchar (140)</td></tr>
+<tr><td><code>completed_by</code></td><td>Completed By</td><td>varchar (140)</td></tr>
+<tr><td><code>is_template</code></td><td>Is Template</td><td>tinyint</td></tr>
+<tr><td><code>start</code></td><td>Begin On (Days)</td><td>int</td></tr>
+<tr><td><code>duration</code></td><td>Duration (Days)</td><td>int</td></tr>
+<tr><td><code>completed_on</code></td><td>Completed On</td><td>date</td></tr>
+<tr><td><code>template_task</code></td><td>Template Task</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>issue</code></td><td><a href="tabIssue.html"><code>tabIssue</code></a></td><td>matches name</td></tr>
+<tr><td><code>type</code></td><td><a href="tabTask_Type.html"><code>tabTask Type</code></a></td><td>matches name</td></tr>
+<tr><td><code>parent_task</code></td><td><a href="tabTask.html"><code>tabTask</code></a></td><td>matches name</td></tr>
+<tr><td><code>department</code></td><td><a href="tabDepartment.html"><code>tabDepartment</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>completed_by</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTask_Depends_On.html"><code>tabTask Depends On</code></a></td><td>matches parent, parentfield = &#x27;depends_on&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabProject_Template_Task.html"><code>tabProject Template Task</code></a>, <a href="tabTask_Depends_On.html"><code>tabTask Depends On</code></a>, <a href="tabDependent_Task.html"><code>tabDependent Task</code></a>, <a href="tabTimesheet_Detail.html"><code>tabTimesheet Detail</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/15-proje.md#tabtask">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabTask.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

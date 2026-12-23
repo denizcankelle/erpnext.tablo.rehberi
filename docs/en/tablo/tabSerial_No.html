@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSerial No table: Serial numbers | ERPNext</title>
+<meta name="description" content="ERPNext table tabSerial No: Serial numbers. Descriptions and types of its 25 fields: name, serial_no, item_code, item_name, description, item_group.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSerial_No.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSerial_No.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSerial_No.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSerial No", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSerial_No.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m9">Stock Transactions and Warehouse</a></nav>
+<h1><code>tabSerial No</code> table</h1>
+<p>Serial numbers. Part of the Stock Transactions and Warehouse module in the ERPNext database.</p>
+<p class="not"><code>name</code> is taken from the <code>serial_no</code> field.</p>
+<p class="not">Fields not in version 15: <code>reference_doctype</code>, <code>reference_name</code>, <code>posting_date</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>serial_no</code></td><td>Serial No</td><td>varchar (140)</td></tr>
+<tr><td><code>item_code</code></td><td>Item Code</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Item Name</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Description</td><td>text</td></tr>
+<tr><td><code>item_group</code></td><td>Item Group</td><td>varchar (140)</td></tr>
+<tr><td><code>brand</code></td><td>Brand</td><td>varchar (140)</td></tr>
+<tr><td><code>asset</code></td><td>Asset</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_status</code></td><td>Asset Status (<code>Issue</code>, <code>Receipt</code>, <code>Transfer</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>location</code></td><td>Location</td><td>varchar (140)</td></tr>
+<tr><td><code>employee</code></td><td>Employee</td><td>varchar (140)</td></tr>
+<tr><td><code>maintenance_status</code></td><td>Maintenance Status (<code>Under Warranty</code>, <code>Out of Warranty</code>, <code>Under AMC</code>, <code>Out of AMC</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>warranty_period</code></td><td>Warranty Period (Days)</td><td>int</td></tr>
+<tr><td><code>warranty_expiry_date</code></td><td>Warranty Expiry Date</td><td>date</td></tr>
+<tr><td><code>amc_expiry_date</code></td><td>AMC Expiry Date</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>work_order</code></td><td>Work Order</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>batch_no</code></td><td>Batch No</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_rate</code></td><td>Incoming Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Active</code>, <code>Inactive</code>, <code>Consumed</code>, <code>Delivered</code>, <code>Expired</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Source Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Source Document Name; document type is in <code>reference_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Posting Date</td><td>date</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>item_group</code></td><td><a href="tabItem_Group.html"><code>tabItem Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>brand</code></td><td><a href="tabBrand.html"><code>tabBrand</code></a></td><td>matches name</td></tr>
+<tr><td><code>asset</code></td><td><a href="tabAsset.html"><code>tabAsset</code></a></td><td>matches name</td></tr>
+<tr><td><code>location</code></td><td><a href="tabLocation.html"><code>tabLocation</code></a></td><td>matches name</td></tr>
+<tr><td><code>employee</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>work_order</code></td><td><a href="tabWork_Order.html"><code>tabWork Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>batch_no</code></td><td><a href="tabBatch.html"><code>tabBatch</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSerial_and_Batch_Entry.html"><code>tabSerial and Batch Entry</code></a>, <a href="tabQuality_Inspection.html"><code>tabQuality Inspection</code></a>, <a href="tabWarranty_Claim.html"><code>tabWarranty Claim</code></a>, <a href="tabMaintenance_Visit_Purpose.html"><code>tabMaintenance Visit Purpose</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/10-stok-hareket.md#tabserial-no">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabSerial_No.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

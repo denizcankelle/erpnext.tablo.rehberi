@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabLanded Cost Voucher tablosu: Ek alış maliyeti (navlun, gümrük) dağıtım fişi | ERPNext</title>
+<meta name="description" content="ERPNext tabLanded Cost Voucher tablosu: Ek alış maliyeti (navlun, gümrük) dağıtım fişi. 9 alanın Türkçe açıklaması ve tipi: name, docstatus, naming_series, company, total_taxes_and_charges, distribute_charges_based_on.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLanded_Cost_Voucher.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLanded_Cost_Voucher.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabLanded_Cost_Voucher.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabLanded Cost Voucher", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLanded_Cost_Voucher.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
+<h1><code>tabLanded Cost Voucher</code> tablosu</h1>
+<p>Ek alış maliyeti (navlun, gümrük) dağıtım fişi. ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>MAT-LCV-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>total_vendor_invoices_cost</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>total_taxes_and_charges</code></td><td>Toplam ek alış maliyeti (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>distribute_charges_based_on</code></td><td>Masrafların dağıtım esası (<code>Qty</code> Miktar, <code>Amount</code> Tutar, <code>Distribute Manually</code> Elle dağıt)</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Kayıt tarihi</td><td>date</td></tr>
+<tr><td><code>total_vendor_invoices_cost</code></td><td>Tedarikçi faturalarının toplam maliyeti (şirket para birimi)</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabLanded_Cost_Voucher.html"><code>tabLanded Cost Voucher</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabLanded_Cost_Purchase_Receipt.html"><code>tabLanded Cost Purchase Receipt</code></a></td><td>parent ile eşleşir, parentfield = &#x27;purchase_receipts&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabLanded_Cost_Item.html"><code>tabLanded Cost Item</code></a></td><td>parent ile eşleşir, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a></td><td>parent ile eşleşir, parentfield = &#x27;taxes&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabLanded_Cost_Vendor_Invoice.html"><code>tabLanded Cost Vendor Invoice</code></a></td><td>parent ile eşleşir, parentfield = &#x27;vendor_invoices&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabLanded_Cost_Item.html"><code>tabLanded Cost Item</code></a>, <a href="tabLanded_Cost_Purchase_Receipt.html"><code>tabLanded Cost Purchase Receipt</code></a>, <a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a>, <a href="tabLanded_Cost_Vendor_Invoice.html"><code>tabLanded Cost Vendor Invoice</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tablanded-cost-voucher">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabLanded_Cost_Voucher.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

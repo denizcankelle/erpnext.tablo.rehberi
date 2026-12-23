@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabMaterial Request table: Material request (purchase, transfer, manufacture) | ERPNext</title>
+<meta name="description" content="ERPNext table tabMaterial Request: Material request (purchase, transfer, manufacture). Descriptions and types of its 25 fields: name, docstatus, naming_series, title, material_request_type, customer.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabMaterial_Request.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabMaterial_Request.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabMaterial_Request.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabMaterial Request", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabMaterial_Request.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m9">Stock Transactions and Warehouse</a></nav>
+<h1><code>tabMaterial Request</code> table</h1>
+<p>Material request (purchase, transfer, manufacture). Part of the Stock Transactions and Warehouse module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>MAT-MR-.YYYY.-</code></p>
+<p class="not">Fields not in version 15: <code>auto_created_via_reorder</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>title</code></td><td>Title</td><td>varchar (140)</td></tr>
+<tr><td><code>material_request_type</code></td><td>Purpose (<code>Purchase</code>, <code>Material Transfer</code>, <code>Material Issue</code>, <code>Manufacture</code>, <code>Subcontracting</code>, <code>Customer Provided</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>schedule_date</code></td><td>Required By</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>scan_barcode</code></td><td>Scan Barcode</td><td>varchar (140)</td></tr>
+<tr><td><code>transaction_date</code></td><td>Transaction Date</td><td>date</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Draft</code>, <code>Submitted</code>, <code>Stopped</code>, <code>Cancelled</code>, <code>Pending</code>, <code>Partially Ordered</code>, <code>Partially Received</code>, <code>Ordered</code>, <code>Issued</code>, <code>Transferred</code>, <code>Received</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>per_ordered</code></td><td>% Ordered</td><td>decimal (21,9)</td></tr>
+<tr><td><code>per_received</code></td><td>% Received</td><td>decimal (21,9)</td></tr>
+<tr><td><code>letter_head</code></td><td>Letter Head</td><td>varchar (140)</td></tr>
+<tr><td><code>select_print_heading</code></td><td>Print Heading</td><td>varchar (140)</td></tr>
+<tr><td><code>tc_name</code></td><td>Terms</td><td>varchar (140)</td></tr>
+<tr><td><code>terms</code></td><td>Terms and Conditions Content</td><td>longtext</td></tr>
+<tr><td><code>job_card</code></td><td>Job Card</td><td>varchar (140)</td></tr>
+<tr><td><code>set_warehouse</code></td><td>Set Target Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>set_from_warehouse</code></td><td>Set Source Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>transfer_status</code></td><td>Transfer Status (<code>Not Started</code>, <code>In Transit</code>, <code>Completed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>work_order</code></td><td>Work Order</td><td>varchar (140)</td></tr>
+<tr><td><code>buying_price_list</code></td><td>Price List</td><td>varchar (140)</td></tr>
+<tr><td><code>auto_created_via_reorder</code></td><td>Auto Created (Reorder)</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabMaterial_Request.html"><code>tabMaterial Request</code></a></td><td>matches name</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>matches name</td></tr>
+<tr><td><code>tc_name</code></td><td><a href="tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>matches name</td></tr>
+<tr><td><code>job_card</code></td><td><a href="tabJob_Card.html"><code>tabJob Card</code></a></td><td>matches name</td></tr>
+<tr><td><code>set_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>set_from_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>work_order</code></td><td><a href="tabWork_Order.html"><code>tabWork Order</code></a></td><td>matches name</td></tr>
+<tr><td><code>buying_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a></td><td>matches parent, parentfield = &#x27;items&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabSales_Order_Item.html"><code>tabSales Order Item</code></a>, <a href="tabRequest_for_Quotation_Item.html"><code>tabRequest for Quotation Item</code></a>, <a href="tabSupplier_Quotation_Item.html"><code>tabSupplier Quotation Item</code></a>, <a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabDelivery_Note_Item.html"><code>tabDelivery Note Item</code></a>, <a href="tabPick_List.html"><code>tabPick List</code></a>, <a href="tabPick_List_Item.html"><code>tabPick List Item</code></a>, <a href="tabWork_Order.html"><code>tabWork Order</code></a>, <a href="tabProduction_Plan_Item.html"><code>tabProduction Plan Item</code></a>, <a href="tabProduction_Plan_Material_Request.html"><code>tabProduction Plan Material Request</code></a>, <a href="tabSubcontracting_Order_Item.html"><code>tabSubcontracting Order Item</code></a>, <a href="tabSubcontracting_Order_Service_Item.html"><code>tabSubcontracting Order Service Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/10-stok-hareket.md#tabmaterial-request">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabMaterial_Request.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

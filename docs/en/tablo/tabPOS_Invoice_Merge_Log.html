@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPOS Invoice Merge Log table: Merging of POS invoices into a sales invoice | ERPNext</title>
+<meta name="description" content="ERPNext table tabPOS Invoice Merge Log: Merging of POS invoices into a sales invoice. Descriptions and types of its 12 fields: name, docstatus, posting_date, customer, amended_from, consolidated_invoice.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Invoice_Merge_Log.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPOS_Invoice_Merge_Log.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Invoice_Merge_Log.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPOS Invoice Merge Log", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Invoice_Merge_Log.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m3">Point of Sale</a></nav>
+<h1><code>tabPOS Invoice Merge Log</code> table</h1>
+<p>Merging of POS invoices into a sales invoice. Part of the Point of Sale module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>posting_date</code></td><td>Posting Date</td><td>date</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>consolidated_invoice</code></td><td>Consolidated Sales Invoice</td><td>varchar (140)</td></tr>
+<tr><td><code>consolidated_credit_note</code></td><td>Consolidated Credit Note</td><td>varchar (140)</td></tr>
+<tr><td><code>pos_closing_entry</code></td><td>POS Closing Entry</td><td>varchar (140)</td></tr>
+<tr><td><code>merge_invoices_based_on</code></td><td>Merge Invoices Based On (<code>Customer</code>, <code>Customer Group</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_group</code></td><td>Customer Group</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_time</code></td><td>Posting Time</td><td>time (6)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPOS_Invoice_Merge_Log.html"><code>tabPOS Invoice Merge Log</code></a></td><td>matches name</td></tr>
+<tr><td><code>consolidated_invoice</code></td><td><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>matches name</td></tr>
+<tr><td><code>consolidated_credit_note</code></td><td><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>matches name</td></tr>
+<tr><td><code>pos_closing_entry</code></td><td><a href="tabPOS_Closing_Entry.html"><code>tabPOS Closing Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer_group</code></td><td><a href="tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Invoice_Reference.html"><code>tabPOS Invoice Reference</code></a></td><td>matches parent, parentfield = &#x27;pos_invoices&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabPOS_Invoice_Reference.html"><code>tabPOS Invoice Reference</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/04-perakende.md#tabpos-invoice-merge-log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabPOS_Invoice_Merge_Log.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

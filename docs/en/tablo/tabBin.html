@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBin table: Current quantities by item and warehouse | ERPNext</title>
+<meta name="description" content="ERPNext table tabBin: Current quantities by item and warehouse. Descriptions and types of its 17 fields: name, warehouse, item_code, reserved_qty, actual_qty, ordered_qty.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBin.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBin.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBin.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBin", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBin.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m9">Stock Transactions and Warehouse</a></nav>
+<h1><code>tabBin</code> table</h1>
+<p>Current quantities by item and warehouse. Part of the Stock Transactions and Warehouse module in the ERPNext database.</p>
+<p class="not"><code>name</code> is random and has no meaning.</p>
+<p class="not">Fields not in version 15: <code>company</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>warehouse</code></td><td>Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>item_code</code></td><td>Item Code</td><td>varchar (140)</td></tr>
+<tr><td><code>reserved_qty</code></td><td>Reserved Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>actual_qty</code></td><td>Current quantity in the warehouse</td><td>decimal (21,9)</td></tr>
+<tr><td><code>ordered_qty</code></td><td>Ordered Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>indented_qty</code></td><td>Requested Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>planned_qty</code></td><td>Planned Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>projected_qty</code></td><td>Projected Qty</td><td>decimal (21,9)</td></tr>
+<tr><td><code>reserved_qty_for_production</code></td><td>Reserved Qty for Production</td><td>decimal (21,9)</td></tr>
+<tr><td><code>reserved_qty_for_sub_contract</code></td><td>Reserved Qty for Subcontract</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_uom</code></td><td>UOM</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>valuation_rate</code></td><td>Valuation Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_value</code></td><td>Stock Value</td><td>decimal (21,9)</td></tr>
+<tr><td><code>reserved_qty_for_production_plan</code></td><td>Reserved Qty for Production Plan</td><td>decimal (21,9)</td></tr>
+<tr><td><code>reserved_stock</code></td><td>Reserved Stock</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name</td></tr>
+<tr><td><code>stock_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/10-stok-hareket.md#tabbin">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabBin.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabItem Customer Detail table: Item codes used by customers | ERPNext</title>
+<meta name="description" content="ERPNext table tabItem Customer Detail: Item codes used by customers. Descriptions and types of its 8 fields: name, parent, parenttype, parentfield, idx, customer_name.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabItem_Customer_Detail.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabItem_Customer_Detail.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabItem_Customer_Detail.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabItem Customer Detail", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabItem_Customer_Detail.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m8">Item Master</a></nav>
+<h1><code>tabItem Customer Detail</code> table</h1>
+<p>Item codes used by customers. Part of the Item Master module in the ERPNext database.</p>
+<p class="not">Child table; it is linked to its parent document by the <code>parent</code> field.</p>
+<p class="not"><code>name</code> is random and has no meaning.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Name of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Document type of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Name of the child table field on the parent</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>customer_name</code></td><td>Customer Name</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_group</code></td><td>Customer Group</td><td>varchar (140)</td></tr>
+<tr><td><code>ref_code</code></td><td>Ref Code</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>matches name, parenttype = &#x27;Item&#x27;</td></tr>
+<tr><td><code>customer_name</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer_group</code></td><td><a href="tabCustomer_Group.html"><code>tabCustomer Group</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabItem.html"><code>tabItem</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/09-stok-tanim.md#tabitem-customer-detail">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabItem_Customer_Detail.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

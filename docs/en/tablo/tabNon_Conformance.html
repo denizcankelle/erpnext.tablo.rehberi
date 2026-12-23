@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabNon Conformance table: Non-conformance records | ERPNext</title>
+<meta name="description" content="ERPNext table tabNon Conformance: Non-conformance records. Descriptions and types of its 9 fields: name, subject, procedure, status, details, process_owner.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabNon_Conformance.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabNon_Conformance.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabNon_Conformance.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabNon Conformance", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabNon_Conformance.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m10">Quality</a></nav>
+<h1><code>tabNon Conformance</code> table</h1>
+<p>Non-conformance records. Part of the Quality module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>varchar (140)</td></tr>
+<tr><td><code>procedure</code></td><td>Procedure</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Open</code>, <code>Resolved</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>details</code></td><td>Details</td><td>longtext</td></tr>
+<tr><td><code>process_owner</code></td><td>Process Owner</td><td>varchar (140)</td></tr>
+<tr><td><code>full_name</code></td><td>Full Name</td><td>varchar (140)</td></tr>
+<tr><td><code>corrective_action</code></td><td>Corrective Action</td><td>longtext</td></tr>
+<tr><td><code>preventive_action</code></td><td>Preventive Action</td><td>longtext</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>procedure</code></td><td><a href="tabQuality_Procedure.html"><code>tabQuality Procedure</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/11-kalite.md#tabnon-conformance">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabNon_Conformance.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabProcess Payment Reconciliation table: Background reconciliation of payments with invoices | ERPNext</title>
+<meta name="description" content="ERPNext table tabProcess Payment Reconciliation: Background reconciliation of payments with invoices. Descriptions and types of its 16 fields: name, docstatus, status, company, party_type, party.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProcess_Payment_Reconciliation.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabProcess_Payment_Reconciliation.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProcess_Payment_Reconciliation.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabProcess Payment Reconciliation", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabProcess_Payment_Reconciliation.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m2">Payments and Banking</a></nav>
+<h1><code>tabProcess Payment Reconciliation</code> table</h1>
+<p>Background reconciliation of payments with invoices. Part of the Payments and Banking module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Queued</code>, <code>Running</code>, <code>Paused</code>, <code>Completed</code>, <code>Partially Reconciled</code>, <code>Failed</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>party_type</code></td><td>Party Type</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Party; document type is in <code>party_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>receivable_payable_account</code></td><td>Receivable/Payable Account</td><td>varchar (140)</td></tr>
+<tr><td><code>from_invoice_date</code></td><td>From Invoice Date</td><td>date</td></tr>
+<tr><td><code>to_invoice_date</code></td><td>To Invoice Date</td><td>date</td></tr>
+<tr><td><code>from_payment_date</code></td><td>From Payment Date</td><td>date</td></tr>
+<tr><td><code>to_payment_date</code></td><td>To Payment Date</td><td>date</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>bank_cash_account</code></td><td>Bank/Cash Account</td><td>varchar (140)</td></tr>
+<tr><td><code>error_log</code></td><td>Error Log</td><td>longtext</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>default_advance_account</code></td><td>Default Advance Account</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>receivable_payable_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>bank_cash_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabProcess_Payment_Reconciliation.html"><code>tabProcess Payment Reconciliation</code></a></td><td>matches name</td></tr>
+<tr><td><code>default_advance_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabProcess_Payment_Reconciliation_Log.html"><code>tabProcess Payment Reconciliation Log</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/03-odeme-banka.md#tabprocess-payment-reconciliation">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabProcess_Payment_Reconciliation.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

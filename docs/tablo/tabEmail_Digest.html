@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabEmail Digest tablosu: Özet e-postası ayarları | ERPNext</title>
+<meta name="description" content="ERPNext tabEmail Digest tablosu: Özet e-postası ayarları. 30 alanın Türkçe açıklaması ve tipi: name, enabled, company, frequency, next_send, income.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabEmail_Digest.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabEmail_Digest.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEmail_Digest.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabEmail Digest", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabEmail_Digest.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m16">Şirket ve Çalışanlar</a></nav>
+<h1><code>tabEmail Digest</code> tablosu</h1>
+<p>Özet e-postası ayarları. ERPNext veritabanında, Şirket ve Çalışanlar modülünde yer alır.</p>
+<p class="not"><code>name</code> değerini kullanıcı yazar.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>enabled</code></td><td>Etkin</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>İlgili şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>frequency</code></td><td>Gönderim sıklığı (<code>Daily</code> Günlük, <code>Weekly</code> Haftalık, <code>Monthly</code> Aylık)</td><td>varchar (140)</td></tr>
+<tr><td><code>next_send</code></td><td>Sonraki e-postanın gönderileceği tarih</td><td>varchar (140)</td></tr>
+<tr><td><code>income</code></td><td>Yeni gelirler</td><td>tinyint</td></tr>
+<tr><td><code>expenses_booked</code></td><td>Yeni giderler</td><td>tinyint</td></tr>
+<tr><td><code>income_year_to_date</code></td><td>Yıllık gelir</td><td>tinyint</td></tr>
+<tr><td><code>expense_year_to_date</code></td><td>Yıllık gider</td><td>tinyint</td></tr>
+<tr><td><code>bank_balance</code></td><td>Banka bakiyesi</td><td>tinyint</td></tr>
+<tr><td><code>credit_balance</code></td><td>Banka alacak bakiyesi</td><td>tinyint</td></tr>
+<tr><td><code>invoiced_amount</code></td><td>Alacaklar</td><td>tinyint</td></tr>
+<tr><td><code>payables</code></td><td>Borçlar</td><td>tinyint</td></tr>
+<tr><td><code>sales_orders_to_bill</code></td><td>Faturalanacak satış siparişleri</td><td>tinyint</td></tr>
+<tr><td><code>purchase_orders_to_bill</code></td><td>Faturalanacak satınalma siparişleri</td><td>tinyint</td></tr>
+<tr><td><code>sales_order</code></td><td>Yeni satış siparişleri</td><td>tinyint</td></tr>
+<tr><td><code>purchase_order</code></td><td>Yeni satınalma siparişleri</td><td>tinyint</td></tr>
+<tr><td><code>sales_orders_to_deliver</code></td><td>Teslim edilecek satış siparişleri</td><td>tinyint</td></tr>
+<tr><td><code>purchase_orders_to_receive</code></td><td>Teslim alınacak satınalma siparişleri</td><td>tinyint</td></tr>
+<tr><td><code>sales_invoice</code></td><td>Yeni satış faturaları</td><td>tinyint</td></tr>
+<tr><td><code>purchase_invoice</code></td><td>Yeni alış faturaları</td><td>tinyint</td></tr>
+<tr><td><code>new_quotations</code></td><td>Yeni teklifler</td><td>tinyint</td></tr>
+<tr><td><code>pending_quotations</code></td><td>Açık teklifler</td><td>tinyint</td></tr>
+<tr><td><code>issue</code></td><td>Açık destek kayıtları</td><td>tinyint</td></tr>
+<tr><td><code>project</code></td><td>Açık projeler</td><td>tinyint</td></tr>
+<tr><td><code>purchase_orders_items_overdue</code></td><td>Geciken satınalma siparişi satırları</td><td>tinyint</td></tr>
+<tr><td><code>calendar_events</code></td><td>Yaklaşan takvim etkinlikleri</td><td>tinyint</td></tr>
+<tr><td><code>todo_list</code></td><td>Açık yapılacaklar</td><td>tinyint</td></tr>
+<tr><td><code>notifications</code></td><td>Açık bildirimler</td><td>tinyint</td></tr>
+<tr><td><code>add_quote</code></td><td>Özlü söz ekle</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabEmail_Digest_Recipient.html"><code>tabEmail Digest Recipient</code></a></td><td>parent ile eşleşir, parentfield = &#x27;recipients&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabEmail_Digest_Recipient.html"><code>tabEmail Digest Recipient</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/17-sirket-personel.md#tabemail-digest">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabEmail_Digest.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

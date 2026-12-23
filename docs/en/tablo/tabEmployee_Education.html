@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabEmployee Education table: Education of an employee | ERPNext</title>
+<meta name="description" content="ERPNext table tabEmployee Education: Education of an employee. Descriptions and types of its 11 fields: name, parent, parenttype, parentfield, idx, school_univ.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEmployee_Education.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabEmployee_Education.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEmployee_Education.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabEmployee Education", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabEmployee_Education.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m16">Company and Employees</a></nav>
+<h1><code>tabEmployee Education</code> table</h1>
+<p>Education of an employee. Part of the Company and Employees module in the ERPNext database.</p>
+<p class="not">Child table; it is linked to its parent document by the <code>parent</code> field.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Name of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Document type of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Name of the child table field on the parent</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>school_univ</code></td><td>School/University</td><td>text</td></tr>
+<tr><td><code>qualification</code></td><td>Qualification</td><td>varchar (140)</td></tr>
+<tr><td><code>level</code></td><td>Level (<code>Graduate</code>, <code>Post Graduate</code>, <code>Under Graduate</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>year_of_passing</code></td><td>Year of Passing</td><td>int</td></tr>
+<tr><td><code>class_per</code></td><td>Class / Percentage</td><td>varchar (140)</td></tr>
+<tr><td><code>maj_opt_subj</code></td><td>Major/Optional Subjects</td><td>text</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>matches name, parenttype = &#x27;Employee&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabEmployee.html"><code>tabEmployee</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/17-sirket-personel.md#tabemployee-education">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabEmployee_Education.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

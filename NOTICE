@@ -1,0 +1,15 @@
+ERPNext Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma ERPNext'in resmî dokümanı değildir. Frappe Technologies Pvt. Ltd. ile bir
+bağlantısı yoktur ve bu şirket tarafından onaylanmamıştır.
+
+Tablo adları, sütun adları, ekran etiketleri, tipler, kod değerleri ve ilişkiler aşağıdaki
+açık kaynaklı projelerin belge türü tanımlarından okundu. Türkçe açıklamalar ve sorgular bu
+rehber için yazıldı; kaynaktan kod, yardım metni veya çeviri alınmadı:
+
+- frappe/erpnext, version-16 (d22758970c61) ve version-15 (cd8b39d3787f) dalları, GNU GPL v3
+- frappe/frappe, version-16 (1e59ebb81219) ve version-15 (bbf0eab21ae9) dalları, MIT License,
+  Copyright (c) 2016-present Frappe Technologies Pvt. Ltd.
+
+ERPNext ve Frappe, Frappe Technologies Pvt. Ltd. şirketinin; MariaDB, MariaDB şirketinin markasıdır.

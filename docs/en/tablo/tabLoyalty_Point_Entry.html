@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabLoyalty Point Entry table: Loyalty point movements of customers | ERPNext</title>
+<meta name="description" content="ERPNext table tabLoyalty Point Entry: Loyalty point movements of customers. Descriptions and types of its 13 fields: name, loyalty_program, loyalty_program_tier, customer, redeem_against, loyalty_points.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabLoyalty_Point_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabLoyalty_Point_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabLoyalty_Point_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabLoyalty Point Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabLoyalty_Point_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m3">Point of Sale</a></nav>
+<h1><code>tabLoyalty Point Entry</code> table</h1>
+<p>Loyalty point movements of customers. Part of the Point of Sale module in the ERPNext database.</p>
+<p class="not">Fields not in version 15: <code>discretionary_reason</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>loyalty_program</code></td><td>Loyalty Program</td><td>varchar (140)</td></tr>
+<tr><td><code>loyalty_program_tier</code></td><td>Loyalty Program Tier</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>redeem_against</code></td><td>Redeem Against</td><td>varchar (140)</td></tr>
+<tr><td><code>loyalty_points</code></td><td>Loyalty Points</td><td>int</td></tr>
+<tr><td><code>purchase_amount</code></td><td>Purchase Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>expiry_date</code></td><td>Expiry Date</td><td>date</td></tr>
+<tr><td><code>posting_date</code></td><td>Posting Date</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>invoice_type</code></td><td>Invoice Type</td><td>varchar (140)</td></tr>
+<tr><td><code>invoice</code></td><td>Invoice; document type is in <code>invoice_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>discretionary_reason</code></td><td>Discretionary Reason</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>loyalty_program</code></td><td><a href="tabLoyalty_Program.html"><code>tabLoyalty Program</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>redeem_against</code></td><td><a href="tabLoyalty_Point_Entry.html"><code>tabLoyalty Point Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>invoice_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/04-perakende.md#tabloyalty-point-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabLoyalty_Point_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

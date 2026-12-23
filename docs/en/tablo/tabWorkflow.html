@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabWorkflow table: Workflow definitions | ERPNext</title>
+<meta name="description" content="ERPNext table tabWorkflow: Workflow definitions. Descriptions and types of its 9 fields: name, workflow_name, document_type, is_active, override_status, send_email_alert.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabWorkflow.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabWorkflow.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabWorkflow.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabWorkflow", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabWorkflow.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m18">System, Permissions and Workflow</a></nav>
+<h1><code>tabWorkflow</code> table</h1>
+<p>Workflow definitions. Part of the System, Permissions and Workflow module in the ERPNext database.</p>
+<p class="not"><code>name</code> is taken from the <code>workflow_name</code> field.</p>
+<p class="not">Fields not in version 15: <code>enable_action_confirmation</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>workflow_name</code></td><td>Workflow Name</td><td>varchar (140)</td></tr>
+<tr><td><code>document_type</code></td><td>Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>is_active</code></td><td>Is Active</td><td>tinyint</td></tr>
+<tr><td><code>override_status</code></td><td>Don&#x27;t Override Status</td><td>tinyint</td></tr>
+<tr><td><code>send_email_alert</code></td><td>Send Email Alert</td><td>tinyint</td></tr>
+<tr><td><code>enable_action_confirmation</code></td><td>Enable Action Confirmation</td><td>tinyint</td></tr>
+<tr><td><code>workflow_state_field</code></td><td>Workflow State Field</td><td>varchar (140)</td></tr>
+<tr><td><code>workflow_data</code></td><td>Workflow Data</td><td>longtext</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>document_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabWorkflow_Document_State.html"><code>tabWorkflow Document State</code></a></td><td>matches parent, parentfield = &#x27;states&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabWorkflow_Transition.html"><code>tabWorkflow Transition</code></a></td><td>matches parent, parentfield = &#x27;transitions&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabWorkflow_Document_State.html"><code>tabWorkflow Document State</code></a>, <a href="tabWorkflow_Transition.html"><code>tabWorkflow Transition</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/19-sistem.md#tabworkflow">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabWorkflow.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

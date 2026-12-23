@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabCurrency tablosu: Para birimleri | ERPNext</title>
+<meta name="description" content="ERPNext tabCurrency tablosu: Para birimleri. 9 alanın Türkçe açıklaması ve tipi: name, currency_name, enabled, fraction, fraction_units, smallest_currency_fraction_value.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCurrency.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCurrency.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabCurrency.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabCurrency", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabCurrency.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m2">Ödeme ve Banka</a></nav>
+<h1><code>tabCurrency</code> tablosu</h1>
+<p>Para birimleri. ERPNext veritabanında, Ödeme ve Banka modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>currency_name</code> alanından gelir.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>currency_name</code></td><td>Para birimi adı</td><td>varchar (140)</td></tr>
+<tr><td><code>enabled</code></td><td>Etkin</td><td>tinyint</td></tr>
+<tr><td><code>fraction</code></td><td>Kesirli birim</td><td>varchar (140)</td></tr>
+<tr><td><code>fraction_units</code></td><td>Ana birimdeki kesir sayısı</td><td>int</td></tr>
+<tr><td><code>smallest_currency_fraction_value</code></td><td>En küçük para birimi değeri</td><td>decimal (21,9)</td></tr>
+<tr><td><code>symbol</code></td><td>Simge</td><td>varchar (140)</td></tr>
+<tr><td><code>number_format</code></td><td>Sayı biçimi</td><td>varchar (140)</td></tr>
+<tr><td><code>symbol_on_right</code></td><td>Para simgesini sağda göster</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabAccount.html"><code>tabAccount</code></a>, <a href="tabGL_Entry.html"><code>tabGL Entry</code></a>, <a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a>, <a href="tabJournal_Entry_Account.html"><code>tabJournal Entry Account</code></a>, <a href="tabPayment_Ledger_Entry.html"><code>tabPayment Ledger Entry</code></a>, <a href="tabAdvance_Payment_Ledger_Entry.html"><code>tabAdvance Payment Ledger Entry</code></a>, <a href="tabAccount_Closing_Balance.html"><code>tabAccount Closing Balance</code></a>, <a href="tabExchange_Rate_Revaluation_Account.html"><code>tabExchange Rate Revaluation Account</code></a>, <a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a>, <a href="tabSales_Taxes_and_Charges.html"><code>tabSales Taxes and Charges</code></a>, <a href="tabPurchase_Taxes_and_Charges.html"><code>tabPurchase Taxes and Charges</code></a>, <a href="tabAdvance_Taxes_and_Charges.html"><code>tabAdvance Taxes and Charges</code></a>, <a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a>, <a href="tabOpening_Invoice_Creation_Tool_Item.html"><code>tabOpening Invoice Creation Tool Item</code></a>, <a href="tabDunning.html"><code>tabDunning</code></a>, <a href="tabProcess_Statement_Of_Accounts.html"><code>tabProcess Statement Of Accounts</code></a>, <a href="tabSubscription_Plan.html"><code>tabSubscription Plan</code></a>, <a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a>, <a href="tabPayment_Request.html"><code>tabPayment Request</code></a>, <a href="tabPayment_Reference.html"><code>tabPayment Reference</code></a>, <a href="tabUnreconcile_Payment_Entries.html"><code>tabUnreconcile Payment Entries</code></a>, <a href="tabProcess_Payment_Reconciliation_Log_Allocations.html"><code>tabProcess Payment Reconciliation Log Allocations</code></a>, <a href="tabBank_Transaction.html"><code>tabBank Transaction</code></a>, <a href="tabBank_Statement_Import_Log.html"><code>tabBank Statement Import Log</code></a>, <a href="tabCurrency_Exchange.html"><code>tabCurrency Exchange</code></a>, <a href="tabPegged_Currency_Details.html"><code>tabPegged Currency Details</code></a>, <a href="tabPOS_Profile.html"><code>tabPOS Profile</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPrice_List.html"><code>tabPrice List</code></a>, <a href="tabItem_Price.html"><code>tabItem Price</code></a>, <a href="tabPricing_Rule.html"><code>tabPricing Rule</code></a>, <a href="tabPromotional_Scheme.html"><code>tabPromotional Scheme</code></a>, <a href="tabCustomer.html"><code>tabCustomer</code></a>, <a href="tabQuotation.html"><code>tabQuotation</code></a>, <a href="tabSales_Order.html"><code>tabSales Order</code></a>, <a href="tabProforma_Invoice.html"><code>tabProforma Invoice</code></a>, <a href="tabBlanket_Order.html"><code>tabBlanket Order</code></a>, <a href="tabProspect_Opportunity.html"><code>tabProspect Opportunity</code></a>, <a href="tabOpportunity.html"><code>tabOpportunity</code></a>, <a href="tabSupplier.html"><code>tabSupplier</code></a>, <a href="tabSupplier_Quotation.html"><code>tabSupplier Quotation</code></a>, <a href="tabPurchase_Order.html"><code>tabPurchase Order</code></a>, <a href="tabItem_Default.html"><code>tabItem Default</code></a>, <a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a>, <a href="tabBOM.html"><code>tabBOM</code></a>, <a href="tabBOM_Creator.html"><code>tabBOM Creator</code></a>, <a href="tabSubcontracting_Order.html"><code>tabSubcontracting Order</code></a>, <a href="tabSubcontracting_Inward_Order.html"><code>tabSubcontracting Inward Order</code></a>, <a href="tabTimesheet.html"><code>tabTimesheet</code></a>, <a href="tabCompany.html"><code>tabCompany</code></a>, <a href="tabEmployee.html"><code>tabEmployee</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/03-odeme-banka.md#tabcurrency">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabCurrency.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

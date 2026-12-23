@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabContract table: Contracts | ERPNext</title>
+<meta name="description" content="ERPNext table tabContract: Contracts. Descriptions and types of its 23 fields: name, docstatus, party_type, is_signed, party_name, party_user.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabContract.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabContract.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabContract.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabContract", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabContract.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m6">CRM</a></nav>
+<h1><code>tabContract</code> table</h1>
+<p>Contracts. Part of the CRM module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>CON-.YYYY.-.#####</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>party_type</code></td><td>Party Type (<code>Customer</code>, <code>Supplier</code>, <code>Employee</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>is_signed</code></td><td>Signed</td><td>tinyint</td></tr>
+<tr><td><code>party_name</code></td><td>Party Name; document type is in <code>party_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>party_user</code></td><td>Party User</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Unsigned</code>, <code>Active</code>, <code>Inactive</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>fulfilment_status</code></td><td>Fulfilment Status (<code>N/A</code>, <code>Unfulfilled</code>, <code>Partially Fulfilled</code>, <code>Fulfilled</code>, <code>Lapsed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>start_date</code></td><td>Start Date</td><td>date</td></tr>
+<tr><td><code>end_date</code></td><td>End Date</td><td>date</td></tr>
+<tr><td><code>signee</code></td><td>Signee</td><td>varchar (140)</td></tr>
+<tr><td><code>signed_on</code></td><td>Signed On</td><td>datetime (6)</td></tr>
+<tr><td><code>ip_address</code></td><td>IP Address</td><td>varchar (140)</td></tr>
+<tr><td><code>contract_template</code></td><td>Contract Template</td><td>varchar (140)</td></tr>
+<tr><td><code>contract_terms</code></td><td>Contract Terms</td><td>longtext</td></tr>
+<tr><td><code>requires_fulfilment</code></td><td>Requires Fulfilment</td><td>tinyint</td></tr>
+<tr><td><code>fulfilment_deadline</code></td><td>Fulfilment Deadline</td><td>date</td></tr>
+<tr><td><code>document_type</code></td><td>Document Type (<code>Quotation</code>, <code>Project</code>, <code>Sales Order</code>, <code>Purchase Order</code>, <code>Sales Invoice</code>, <code>Purchase Invoice</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>document_name</code></td><td>Document Name; document type is in <code>document_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>signee_company</code></td><td>Signee (Company)</td><td>longtext</td></tr>
+<tr><td><code>signed_by_company</code></td><td>Signed By (Company)</td><td>varchar (140)</td></tr>
+<tr><td><code>party_full_name</code></td><td>Party Full Name</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>party_user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>contract_template</code></td><td><a href="tabContract_Template.html"><code>tabContract Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabContract.html"><code>tabContract</code></a></td><td>matches name</td></tr>
+<tr><td><code>signed_by_company</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabContract_Fulfilment_Checklist.html"><code>tabContract Fulfilment Checklist</code></a></td><td>matches parent, parentfield = &#x27;fulfilment_terms&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabContract_Fulfilment_Checklist.html"><code>tabContract Fulfilment Checklist</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/07-crm.md#tabcontract">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabContract.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

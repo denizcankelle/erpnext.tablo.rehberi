@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabJournal Entry tablosu: Yevmiye (muhasebe) fişi | ERPNext</title>
+<meta name="description" content="ERPNext tabJournal Entry tablosu: Yevmiye (muhasebe) fişi. 49 alanın Türkçe açıklaması ve tipi: name, docstatus, title, voucher_type, naming_series, posting_date.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabJournal_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabJournal_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabJournal_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabJournal Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabJournal_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>tabJournal Entry</code> tablosu</h1>
+<p>Yevmiye (muhasebe) fişi. ERPNext veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>ACC-JV-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>periodic_entry_difference_account</code>, <code>for_all_stock_asset_accounts</code>, <code>stock_asset_account</code>, <code>tax_withholding_group</code>, <code>ignore_tax_withholding_threshold</code>, <code>override_tax_withholding_entries</code>, <code>custom_remark</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>title</code></td><td>Başlık</td><td>varchar (140)</td></tr>
+<tr><td><code>voucher_type</code></td><td>Kayıt türü (<code>Journal Entry</code> Yevmiye fişi, <code>Inter Company Journal Entry</code> Şirketler arası yevmiye fişi, <code>Bank Entry</code> Banka fişi, <code>Cash Entry</code> Kasa fişi, <code>Credit Card Entry</code> Kredi kartı fişi, <code>Debit Note</code> Borç dekontu, <code>Credit Note</code> Alacak dekontu, <code>Contra Entry</code> Kasa ve banka virmanı, <code>Excise Entry</code> Özel tüketim vergisi fişi, <code>Write Off Entry</code> Silme fişi, <code>Opening Entry</code> Açılış fişi, <code>Depreciation Entry</code> Amortisman fişi ve 6 kod daha)</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Kayıt tarihi</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>finance_book</code></td><td>Mali defter</td><td>varchar (140)</td></tr>
+<tr><td><code>cheque_no</code></td><td>Referans numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>cheque_date</code></td><td>Referans tarihi</td><td>date</td></tr>
+<tr><td><code>user_remark</code></td><td>Kullanıcı açıklaması</td><td>text</td></tr>
+<tr><td><code>total_debit</code></td><td>Toplam borç</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_credit</code></td><td>Toplam alacak</td><td>decimal (21,9)</td></tr>
+<tr><td><code>difference</code></td><td>Fark (borç - alacak)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>multi_currency</code></td><td>Çok para birimli</td><td>tinyint</td></tr>
+<tr><td><code>total_amount_currency</code></td><td>Toplam tutarın para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>total_amount</code></td><td>Toplam tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_amount_in_words</code></td><td>Toplam tutar yazıyla</td><td>varchar (140)</td></tr>
+<tr><td><code>clearance_date</code></td><td>Bankada gerçekleşme (valör) tarihi</td><td>date</td></tr>
+<tr><td><code>remark</code></td><td>Açıklama notu</td><td>text</td></tr>
+<tr><td><code>inter_company_journal_entry_reference</code></td><td>Şirketler arası yevmiye bağlantısı</td><td>varchar (140)</td></tr>
+<tr><td><code>bill_no</code></td><td>Fatura numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>bill_date</code></td><td>Fatura tarihi</td><td>date</td></tr>
+<tr><td><code>due_date</code></td><td>Vade tarihi</td><td>date</td></tr>
+<tr><td><code>write_off_based_on</code></td><td>Silmenin esası (<code>Accounts Receivable</code> Alıcılar, <code>Accounts Payable</code> Satıcılar)</td><td>varchar (140)</td></tr>
+<tr><td><code>write_off_amount</code></td><td>Silinen tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>pay_to_recd_from</code></td><td>Ödenen veya tahsil edilen kişi</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head</code></td><td>Antet</td><td>varchar (140)</td></tr>
+<tr><td><code>select_print_heading</code></td><td>Baskı başlığı</td><td>varchar (140)</td></tr>
+<tr><td><code>mode_of_payment</code></td><td>Ödeme şekli</td><td>varchar (140)</td></tr>
+<tr><td><code>payment_order</code></td><td>Ödeme emri</td><td>varchar (140)</td></tr>
+<tr><td><code>is_opening</code></td><td>Açılış kaydı mı? (<code>No</code> Hayır, <code>Yes</code> Evet)</td><td>varchar (140)</td></tr>
+<tr><td><code>stock_entry</code></td><td>Stok fişi</td><td>varchar (140)</td></tr>
+<tr><td><code>auto_repeat</code></td><td>Otomatik tekrar kaydı</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>from_template</code></td><td>Kaynak şablon</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td>Stopaj kategorisi</td><td>varchar (140)</td></tr>
+<tr><td><code>apply_tds</code></td><td>Stopaj hesabına kat</td><td>tinyint</td></tr>
+<tr><td><code>reversal_of</code></td><td>Ters kaydı olduğu fiş</td><td>varchar (140)</td></tr>
+<tr><td><code>process_deferred_accounting</code></td><td>Ertelenmiş muhasebe işlemi</td><td>varchar (140)</td></tr>
+<tr><td><code>is_system_generated</code></td><td>Sistem mi oluşturdu?</td><td>tinyint</td></tr>
+<tr><td><code>periodic_entry_difference_account</code></td><td>Dönemsel kayıt farkı hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>for_all_stock_asset_accounts</code></td><td>Bütün stok hesapları için</td><td>tinyint</td></tr>
+<tr><td><code>stock_asset_account</code></td><td>Stok varlık hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>party_not_required</code></td><td>Cari zorunlu değil</td><td>tinyint</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td>Stopaj grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>ignore_tax_withholding_threshold</code></td><td>Stopaj alt sınırını dikkate alma</td><td>tinyint</td></tr>
+<tr><td><code>override_tax_withholding_entries</code></td><td>Stopaj kayıtlarını elle düzenle</td><td>tinyint</td></tr>
+<tr><td><code>custom_remark</code></td><td>Özel açıklama</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>finance_book</code></td><td><a href="tabFinance_Book.html"><code>tabFinance Book</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>total_amount_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>inter_company_journal_entry_reference</code></td><td><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>mode_of_payment</code></td><td><a href="tabMode_of_Payment.html"><code>tabMode of Payment</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>payment_order</code></td><td><a href="tabPayment_Order.html"><code>tabPayment Order</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>stock_entry</code></td><td><a href="tabStock_Entry.html"><code>tabStock Entry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>auto_repeat</code></td><td><a href="tabAuto_Repeat.html"><code>tabAuto Repeat</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>from_template</code></td><td><a href="tabJournal_Entry_Template.html"><code>tabJournal Entry Template</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td><a href="tabTax_Withholding_Category.html"><code>tabTax Withholding Category</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>reversal_of</code></td><td><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>process_deferred_accounting</code></td><td><a href="tabProcess_Deferred_Accounting.html"><code>tabProcess Deferred Accounting</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>periodic_entry_difference_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>stock_asset_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td><a href="tabTax_Withholding_Group.html"><code>tabTax Withholding Group</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabJournal_Entry_Account.html"><code>tabJournal Entry Account</code></a></td><td>parent ile eşleşir, parentfield = &#x27;accounts&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a></td><td>parent ile eşleşir, parentfield = &#x27;tax_withholding_entries&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabJournal_Entry_Account.html"><code>tabJournal Entry Account</code></a>, <a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabAsset.html"><code>tabAsset</code></a>, <a href="tabDepreciation_Schedule.html"><code>tabDepreciation Schedule</code></a>, <a href="tabAsset_Value_Adjustment.html"><code>tabAsset Value Adjustment</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#tabjournal-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabJournal_Entry.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabDunning table: Dunning notice for overdue receivables | ERPNext</title>
+<meta name="description" content="ERPNext table tabDunning: Dunning notice for overdue receivables. Descriptions and types of its 36 fields: name, docstatus, company, naming_series, customer_name, posting_date.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDunning.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabDunning.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDunning.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabDunning", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabDunning.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m1">Invoicing and Taxes</a></nav>
+<h1><code>tabDunning</code> table</h1>
+<p>Dunning notice for overdue receivables. Part of the Invoicing and Taxes module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>DUNN-.MM.-.YY.-</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_name</code></td><td>Customer Name</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Date</td><td>date</td></tr>
+<tr><td><code>dunning_type</code></td><td>Dunning Type</td><td>varchar (140)</td></tr>
+<tr><td><code>dunning_fee</code></td><td>Dunning Fee</td><td>decimal (21,9)</td></tr>
+<tr><td><code>language</code></td><td>Print Language</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head</code></td><td>Letter Head</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>body_text</code></td><td>Body Text</td><td>longtext</td></tr>
+<tr><td><code>closing_text</code></td><td>Closing Text</td><td>longtext</td></tr>
+<tr><td><code>posting_time</code></td><td>Posting Time</td><td>time (6)</td></tr>
+<tr><td><code>rate_of_interest</code></td><td>Rate of Interest (%) Yearly</td><td>decimal (21,9)</td></tr>
+<tr><td><code>address_display</code></td><td>Address</td><td>longtext</td></tr>
+<tr><td><code>contact_display</code></td><td>Contact</td><td>text</td></tr>
+<tr><td><code>contact_mobile</code></td><td>Mobile No</td><td>text</td></tr>
+<tr><td><code>company_address_display</code></td><td>Company Address Display</td><td>longtext</td></tr>
+<tr><td><code>contact_email</code></td><td>Contact Email</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Customer</td><td>varchar (140)</td></tr>
+<tr><td><code>grand_total</code></td><td>Grand Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Draft</code>, <code>Resolved</code>, <code>Unresolved</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>superseded_by</code></td><td>Superseded By</td><td>varchar (140)</td></tr>
+<tr><td><code>income_account</code></td><td>Income Account</td><td>varchar (140)</td></tr>
+<tr><td><code>total_interest</code></td><td>Total Interest</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_outstanding</code></td><td>Total Outstanding</td><td>decimal (21,9)</td></tr>
+<tr><td><code>customer_address</code></td><td>Customer Address</td><td>varchar (140)</td></tr>
+<tr><td><code>contact_person</code></td><td>Contact Person</td><td>varchar (140)</td></tr>
+<tr><td><code>dunning_amount</code></td><td>Dunning Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>spacer</code></td><td>Spacer</td><td>varchar (140)</td></tr>
+<tr><td><code>company_address</code></td><td>Company Address</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_rate</code></td><td>Conversion Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_dunning_amount</code></td><td>Dunning Amount (Company Currency)</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>dunning_type</code></td><td><a href="tabDunning_Type.html"><code>tabDunning Type</code></a></td><td>matches name</td></tr>
+<tr><td><code>language</code></td><td><a href="tabLanguage.html"><code>tabLanguage</code></a></td><td>matches name</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabDunning.html"><code>tabDunning</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>matches name</td></tr>
+<tr><td><code>superseded_by</code></td><td><a href="tabDunning.html"><code>tabDunning</code></a></td><td>matches name</td></tr>
+<tr><td><code>income_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>matches name</td></tr>
+<tr><td><code>customer_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>contact_person</code></td><td><a href="tabContact.html"><code>tabContact</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>company_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabOverdue_Payment.html"><code>tabOverdue Payment</code></a></td><td>matches parent, parentfield = &#x27;overdue_payments&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabOverdue_Payment.html"><code>tabOverdue Payment</code></a>, <a href="tabPayment_Entry_Deduction.html"><code>tabPayment Entry Deduction</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/02-fatura-vergi.md#tabdunning">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabDunning.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

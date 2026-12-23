@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAsset tablosu: Duran varlık kartı | ERPNext</title>
+<meta name="description" content="ERPNext tabAsset tablosu: Duran varlık kartı. 54 alanın Türkçe açıklaması ve tipi: name, docstatus, naming_series, asset_name, item_code, asset_category.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAsset.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAsset.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAsset.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAsset", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAsset.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m13">Duran Varlık</a></nav>
+<h1><code>tabAsset</code> tablosu</h1>
+<p>Duran varlık kartı. ERPNext veritabanında, Duran Varlık modülünde yer alır.</p>
+<p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>ACC-ASS-.YYYY.-</code></p>
+<p class="not">Sürüm 15 içinde olmayan alanlar: <code>net_purchase_amount</code>, <code>asset_type</code></p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Onay durumu (0 taslak, 1 onaylı, 2 iptal)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Belge serisi</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_name</code></td><td>Varlık adı</td><td>varchar (140)</td></tr>
+<tr><td><code>item_code</code></td><td>Stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_category</code></td><td>Varlık kategorisi</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_owner</code></td><td>Varlığın sahibi (<code>Company</code> Şirket, <code>Supplier</code> Tedarikçi, <code>Customer</code> Müşteri)</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_owner_company</code></td><td>Varlığın sahibi olan şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier</code></td><td>Tedarikçi</td><td>varchar (140)</td></tr>
+<tr><td><code>customer</code></td><td>Müşteri</td><td>varchar (140)</td></tr>
+<tr><td><code>image</code></td><td>Resim</td><td>text</td></tr>
+<tr><td><code>company</code></td><td>Şirket</td><td>varchar (140)</td></tr>
+<tr><td><code>location</code></td><td>Yer</td><td>varchar (140)</td></tr>
+<tr><td><code>custodian</code></td><td>Zimmetli kişi</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>department</code></td><td>Departman</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_date</code></td><td>Satın alma tarihi</td><td>date</td></tr>
+<tr><td><code>disposal_date</code></td><td>Elden çıkarma tarihi</td><td>date</td></tr>
+<tr><td><code>journal_entry_for_scrap</code></td><td>Hurda için yevmiye fişi</td><td>varchar (140)</td></tr>
+<tr><td><code>available_for_use_date</code></td><td>Kullanıma hazır olduğu tarih</td><td>date</td></tr>
+<tr><td><code>calculate_depreciation</code></td><td>Amortisman hesapla</td><td>tinyint</td></tr>
+<tr><td><code>opening_accumulated_depreciation</code></td><td>Açılış birikmiş amortismanı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>depreciation_method</code></td><td>Amortisman yöntemi (<code>Straight Line</code> Doğrusal, <code>Double Declining Balance</code> Çift azalan bakiyeler, <code>Written Down Value</code> Azalan bakiyeler, <code>Manual</code> Elle)</td><td>varchar (140)</td></tr>
+<tr><td><code>value_after_depreciation</code></td><td>Amortisman sonrası değer</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_number_of_depreciations</code></td><td>Toplam amortisman sayısı</td><td>int</td></tr>
+<tr><td><code>frequency_of_depreciation</code></td><td>Amortisman sıklığı (ay)</td><td>int</td></tr>
+<tr><td><code>next_depreciation_date</code></td><td>Sonraki amortisman tarihi</td><td>date</td></tr>
+<tr><td><code>policy_number</code></td><td>Sigorta poliçesi numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>insurer</code></td><td>Sigortacı</td><td>varchar (140)</td></tr>
+<tr><td><code>insured_value</code></td><td>Sigorta bedeli</td><td>varchar (140)</td></tr>
+<tr><td><code>insurance_start_date</code></td><td>Sigorta başlangıç tarihi</td><td>date</td></tr>
+<tr><td><code>insurance_end_date</code></td><td>Sigorta bitiş tarihi</td><td>date</td></tr>
+<tr><td><code>comprehensive_insurance</code></td><td>Kapsamlı sigorta</td><td>varchar (140)</td></tr>
+<tr><td><code>maintenance_required</code></td><td>Bakım gerekli</td><td>tinyint</td></tr>
+<tr><td><code>status</code></td><td>Durum (<code>Draft</code> Taslak, <code>Submitted</code> Onaylandı, <code>Cancelled</code> İptal edildi, <code>Partially Depreciated</code> Kısmen amorti edildi, <code>Fully Depreciated</code> Tamamen amorti edildi, <code>Sold</code> Satıldı, <code>Scrapped</code> Hurdaya ayrıldı, <code>In Maintenance</code> Bakımda, <code>Out of Order</code> Arızalı, <code>Issue</code> Verme, <code>Receipt</code> Alma, <code>Capitalized</code> Aktifleştirildi, <code>Work In Progress</code> Yapılmakta)</td><td>varchar (140)</td></tr>
+<tr><td><code>booked_fixed_asset</code></td><td>Kaydedilen sabit kıymet</td><td>tinyint</td></tr>
+<tr><td><code>purchase_receipt</code></td><td>Alış irsaliyesi</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_invoice</code></td><td>Alış faturası</td><td>varchar (140)</td></tr>
+<tr><td><code>default_finance_book</code></td><td>Varsayılan mali defter</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Düzeltilen önceki belge</td><td>varchar (140)</td></tr>
+<tr><td><code>split_from</code></td><td>Bölündüğü kayıt</td><td>varchar (140)</td></tr>
+<tr><td><code>asset_quantity</code></td><td>Varlık miktarı</td><td>int</td></tr>
+<tr><td><code>depr_entry_posting_status</code></td><td>Amortisman kaydının muhasebeleşme durumu (<code>Successful</code> Başarılı, <code>Failed</code> Başarısız)</td><td>varchar (140)</td></tr>
+<tr><td><code>is_fully_depreciated</code></td><td>Tamamen amorti edildi mi?</td><td>tinyint</td></tr>
+<tr><td><code>total_asset_cost</code></td><td>Varlığın toplam maliyeti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>additional_asset_cost</code></td><td>Ek varlık maliyeti</td><td>decimal (21,9)</td></tr>
+<tr><td><code>value_adjustment_amount</code></td><td>Değer düzeltme tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>purchase_amount</code></td><td>Alış tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>opening_number_of_booked_depreciations</code></td><td>Açılışa kadar ayrılan amortisman sayısı</td><td>int</td></tr>
+<tr><td><code>purchase_receipt_item</code></td><td>Alış irsaliyesi satırı</td><td>varchar (140)</td></tr>
+<tr><td><code>purchase_invoice_item</code></td><td>Alış faturası satırı</td><td>varchar (140)</td></tr>
+<tr><td><code>net_purchase_amount</code></td><td>Net alış tutarı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>asset_type</code></td><td>Varlık türü (<code>Existing Asset</code> Var olan varlık, <code>Composite Asset</code> Bileşik varlık, <code>Composite Component</code> Bileşik varlığın parçası)</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Stok adı</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>asset_category</code></td><td><a href="tabAsset_Category.html"><code>tabAsset Category</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>asset_owner_company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>customer</code></td><td><a href="tabCustomer.html"><code>tabCustomer</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>location</code></td><td><a href="tabLocation.html"><code>tabLocation</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>custodian</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>department</code></td><td><a href="tabDepartment.html"><code>tabDepartment</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>journal_entry_for_scrap</code></td><td><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>purchase_receipt</code></td><td><a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>purchase_invoice</code></td><td><a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>default_finance_book</code></td><td><a href="tabFinance_Book.html"><code>tabFinance Book</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabAsset.html"><code>tabAsset</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>split_from</code></td><td><a href="tabAsset.html"><code>tabAsset</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>name</code></td><td><a href="tabAsset_Finance_Book.html"><code>tabAsset Finance Book</code></a></td><td>parent ile eşleşir, parentfield = &#x27;finance_books&#x27;</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice_Item.html"><code>tabSales Invoice Item</code></a>, <a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabPOS_Invoice_Item.html"><code>tabPOS Invoice Item</code></a>, <a href="tabPurchase_Order_Item.html"><code>tabPurchase Order Item</code></a>, <a href="tabMaterial_Request_Item.html"><code>tabMaterial Request Item</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabSerial_No.html"><code>tabSerial No</code></a>, <a href="tabAsset_Finance_Book.html"><code>tabAsset Finance Book</code></a>, <a href="tabAsset_Depreciation_Schedule.html"><code>tabAsset Depreciation Schedule</code></a>, <a href="tabAsset_Shift_Allocation.html"><code>tabAsset Shift Allocation</code></a>, <a href="tabAsset_Movement_Item.html"><code>tabAsset Movement Item</code></a>, <a href="tabAsset_Value_Adjustment.html"><code>tabAsset Value Adjustment</code></a>, <a href="tabAsset_Capitalization.html"><code>tabAsset Capitalization</code></a>, <a href="tabAsset_Capitalization_Asset_Item.html"><code>tabAsset Capitalization Asset Item</code></a>, <a href="tabAsset_Repair.html"><code>tabAsset Repair</code></a>, <a href="tabAsset_Maintenance.html"><code>tabAsset Maintenance</code></a>, <a href="tabAsset_Activity.html"><code>tabAsset Activity</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/14-duran-varlik.md#tabasset">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabAsset.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

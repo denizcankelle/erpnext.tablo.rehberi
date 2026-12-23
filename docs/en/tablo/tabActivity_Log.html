@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabActivity Log table: User logins and system activity | ERPNext</title>
+<meta name="description" content="ERPNext table tabActivity Log: User logins and system activity. Descriptions and types of its 16 fields: name, subject, content, communication_date, operation, status.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabActivity_Log.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabActivity_Log.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabActivity_Log.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabActivity Log", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabActivity_Log.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m18">System, Permissions and Workflow</a></nav>
+<h1><code>tabActivity Log</code> table</h1>
+<p>User logins and system activity. Part of the System, Permissions and Workflow module in the ERPNext database.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>subject</code></td><td>Subject</td><td>text</td></tr>
+<tr><td><code>content</code></td><td>Message</td><td>longtext</td></tr>
+<tr><td><code>communication_date</code></td><td>Date</td><td>datetime (6)</td></tr>
+<tr><td><code>operation</code></td><td>Operation (<code>Login</code>, <code>Logout</code>, <code>Impersonate</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Success</code>, <code>Failed</code>, <code>Linked</code>, <code>Closed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Reference Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Reference Name; document type is in <code>reference_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>reference_owner</code></td><td>Reference Owner</td><td>varchar (140)</td></tr>
+<tr><td><code>timeline_doctype</code></td><td>Timeline DocType</td><td>varchar (140)</td></tr>
+<tr><td><code>timeline_name</code></td><td>Timeline Name; document type is in <code>timeline_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>link_doctype</code></td><td>Link DocType</td><td>varchar (140)</td></tr>
+<tr><td><code>link_name</code></td><td>Link Name; document type is in <code>link_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>user</code></td><td>User</td><td>varchar (140)</td></tr>
+<tr><td><code>full_name</code></td><td>Full Name</td><td>varchar (140)</td></tr>
+<tr><td><code>ip_address</code></td><td>IP Address</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>timeline_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>link_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/19-sistem.md#tabactivity-log">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabActivity_Log.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

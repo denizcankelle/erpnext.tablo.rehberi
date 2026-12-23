@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPurchase Receipt table: Purchase receipt (goods receipt) | ERPNext</title>
+<meta name="description" content="ERPNext table tabPurchase Receipt: Purchase receipt (goods receipt). Descriptions and types of its 94 fields: name, docstatus, naming_series, supplier, supplier_name, supplier_delivery_note.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPurchase_Receipt.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPurchase_Receipt.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPurchase_Receipt.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPurchase Receipt", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPurchase_Receipt.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m9">Stock Transactions and Warehouse</a></nav>
+<h1><code>tabPurchase Receipt</code> table</h1>
+<p>Purchase receipt (goods receipt). Part of the Stock Transactions and Warehouse module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>MAT-PRE-.YYYY.-</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>naming_series</code></td><td>Series</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier</code></td><td>Supplier</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_name</code></td><td>Supplier Name</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_delivery_note</code></td><td>Supplier Delivery Note</td><td>varchar (140)</td></tr>
+<tr><td><code>posting_date</code></td><td>Date</td><td>date</td></tr>
+<tr><td><code>posting_time</code></td><td>Posting Time</td><td>time (6)</td></tr>
+<tr><td><code>set_posting_time</code></td><td>Edit Posting Date and Time</td><td>tinyint</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>is_return</code></td><td>Is Return</td><td>tinyint</td></tr>
+<tr><td><code>return_against</code></td><td>Return Against Purchase Receipt</td><td>varchar (140)</td></tr>
+<tr><td><code>supplier_address</code></td><td>Supplier Address</td><td>varchar (140)</td></tr>
+<tr><td><code>contact_person</code></td><td>Contact Person</td><td>varchar (140)</td></tr>
+<tr><td><code>address_display</code></td><td>Address</td><td>longtext</td></tr>
+<tr><td><code>contact_display</code></td><td>Contact</td><td>text</td></tr>
+<tr><td><code>contact_mobile</code></td><td>Mobile No</td><td>text</td></tr>
+<tr><td><code>contact_email</code></td><td>Contact Email</td><td>text</td></tr>
+<tr><td><code>shipping_address</code></td><td>Shipping Address Template</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_address_display</code></td><td>Shipping Address</td><td>longtext</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_rate</code></td><td>Exchange Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>use_transaction_date_exchange_rate</code></td><td>Use Transaction Date Exchange Rate</td><td>tinyint</td></tr>
+<tr><td><code>buying_price_list</code></td><td>Price List</td><td>varchar (140)</td></tr>
+<tr><td><code>price_list_currency</code></td><td>Price List Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>plc_conversion_rate</code></td><td>Price List Exchange Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>ignore_pricing_rule</code></td><td>Ignore Pricing Rule</td><td>tinyint</td></tr>
+<tr><td><code>set_warehouse</code></td><td>Accepted Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>rejected_warehouse</code></td><td>Rejected Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>is_subcontracted</code></td><td>Is Subcontracted</td><td>tinyint</td></tr>
+<tr><td><code>supplier_warehouse</code></td><td>Supplier Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>total_qty</code></td><td>Total Quantity</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total</code></td><td>Total (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_net_total</code></td><td>Net Total (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total</code></td><td>Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>net_total</code></td><td>Net Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_net_weight</code></td><td>Total Net Weight</td><td>decimal (21,9)</td></tr>
+<tr><td><code>tax_category</code></td><td>Tax Category</td><td>varchar (140)</td></tr>
+<tr><td><code>shipping_rule</code></td><td>Shipping Rule</td><td>varchar (140)</td></tr>
+<tr><td><code>taxes_and_charges</code></td><td>Purchase Taxes and Charges Template</td><td>varchar (140)</td></tr>
+<tr><td><code>other_charges_calculation</code></td><td>Taxes and Charges Calculation</td><td>longtext</td></tr>
+<tr><td><code>base_taxes_and_charges_added</code></td><td>Taxes and Charges Added (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_taxes_and_charges_deducted</code></td><td>Taxes and Charges Deducted (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_total_taxes_and_charges</code></td><td>Total Taxes and Charges (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>taxes_and_charges_added</code></td><td>Taxes and Charges Added</td><td>decimal (21,9)</td></tr>
+<tr><td><code>taxes_and_charges_deducted</code></td><td>Taxes and Charges Deducted</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_taxes_and_charges</code></td><td>Total Taxes and Charges</td><td>decimal (21,9)</td></tr>
+<tr><td><code>apply_discount_on</code></td><td>Apply Additional Discount On (<code>Grand Total</code>, <code>Net Total</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>base_discount_amount</code></td><td>Additional Discount Amount (Company Currency)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>additional_discount_percentage</code></td><td>Additional Discount Percentage</td><td>decimal (21,9)</td></tr>
+<tr><td><code>discount_amount</code></td><td>Additional Discount Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_grand_total</code></td><td>Grand Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_rounding_adjustment</code></td><td>Rounding Adjustment</td><td>decimal (21,9)</td></tr>
+<tr><td><code>base_in_words</code></td><td>In Words</td><td>varchar (240)</td></tr>
+<tr><td><code>base_rounded_total</code></td><td>Rounded Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>grand_total</code></td><td>Grand Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>rounding_adjustment</code></td><td>Rounding Adjustment</td><td>decimal (21,9)</td></tr>
+<tr><td><code>rounded_total</code></td><td>Rounded Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>in_words</code></td><td>In Words</td><td>varchar (240)</td></tr>
+<tr><td><code>disable_rounded_total</code></td><td>Disable Rounded Total</td><td>tinyint</td></tr>
+<tr><td><code>tc_name</code></td><td>Terms</td><td>varchar (140)</td></tr>
+<tr><td><code>terms</code></td><td>Terms and Conditions</td><td>longtext</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Draft</code>, <code>Partly Billed</code>, <code>To Bill</code>, <code>Completed</code>, <code>Return</code>, <code>Return Issued</code>, <code>Cancelled</code>, <code>Closed</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>range</code></td><td>Range</td><td>varchar (140)</td></tr>
+<tr><td><code>project</code></td><td>Project</td><td>varchar (140)</td></tr>
+<tr><td><code>per_billed</code></td><td>% Amount Billed</td><td>decimal (21,9)</td></tr>
+<tr><td><code>auto_repeat</code></td><td>Auto Repeat</td><td>varchar (140)</td></tr>
+<tr><td><code>letter_head</code></td><td>Letter Head</td><td>varchar (140)</td></tr>
+<tr><td><code>select_print_heading</code></td><td>Print Heading</td><td>varchar (140)</td></tr>
+<tr><td><code>language</code></td><td>Print Language</td><td>varchar (140)</td></tr>
+<tr><td><code>group_same_items</code></td><td>Group same items</td><td>tinyint</td></tr>
+<tr><td><code>instructions</code></td><td>Instructions</td><td>text</td></tr>
+<tr><td><code>remarks</code></td><td>Remarks</td><td>text</td></tr>
+<tr><td><code>transporter_name</code></td><td>Transporter Name</td><td>varchar (140)</td></tr>
+<tr><td><code>lr_no</code></td><td>Vehicle Number</td><td>varchar (140)</td></tr>
+<tr><td><code>lr_date</code></td><td>Vehicle Date</td><td>date</td></tr>
+<tr><td><code>is_internal_supplier</code></td><td>Is Internal Supplier</td><td>tinyint</td></tr>
+<tr><td><code>inter_company_reference</code></td><td>Inter Company Reference</td><td>varchar (140)</td></tr>
+<tr><td><code>scan_barcode</code></td><td>Scan Barcode</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_address</code></td><td>Billing Address</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_address_display</code></td><td>Billing Address</td><td>longtext</td></tr>
+<tr><td><code>apply_putaway_rule</code></td><td>Apply Putaway Rule</td><td>tinyint</td></tr>
+<tr><td><code>per_returned</code></td><td>% Returned</td><td>decimal (21,9)</td></tr>
+<tr><td><code>set_from_warehouse</code></td><td>Set From Warehouse</td><td>varchar (140)</td></tr>
+<tr><td><code>represents_company</code></td><td>Represents Company</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Cost Center</td><td>varchar (140)</td></tr>
+<tr><td><code>is_old_subcontracting_flow</code></td><td>Is Old Subcontracting Flow</td><td>tinyint</td></tr>
+<tr><td><code>incoterm</code></td><td>Incoterm</td><td>varchar (140)</td></tr>
+<tr><td><code>named_place</code></td><td>Named Place</td><td>varchar (140)</td></tr>
+<tr><td><code>subcontracting_receipt</code></td><td>Subcontracting Receipt</td><td>varchar (140)</td></tr>
+<tr><td><code>dispatch_address</code></td><td>Dispatch Address Template</td><td>varchar (140)</td></tr>
+<tr><td><code>dispatch_address_display</code></td><td>Dispatch Address</td><td>longtext</td></tr>
+<tr><td><code>title</code></td><td>Title</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>return_against</code></td><td><a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>contact_person</code></td><td><a href="tabContact.html"><code>tabContact</code></a></td><td>matches name</td></tr>
+<tr><td><code>shipping_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>buying_price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>matches name</td></tr>
+<tr><td><code>price_list_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>set_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>rejected_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>supplier_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>tax_category</code></td><td><a href="tabTax_Category.html"><code>tabTax Category</code></a></td><td>matches name</td></tr>
+<tr><td><code>shipping_rule</code></td><td><a href="tabShipping_Rule.html"><code>tabShipping Rule</code></a></td><td>matches name</td></tr>
+<tr><td><code>taxes_and_charges</code></td><td><a href="tabPurchase_Taxes_and_Charges_Template.html"><code>tabPurchase Taxes and Charges Template</code></a></td><td>matches name</td></tr>
+<tr><td><code>tc_name</code></td><td><a href="tabTerms_and_Conditions.html"><code>tabTerms and Conditions</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPurchase_Receipt.html"><code>tabPurchase Receipt</code></a></td><td>matches name</td></tr>
+<tr><td><code>project</code></td><td><a href="tabProject.html"><code>tabProject</code></a></td><td>matches name</td></tr>
+<tr><td><code>auto_repeat</code></td><td><a href="tabAuto_Repeat.html"><code>tabAuto Repeat</code></a></td><td>matches name</td></tr>
+<tr><td><code>letter_head</code></td><td><a href="tabLetter_Head.html"><code>tabLetter Head</code></a></td><td>matches name</td></tr>
+<tr><td><code>inter_company_reference</code></td><td><a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a></td><td>matches name</td></tr>
+<tr><td><code>billing_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>set_from_warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>matches name</td></tr>
+<tr><td><code>represents_company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>matches name</td></tr>
+<tr><td><code>incoterm</code></td><td><a href="tabIncoterm.html"><code>tabIncoterm</code></a></td><td>matches name</td></tr>
+<tr><td><code>subcontracting_receipt</code></td><td><a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a></td><td>matches name</td></tr>
+<tr><td><code>dispatch_address</code></td><td><a href="tabAddress.html"><code>tabAddress</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a></td><td>matches parent, parentfield = &#x27;items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPricing_Rule_Detail.html"><code>tabPricing Rule Detail</code></a></td><td>matches parent, parentfield = &#x27;pricing_rules&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPurchase_Receipt_Item_Supplied.html"><code>tabPurchase Receipt Item Supplied</code></a></td><td>matches parent, parentfield = &#x27;supplied_items&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPurchase_Taxes_and_Charges.html"><code>tabPurchase Taxes and Charges</code></a></td><td>matches parent, parentfield = &#x27;taxes&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabItem_Wise_Tax_Detail.html"><code>tabItem Wise Tax Detail</code></a></td><td>matches parent, parentfield = &#x27;item_wise_tax_details&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabPurchase_Taxes_and_Charges.html"><code>tabPurchase Taxes and Charges</code></a>, <a href="tabItem_Wise_Tax_Detail.html"><code>tabItem Wise Tax Detail</code></a>, <a href="tabPricing_Rule_Detail.html"><code>tabPricing Rule Detail</code></a>, <a href="tabPurchase_Receipt_Item_Supplied.html"><code>tabPurchase Receipt Item Supplied</code></a>, <a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabDelivery_Note.html"><code>tabDelivery Note</code></a>, <a href="tabAsset.html"><code>tabAsset</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/10-stok-hareket.md#tabpurchase-receipt">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabPurchase_Receipt.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

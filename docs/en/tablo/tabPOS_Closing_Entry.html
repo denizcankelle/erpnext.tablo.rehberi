@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPOS Closing Entry table: POS shift closing | ERPNext</title>
+<meta name="description" content="ERPNext table tabPOS Closing Entry: POS shift closing. Descriptions and types of its 17 fields: name, docstatus, period_start_date, period_end_date, posting_date, company.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Closing_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPOS_Closing_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Closing_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPOS Closing Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPOS_Closing_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m3">Point of Sale</a></nav>
+<h1><code>tabPOS Closing Entry</code> table</h1>
+<p>POS shift closing. Part of the Point of Sale module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>POS-CLO-.YYYY.-.#####</code></p>
+<p class="not">Fields not in version 15: <code>total_taxes_and_charges</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>docstatus</code></td><td>Approval status (0 draft, 1 submitted, 2 cancelled)</td><td>tinyint</td></tr>
+<tr><td><code>period_start_date</code></td><td>Period Start Date</td><td>datetime (6)</td></tr>
+<tr><td><code>period_end_date</code></td><td>Period End Date</td><td>datetime (6)</td></tr>
+<tr><td><code>posting_date</code></td><td>Posting Date</td><td>date</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>pos_profile</code></td><td>POS Profile</td><td>varchar (140)</td></tr>
+<tr><td><code>user</code></td><td>Cashier</td><td>varchar (140)</td></tr>
+<tr><td><code>grand_total</code></td><td>Grand Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>net_total</code></td><td>Net Total</td><td>decimal (21,9)</td></tr>
+<tr><td><code>total_quantity</code></td><td>Total Quantity</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amended_from</code></td><td>Amended From</td><td>varchar (140)</td></tr>
+<tr><td><code>pos_opening_entry</code></td><td>POS Opening Entry</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Draft</code>, <code>Submitted</code>, <code>Queued</code>, <code>Failed</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>error_message</code></td><td>Error</td><td>text</td></tr>
+<tr><td><code>posting_time</code></td><td>Posting Time</td><td>time (6)</td></tr>
+<tr><td><code>total_taxes_and_charges</code></td><td>Total Taxes and Charges</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>pos_profile</code></td><td><a href="tabPOS_Profile.html"><code>tabPOS Profile</code></a></td><td>matches name</td></tr>
+<tr><td><code>user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>amended_from</code></td><td><a href="tabPOS_Closing_Entry.html"><code>tabPOS Closing Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>pos_opening_entry</code></td><td><a href="tabPOS_Opening_Entry.html"><code>tabPOS Opening Entry</code></a></td><td>matches name</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Closing_Entry_Detail.html"><code>tabPOS Closing Entry Detail</code></a></td><td>matches parent, parentfield = &#x27;payment_reconciliation&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Closing_Entry_Taxes.html"><code>tabPOS Closing Entry Taxes</code></a></td><td>matches parent, parentfield = &#x27;taxes&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabPOS_Invoice_Reference.html"><code>tabPOS Invoice Reference</code></a></td><td>matches parent, parentfield = &#x27;pos_invoices&#x27;</td></tr>
+<tr><td><code>name</code></td><td><a href="tabSales_Invoice_Reference.html"><code>tabSales Invoice Reference</code></a></td><td>matches parent, parentfield = &#x27;sales_invoices&#x27;</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPOS_Invoice_Reference.html"><code>tabPOS Invoice Reference</code></a>, <a href="tabSales_Invoice_Reference.html"><code>tabSales Invoice Reference</code></a>, <a href="tabPOS_Invoice_Merge_Log.html"><code>tabPOS Invoice Merge Log</code></a>, <a href="tabPOS_Closing_Entry_Detail.html"><code>tabPOS Closing Entry Detail</code></a>, <a href="tabPOS_Closing_Entry_Taxes.html"><code>tabPOS Closing Entry Taxes</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/04-perakende.md#tabpos-closing-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabPOS_Closing_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

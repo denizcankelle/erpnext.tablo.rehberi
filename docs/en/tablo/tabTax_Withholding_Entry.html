@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabTax Withholding Entry table: Withholding tax entries of documents | ERPNext</title>
+<meta name="description" content="ERPNext table tabTax Withholding Entry: Withholding tax entries of documents. Descriptions and types of its 26 fields: name, parent, parenttype, parentfield, idx, party_type.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTax_Withholding_Entry.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabTax_Withholding_Entry.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTax_Withholding_Entry.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabTax Withholding Entry", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabTax_Withholding_Entry.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m1">Invoicing and Taxes</a></nav>
+<h1><code>tabTax Withholding Entry</code> table</h1>
+<p>Withholding tax entries of documents. Part of the Invoicing and Taxes module in the ERPNext database.</p>
+<p class="not">Child table; it is linked to its parent document by the <code>parent</code> field.</p>
+<p class="not">Not in version 15, new in version 16.</p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Name of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Document type of the parent record</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Name of the child table field on the parent</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>party_type</code></td><td>Party Type</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Party; document type is in <code>party_type</code></td><td>varchar (140)</td></tr>
+<tr><td><code>tax_id</code></td><td>Tax ID</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td>Tax Withholding Category</td><td>varchar (140)</td></tr>
+<tr><td><code>tax_rate</code></td><td>Tax Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>taxable_amount</code></td><td>Base Taxable Amount</td><td>decimal (21,9)</td></tr>
+<tr><td><code>lower_deduction_certificate</code></td><td>Lower Deduction Certificate</td><td>varchar (140)</td></tr>
+<tr><td><code>status</code></td><td>Status (<code>Settled</code>, <code>Under Withheld</code>, <code>Over Withheld</code>, <code>Duplicate</code>, <code>Cancelled</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Currency</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_rate</code></td><td>Exchange Rate</td><td>decimal (21,9)</td></tr>
+<tr><td><code>withholding_doctype</code></td><td>Withholding Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>withholding_name</code></td><td>Withholding Document Name; document type is in <code>withholding_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>taxable_doctype</code></td><td>Taxable Document Type</td><td>varchar (140)</td></tr>
+<tr><td><code>taxable_name</code></td><td>Taxable Document Name; document type is in <code>taxable_doctype</code></td><td>varchar (140)</td></tr>
+<tr><td><code>taxable_date</code></td><td>Taxable Date</td><td>date</td></tr>
+<tr><td><code>withholding_date</code></td><td>Withholding Date</td><td>date</td></tr>
+<tr><td><code>under_withheld_reason</code></td><td>Under Withheld Reason (<code>Threshold Exemption</code>, <code>Lower Deduction Certificate</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>withholding_amount</code></td><td>Base Tax Withheld</td><td>decimal (21,9)</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td>Tax Withholding Group</td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>created_by_migration</code></td><td>Created By Migration</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a></td><td>matches name, parenttype = &#x27;Journal Entry&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a></td><td>matches name, parenttype = &#x27;Payment Entry&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a></td><td>matches name, parenttype = &#x27;Purchase Invoice&#x27;</td></tr>
+<tr><td><code>parent</code></td><td><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a></td><td>matches name, parenttype = &#x27;Sales Invoice&#x27;</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>tax_withholding_category</code></td><td><a href="tabTax_Withholding_Category.html"><code>tabTax Withholding Category</code></a></td><td>matches name</td></tr>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
+<tr><td><code>withholding_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>taxable_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>matches name</td></tr>
+<tr><td><code>tax_withholding_group</code></td><td><a href="tabTax_Withholding_Group.html"><code>tabTax Withholding Group</code></a></td><td>matches name</td></tr>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a>, <a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPurchase_Invoice.html"><code>tabPurchase Invoice</code></a>, <a href="tabPayment_Entry.html"><code>tabPayment Entry</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/02-fatura-vergi.md#tabtax-withholding-entry">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabTax_Withholding_Entry.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

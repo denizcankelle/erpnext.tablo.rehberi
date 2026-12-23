@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabExchange Rate Revaluation Account tablosu: Kur değerlemesindeki hesaplar | ERPNext</title>
+<meta name="description" content="ERPNext tabExchange Rate Revaluation Account tablosu: Kur değerlemesindeki hesaplar. 17 alanın Türkçe açıklaması ve tipi: name, parent, parenttype, parentfield, idx, account.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabExchange_Rate_Revaluation_Account.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabExchange_Rate_Revaluation_Account.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabExchange_Rate_Revaluation_Account.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabExchange Rate Revaluation Account", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabExchange_Rate_Revaluation_Account.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe</a></nav>
+<h1><code>tabExchange Rate Revaluation Account</code> tablosu</h1>
+<p>Kur değerlemesindeki hesaplar. ERPNext veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p class="not">Satır tablosudur; üst belgeye <code>parent</code> alanıyla bağlanır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Bağlı olduğu kaydın adı</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Bağlı olduğu belge türü</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Üst belgedeki satır alanının adı</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Satır sırası</td><td>int</td></tr>
+<tr><td><code>account</code></td><td>Hesap</td><td>varchar (140)</td></tr>
+<tr><td><code>party_type</code></td><td>Cari türü</td><td>varchar (140)</td></tr>
+<tr><td><code>party</code></td><td>Cari; belge türü <code>party_type</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>account_currency</code></td><td>Hesabın para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>balance_in_account_currency</code></td><td>Hesabın para birimiyle bakiye</td><td>decimal (21,9)</td></tr>
+<tr><td><code>current_exchange_rate</code></td><td>Güncel döviz kuru</td><td>decimal (21,9)</td></tr>
+<tr><td><code>balance_in_base_currency</code></td><td>Şirket para birimiyle bakiye</td><td>decimal (21,9)</td></tr>
+<tr><td><code>new_exchange_rate</code></td><td>Yeni döviz kuru</td><td>decimal (21,9)</td></tr>
+<tr><td><code>new_balance_in_base_currency</code></td><td>Şirket para birimiyle yeni bakiye</td><td>decimal (21,9)</td></tr>
+<tr><td><code>gain_loss</code></td><td>Kâr veya zarar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>zero_balance</code></td><td>Sıfır bakiye</td><td>tinyint</td></tr>
+<tr><td><code>new_balance_in_account_currency</code></td><td>Hesabın para birimiyle yeni bakiye</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabExchange_Rate_Revaluation.html"><code>tabExchange Rate Revaluation</code></a></td><td>name ile eşleşir, parenttype = &#x27;Exchange Rate Revaluation&#x27;</td></tr>
+<tr><td><code>account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>party_type</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>account_currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabExchange_Rate_Revaluation.html"><code>tabExchange Rate Revaluation</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#tabexchange-rate-revaluation-account">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabExchange_Rate_Revaluation_Account.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

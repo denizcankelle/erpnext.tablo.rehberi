@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSubcontracting Receipt Supplied Item tablosu: Fason kabulünde tüketilen malzemeler | ERPNext</title>
+<meta name="description" content="ERPNext tabSubcontracting Receipt Supplied Item tablosu: Fason kabulünde tüketilen malzemeler. 26 alanın Türkçe açıklaması ve tipi: name, parent, parenttype, parentfield, idx, main_item_code.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubcontracting_Receipt_Supplied_Item.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubcontracting_Receipt_Supplied_Item.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSubcontracting_Receipt_Supplied_Item.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSubcontracting Receipt Supplied Item", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubcontracting_Receipt_Supplied_Item.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m12">Fason Üretim</a></nav>
+<h1><code>tabSubcontracting Receipt Supplied Item</code> tablosu</h1>
+<p>Fason kabulünde tüketilen malzemeler. ERPNext veritabanında, Fason Üretim modülünde yer alır.</p>
+<p class="not">Satır tablosudur; üst belgeye <code>parent</code> alanıyla bağlanır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Bağlı olduğu kaydın adı</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Bağlı olduğu belge türü</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Üst belgedeki satır alanının adı</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Satır sırası</td><td>int</td></tr>
+<tr><td><code>main_item_code</code></td><td>Stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>rm_item_code</code></td><td>Hammadde stok kodu</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>longtext</td></tr>
+<tr><td><code>batch_no</code></td><td>Parti numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>serial_no</code></td><td>Seri numarası</td><td>text</td></tr>
+<tr><td><code>required_qty</code></td><td>Gereken miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>consumed_qty</code></td><td>Tüketilen miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_uom</code></td><td>Stok birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>rate</code></td><td>Birim fiyat</td><td>decimal (21,9)</td></tr>
+<tr><td><code>amount</code></td><td>Tutar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>conversion_factor</code></td><td>Çevrim katsayısı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>current_stock</code></td><td>Güncel stok</td><td>decimal (21,9)</td></tr>
+<tr><td><code>reference_name</code></td><td>Referans kaydın adı</td><td>varchar (140)</td></tr>
+<tr><td><code>bom_detail_no</code></td><td>Ürün ağacı satır numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Stok adı</td><td>varchar (140)</td></tr>
+<tr><td><code>subcontracting_order</code></td><td>Fason siparişi</td><td>varchar (140)</td></tr>
+<tr><td><code>available_qty_for_consumption</code></td><td>Tüketilebilecek miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>serial_and_batch_bundle</code></td><td>Seri veya parti paketi</td><td>varchar (140)</td></tr>
+<tr><td><code>use_serial_batch_fields</code></td><td>Seri ve parti alanlarını kullan</td><td>tinyint</td></tr>
+<tr><td><code>expense_account</code></td><td>Gider hesabı</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a></td><td>name ile eşleşir, parenttype = &#x27;Subcontracting Receipt&#x27;</td></tr>
+<tr><td><code>main_item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>rm_item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>batch_no</code></td><td><a href="tabBatch.html"><code>tabBatch</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>stock_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>subcontracting_order</code></td><td><a href="tabSubcontracting_Order.html"><code>tabSubcontracting Order</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>serial_and_batch_bundle</code></td><td><a href="tabSerial_and_Batch_Bundle.html"><code>tabSerial and Batch Bundle</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>expense_account</code></td><td><a href="tabAccount.html"><code>tabAccount</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSubcontracting_Receipt.html"><code>tabSubcontracting Receipt</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/13-fason.md#tabsubcontracting-receipt-supplied-item">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabSubcontracting_Receipt_Supplied_Item.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

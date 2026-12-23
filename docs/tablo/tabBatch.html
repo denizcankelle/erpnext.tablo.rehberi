@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabBatch tablosu: Partiler (lot) | ERPNext</title>
+<meta name="description" content="ERPNext tabBatch tablosu: Partiler (lot). 19 alanın Türkçe açıklaması ve tipi: name, disabled, batch_id, item, image, parent_batch.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBatch.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBatch.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabBatch.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabBatch", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabBatch.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
+<h1><code>tabBatch</code> tablosu</h1>
+<p>Partiler (lot). ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>batch_id</code> alanından gelir.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>disabled</code></td><td>Devre dışı</td><td>tinyint</td></tr>
+<tr><td><code>batch_id</code></td><td>Parti kimliği</td><td>varchar (140)</td></tr>
+<tr><td><code>item</code></td><td>Stok</td><td>varchar (140)</td></tr>
+<tr><td><code>image</code></td><td>Resim</td><td>text</td></tr>
+<tr><td><code>parent_batch</code></td><td>Üst parti</td><td>varchar (140)</td></tr>
+<tr><td><code>manufacturing_date</code></td><td>Üretim tarihi</td><td>date</td></tr>
+<tr><td><code>expiry_date</code></td><td>Son kullanma tarihi</td><td>date</td></tr>
+<tr><td><code>supplier</code></td><td>Tedarikçi</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_doctype</code></td><td>Kaynak belgenin türü</td><td>varchar (140)</td></tr>
+<tr><td><code>reference_name</code></td><td>Kaynak belgenin adı; belge türü <code>reference_doctype</code> alanında</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Parti açıklaması</td><td>text</td></tr>
+<tr><td><code>item_name</code></td><td>Stok adı</td><td>varchar (140)</td></tr>
+<tr><td><code>batch_qty</code></td><td>Partideki miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_uom</code></td><td>Parti birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>qty_to_produce</code></td><td>Üretilecek adet</td><td>decimal (21,9)</td></tr>
+<tr><td><code>produced_qty</code></td><td>Üretilen adet</td><td>decimal (21,9)</td></tr>
+<tr><td><code>use_batchwise_valuation</code></td><td>Parti bazında değerleme kullan</td><td>tinyint</td></tr>
+<tr><td><code>allow_negative_stock_for_batch</code></td><td>Partide eksi stoka izin ver</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>item</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>parent_batch</code></td><td><a href="tabBatch.html"><code>tabBatch</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>supplier</code></td><td><a href="tabSupplier.html"><code>tabSupplier</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>reference_doctype</code></td><td><a href="tabDocType.html"><code>tabDocType</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>stock_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSales_Invoice_Item.html"><code>tabSales Invoice Item</code></a>, <a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabPOS_Invoice_Item.html"><code>tabPOS Invoice Item</code></a>, <a href="tabItem_Price.html"><code>tabItem Price</code></a>, <a href="tabPurchase_Receipt_Item_Supplied.html"><code>tabPurchase Receipt Item Supplied</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabDelivery_Note_Item.html"><code>tabDelivery Note Item</code></a>, <a href="tabPacked_Item.html"><code>tabPacked Item</code></a>, <a href="tabStock_Reconciliation_Item.html"><code>tabStock Reconciliation Item</code></a>, <a href="tabSerial_No.html"><code>tabSerial No</code></a>, <a href="tabSerial_and_Batch_Entry.html"><code>tabSerial and Batch Entry</code></a>, <a href="tabPick_List_Item.html"><code>tabPick List Item</code></a>, <a href="tabPacking_Slip_Item.html"><code>tabPacking Slip Item</code></a>, <a href="tabStock_Closing_Balance.html"><code>tabStock Closing Balance</code></a>, <a href="tabQuality_Inspection.html"><code>tabQuality Inspection</code></a>, <a href="tabJob_Card.html"><code>tabJob Card</code></a>, <a href="tabSubcontracting_Receipt_Item.html"><code>tabSubcontracting Receipt Item</code></a>, <a href="tabSubcontracting_Receipt_Supplied_Item.html"><code>tabSubcontracting Receipt Supplied Item</code></a>, <a href="tabAsset_Capitalization_Stock_Item.html"><code>tabAsset Capitalization Stock Item</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tabbatch">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabBatch.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

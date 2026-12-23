@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabPick List Item tablosu: Toplama listesinin stok ve konum satırları | ERPNext</title>
+<meta name="description" content="ERPNext tabPick List Item tablosu: Toplama listesinin stok ve konum satırları. 30 alanın Türkçe açıklaması ve tipi: name, parent, parenttype, parentfield, idx, qty.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPick_List_Item.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPick_List_Item.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabPick_List_Item.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabPick List Item", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabPick_List_Item.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
+<h1><code>tabPick List Item</code> tablosu</h1>
+<p>Toplama listesinin stok ve konum satırları. ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not">Satır tablosudur; üst belgeye <code>parent</code> alanıyla bağlanır.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>parent</code></td><td>Bağlı olduğu kaydın adı</td><td>varchar (140)</td></tr>
+<tr><td><code>parenttype</code></td><td>Bağlı olduğu belge türü</td><td>varchar (140)</td></tr>
+<tr><td><code>parentfield</code></td><td>Üst belgedeki satır alanının adı</td><td>varchar (140)</td></tr>
+<tr><td><code>idx</code></td><td>Satır sırası</td><td>int</td></tr>
+<tr><td><code>qty</code></td><td>Miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>picked_qty</code></td><td>Toplanan miktar (stok biriminde)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>warehouse</code></td><td>Depo</td><td>varchar (140)</td></tr>
+<tr><td><code>item_name</code></td><td>Stok adı</td><td>varchar (140)</td></tr>
+<tr><td><code>description</code></td><td>Açıklama</td><td>text</td></tr>
+<tr><td><code>serial_no</code></td><td>Seri numarası</td><td>text</td></tr>
+<tr><td><code>batch_no</code></td><td>Parti numarası</td><td>varchar (140)</td></tr>
+<tr><td><code>stock_uom</code></td><td>Stok birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>uom</code></td><td>Birim</td><td>varchar (140)</td></tr>
+<tr><td><code>conversion_factor</code></td><td>Birim çevrim katsayısı</td><td>decimal (21,9)</td></tr>
+<tr><td><code>stock_qty</code></td><td>Stok birimindeki miktar</td><td>decimal (21,9)</td></tr>
+<tr><td><code>item_code</code></td><td>Stok</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_order</code></td><td>Satış siparişi</td><td>varchar (140)</td></tr>
+<tr><td><code>sales_order_item</code></td><td>Satış siparişi satırı</td><td>varchar (140)</td></tr>
+<tr><td><code>material_request</code></td><td>Malzeme talebi</td><td>varchar (140)</td></tr>
+<tr><td><code>material_request_item</code></td><td>Malzeme talebi satırı</td><td>varchar (140)</td></tr>
+<tr><td><code>item_group</code></td><td>Stok grubu</td><td>varchar (140)</td></tr>
+<tr><td><code>product_bundle_item</code></td><td>Ürün paketi satırı</td><td>varchar (140)</td></tr>
+<tr><td><code>serial_and_batch_bundle</code></td><td>Seri ve parti paketi</td><td>varchar (140)</td></tr>
+<tr><td><code>stock_reserved_qty</code></td><td>Rezerve edilen stok miktarı (stok biriminde)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>use_serial_batch_fields</code></td><td>Seri ve parti alanlarını kullan</td><td>tinyint</td></tr>
+<tr><td><code>delivered_qty</code></td><td>Teslim edilen miktar (stok biriminde)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>transferred_qty</code></td><td>Aktarılan miktar (stok biriminde)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>actual_qty</code></td><td>Miktar (depo)</td><td>decimal (21,9)</td></tr>
+<tr><td><code>company_total_stock</code></td><td>Miktar (şirket)</td><td>decimal (21,9)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>parent</code></td><td><a href="tabPick_List.html"><code>tabPick List</code></a></td><td>name ile eşleşir, parenttype = &#x27;Pick List&#x27;</td></tr>
+<tr><td><code>warehouse</code></td><td><a href="tabWarehouse.html"><code>tabWarehouse</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>batch_no</code></td><td><a href="tabBatch.html"><code>tabBatch</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>stock_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item_code</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>sales_order</code></td><td><a href="tabSales_Order.html"><code>tabSales Order</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>material_request</code></td><td><a href="tabMaterial_Request.html"><code>tabMaterial Request</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>serial_and_batch_bundle</code></td><td><a href="tabSerial_and_Batch_Bundle.html"><code>tabSerial and Batch Bundle</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabPick_List.html"><code>tabPick List</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tabpick-list-item">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabPick_List_Item.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

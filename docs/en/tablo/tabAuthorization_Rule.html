@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabAuthorization Rule table: Approval authorities by amount or discount | ERPNext</title>
+<meta name="description" content="ERPNext table tabAuthorization Rule: Approval authorities by amount or discount. Descriptions and types of its 13 fields: name, transaction, based_on, customer_or_item, master_name, company.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAuthorization_Rule.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabAuthorization_Rule.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAuthorization_Rule.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Table Guide", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabAuthorization Rule", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabAuthorization_Rule.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m5">Selling</a></nav>
+<h1><code>tabAuthorization Rule</code> table</h1>
+<p>Approval authorities by amount or discount. Part of the Selling module in the ERPNext database.</p>
+<p class="not"><code>name</code> comes from a naming series, for example <code>HR-ARU-.#####</code></p>
+<p>Primary key: <code>name</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Record name (primary key)</td><td>varchar (140)</td></tr>
+<tr><td><code>transaction</code></td><td>Transaction (<code>Sales Order</code>, <code>Purchase Order</code>, <code>Quotation</code>, <code>Delivery Note</code>, <code>Sales Invoice</code>, <code>Purchase Invoice</code>, <code>Purchase Receipt</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>based_on</code></td><td>Based On (<code>Grand Total</code>, <code>Average Discount</code>, <code>Customerwise Discount</code>, <code>Itemwise Discount</code>, <code>Item Group wise Discount</code>, <code>Not Applicable</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>customer_or_item</code></td><td>Customer or Item (<code>Customer</code>, <code>Item</code>, <code>Item Group</code>)</td><td>varchar (140)</td></tr>
+<tr><td><code>master_name</code></td><td>Customer / Item / Item Group; document type is in <code>customer_or_item</code></td><td>varchar (140)</td></tr>
+<tr><td><code>company</code></td><td>Company</td><td>varchar (140)</td></tr>
+<tr><td><code>value</code></td><td>Authorized Value</td><td>decimal (21,9)</td></tr>
+<tr><td><code>system_role</code></td><td>Applicable To (Role)</td><td>varchar (140)</td></tr>
+<tr><td><code>to_emp</code></td><td>Applicable To (Employee)</td><td>varchar (140)</td></tr>
+<tr><td><code>system_user</code></td><td>Applicable To (User)</td><td>varchar (140)</td></tr>
+<tr><td><code>to_designation</code></td><td>Applicable To (Designation)</td><td>varchar (140)</td></tr>
+<tr><td><code>approving_role</code></td><td>Approving Role (above authorized value)</td><td>varchar (140)</td></tr>
+<tr><td><code>approving_user</code></td><td>Approving User (above authorized value)</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
+<tr><td><code>system_role</code></td><td><a href="tabRole.html"><code>tabRole</code></a></td><td>matches name</td></tr>
+<tr><td><code>to_emp</code></td><td><a href="tabEmployee.html"><code>tabEmployee</code></a></td><td>matches name</td></tr>
+<tr><td><code>system_user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+<tr><td><code>to_designation</code></td><td><a href="tabDesignation.html"><code>tabDesignation</code></a></td><td>matches name</td></tr>
+<tr><td><code>approving_role</code></td><td><a href="tabRole.html"><code>tabRole</code></a></td><td>matches name</td></tr>
+<tr><td><code>approving_user</code></td><td><a href="tabUser.html"><code>tabUser</code></a></td><td>matches name</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/06-satis.md#tabauthorization-rule">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/tabAuthorization_Rule.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

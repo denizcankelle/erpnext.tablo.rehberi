@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tabSubscription Plan tablosu: Abonelik planları | ERPNext</title>
+<meta name="description" content="ERPNext tabSubscription Plan tablosu: Abonelik planları. 12 alanın Türkçe açıklaması ve tipi: name, plan_name, currency, item, price_determination, cost.">
+<link rel="canonical" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubscription_Plan.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubscription_Plan.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/erpnext.tablo.rehberi/en/tablo/tabSubscription_Plan.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ERPNext Tablo Rehberi", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "tabSubscription Plan", "item": "https://denizcankelle.github.io/erpnext.tablo.rehberi/tablo/tabSubscription_Plan.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m1">Fatura ve Vergi</a></nav>
+<h1><code>tabSubscription Plan</code> tablosu</h1>
+<p>Abonelik planları. ERPNext veritabanında, Fatura ve Vergi modülünde yer alır.</p>
+<p class="not"><code>name</code> değeri <code>plan_name</code> alanından gelir.</p>
+<p>Birincil anahtar: <code>name</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>Kaydın adı (birincil anahtar)</td><td>varchar (140)</td></tr>
+<tr><td><code>plan_name</code></td><td>Plan adı</td><td>varchar (140)</td></tr>
+<tr><td><code>currency</code></td><td>Para birimi</td><td>varchar (140)</td></tr>
+<tr><td><code>item</code></td><td>Stok</td><td>varchar (140)</td></tr>
+<tr><td><code>price_determination</code></td><td>Abonelik fiyatının esası (<code>Fixed Rate</code> Sabit fiyat, <code>Based On Price List</code> Fiyat listesine göre, <code>Monthly Rate</code> Aylık fiyat)</td><td>varchar (140)</td></tr>
+<tr><td><code>cost</code></td><td>Maliyet</td><td>decimal (21,9)</td></tr>
+<tr><td><code>price_list</code></td><td>Fiyat listesi</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_interval</code></td><td>Faturalama aralığının birimi (<code>Day</code> Gün, <code>Week</code> Hafta, <code>Month</code> Ay, <code>Year</code> Yıl)</td><td>varchar (140)</td></tr>
+<tr><td><code>billing_interval_count</code></td><td>Faturalama aralığının sayısı</td><td>int</td></tr>
+<tr><td><code>payment_gateway</code></td><td>Ödeme sağlayıcısı</td><td>varchar (140)</td></tr>
+<tr><td><code>cost_center</code></td><td>Masraf merkezi</td><td>varchar (140)</td></tr>
+<tr><td><code>product_price_id</code></td><td>Ürün fiyatı kimliği</td><td>varchar (140)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>item</code></td><td><a href="tabItem.html"><code>tabItem</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>price_list</code></td><td><a href="tabPrice_List.html"><code>tabPrice List</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>payment_gateway</code></td><td><a href="tabPayment_Gateway_Account.html"><code>tabPayment Gateway Account</code></a></td><td>name ile eşleşir</td></tr>
+<tr><td><code>cost_center</code></td><td><a href="tabCost_Center.html"><code>tabCost Center</code></a></td><td>name ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="tabSubscription_Plan_Detail.html"><code>tabSubscription Plan Detail</code></a></p>
+<p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/02-fatura-vergi.md#tabsubscription-plan">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>ERPNext sürüm 16 kaynak kodundaki belge tanımlarına göre hazırlandı, sürüm 15 farkları işaretlendi. Tablolar sürüme ve yüklü uygulamalara göre değişir. ERPNext'in resmî dokümanı değildir. ERPNext, Frappe Technologies Pvt. Ltd. şirketinin markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/tabSubscription_Plan.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
