@@ -39,7 +39,7 @@ A reference for the database (MariaDB) of the open source ERPNext, organized by 
 - [Reports](reports/README.md): aging, party balances, trial balance, stock, open orders, monthly sales, slow-moving stock, work orders, taxes, cost centers, profitability, inventory turnover, purchasing performance, VAT check and more
 - How to: [ERPNext: customer and supplier balance query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/erpnext-cari-bakiye.html), [ERPNext: sales invoice and items query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/erpnext-satis-faturalari.html), [ERPNext: which table holds the stock quantity?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/erpnext-stok-miktari.html)
 - [Version differences: 15 and 16](guide/version-differences.md)
-- [Table relations](guide/relations.md)
+- [Table relations](guide/relations.md) ([view on the site](https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/erpnext.html))
 - [Common mistakes](guide/common-mistakes.md)
 - [Checking against your own system](../dogrulama/README.md) (Turkish)
 - [Version and changes](CHANGELOG.md)

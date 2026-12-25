@@ -4071,5 +4071,7 @@
 "Sürüm 15 içinde olmayan alanlar: `metadata`, `fingerprint`": "Fields not in version 15: `metadata`, `fingerprint`",
 "İzleme kimliği": "Trace ID",
 "Üst veri": "Metadata",
-"Hatanın parmak izi": "Fingerprint"
+"Hatanın parmak izi": "Fingerprint",
+"İlk e-postanın saati": "Time of the first email",
+"İkinci e-postanın saati": "Time of the second email"
 }

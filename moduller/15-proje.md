@@ -69,8 +69,8 @@ Projeler
 | `frequency` | varchar | 140 | İlerleme toplama sıklığı (`Hourly` Saatlik, `Twice Daily` Günde iki kez, `Daily` Günlük, `Weekly` Haftalık) |
 | `from_time` | time | 6 | Başlangıç saati |
 | `to_time` | time | 6 | Bitiş saati |
-| `first_email` | time | 6 | İlk e-posta |
-| `second_email` | time | 6 | İkinci e-posta |
+| `first_email` | time | 6 | İlk e-postanın saati |
+| `second_email` | time | 6 | İkinci e-postanın saati |
 | `daily_time_to_send` | time | 6 | Günlük gönderim saati |
 | `day_to_send` | varchar | 140 | Gönderim günü (`Monday` Pazartesi, `Tuesday` Salı, `Wednesday` Çarşamba, `Thursday` Perşembe, `Friday` Cuma, `Saturday` Cumartesi, `Sunday` Pazar) |
 | `weekly_time_to_send` | time | 6 | Haftalık gönderim saati |
