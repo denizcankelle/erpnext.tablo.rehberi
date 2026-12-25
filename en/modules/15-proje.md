@@ -69,8 +69,8 @@ Projects
 | `frequency` | varchar | 140 | Frequency to collect progress (`Hourly`, `Twice Daily`, `Daily`, `Weekly`) |
 | `from_time` | time | 6 | From Time |
 | `to_time` | time | 6 | To Time |
-| `first_email` | time | 6 | First email |
-| `second_email` | time | 6 | Second email |
+| `first_email` | time | 6 | Time of the first email |
+| `second_email` | time | 6 | Time of the second email |
 | `daily_time_to_send` | time | 6 | Daily time to send |
 | `day_to_send` | varchar | 140 | Day to Send (`Monday`, `Tuesday`, `Wednesday`, `Thursday`, `Friday`, `Saturday`, `Sunday`) |
 | `weekly_time_to_send` | time | 6 | Weekly time to send |
