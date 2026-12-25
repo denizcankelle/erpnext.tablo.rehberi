@@ -1,0 +1,14 @@
+[
+["erpnext-acik-satinalma-siparisleri", "ERPNext açık satınalma siparişleri SQL sorgusu", "ERPNext: open purchase orders SQL query", ["tabPurchase Order", "tabPurchase Order Item"]],
+["erpnext-acik-satis-siparisleri", "ERPNext teslim edilmemiş siparişler SQL sorgusu", "ERPNext: undelivered sales orders SQL query", ["tabSales Order", "tabSales Order Item"]],
+["erpnext-aylik-satis", "ERPNext aylık satış SQL sorgusu", "ERPNext: monthly sales SQL query", ["tabSales Invoice"]],
+["erpnext-cari-bakiye", "ERPNext müşteri ve tedarikçi bakiyesi sorgusu", "ERPNext: customer and supplier balance query", ["tabGL Entry"]],
+["erpnext-en-cok-satan-urunler", "ERPNext en çok satan ürünler SQL sorgusu", "ERPNext: best-selling items SQL query", ["tabSales Invoice", "tabSales Invoice Item"]],
+["erpnext-hareketsiz-stok", "ERPNext hareketsiz stok SQL sorgusu", "ERPNext: slow-moving stock SQL query", ["tabItem", "tabWarehouse", "tabBin", "tabStock Ledger Entry", "tabStock Entry"]],
+["erpnext-kasa-banka-bakiyesi", "ERPNext kasa ve banka bakiyesi SQL sorgusu", "ERPNext: cash and bank balance SQL query", ["tabGL Entry", "tabAccount"]],
+["erpnext-kritik-stok", "ERPNext kritik stok SQL sorgusu", "ERPNext: reorder level SQL query", ["tabWarehouse", "tabItem Reorder", "tabItem", "tabBin"]],
+["erpnext-mizan", "ERPNext mizan SQL sorgusu", "ERPNext: trial balance SQL query", ["tabGL Entry", "tabAccount", "tabCompany"]],
+["erpnext-satis-faturalari", "ERPNext satış faturası ve satırları sorgusu", "ERPNext: sales invoice and items query", ["tabSales Invoice", "tabSales Invoice Item"]],
+["erpnext-stok-miktari", "ERPNext stok miktarı hangi tabloda?", "ERPNext: which table holds the stock quantity?", ["tabBin", "tabItem"]],
+["erpnext-vadesi-gecen-alacaklar", "ERPNext vadesi geçen alacaklar SQL sorgusu", "ERPNext: overdue receivables SQL query", ["tabCustomer", "tabPayment Ledger Entry"]]
+]

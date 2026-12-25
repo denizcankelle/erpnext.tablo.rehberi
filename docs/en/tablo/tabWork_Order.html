@@ -17,6 +17,7 @@
 <nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m11">Manufacturing</a></nav>
 <h1><code>tabWork Order</code> table</h1>
 <p>Manufacturing work order. Part of the Manufacturing module in the ERPNext database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not"><code>name</code> comes from a naming series, for example <code>MFG-WO-.YYYY.-</code></p>
 <p class="not">Fields not in version 15: <code>track_semi_finished_goods</code>, <code>complete_work_order_based_on</code>, <code>reserve_stock</code>, <code>mps</code>, <code>additional_transferred_qty</code>, <code>subcontracting_inward_order</code>, <code>subcontracting_inward_order_item</code>, <code>max_producible_qty</code></p>
 <p>Primary key: <code>name</code></p>
@@ -102,6 +103,8 @@
 <tr><td><code>name</code></td><td><a href="tabWork_Order_Item.html"><code>tabWork Order Item</code></a></td><td>matches parent, parentfield = &#x27;required_items&#x27;</td></tr>
 <tr><td><code>name</code></td><td><a href="tabWork_Order_Operation.html"><code>tabWork Order Operation</code></a></td><td>matches parent, parentfield = &#x27;operations&#x27;</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20work%20orders">Open work orders</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="tabStock_Entry.html"><code>tabStock Entry</code></a>, <a href="tabMaterial_Request.html"><code>tabMaterial Request</code></a>, <a href="tabSerial_No.html"><code>tabSerial No</code></a>, <a href="tabPick_List.html"><code>tabPick List</code></a>, <a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a>, <a href="tabWork_Order_Item.html"><code>tabWork Order Item</code></a>, <a href="tabWork_Order_Operation.html"><code>tabWork Order Operation</code></a>, <a href="tabJob_Card.html"><code>tabJob Card</code></a></p>
 <p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/12-uretim.md#tabwork-order">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

@@ -17,6 +17,7 @@
 <nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m1">Invoicing and Taxes</a></nav>
 <h1><code>tabPurchase Invoice</code> table</h1>
 <p>Purchase invoice. Part of the Invoicing and Taxes module in the ERPNext database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not"><code>name</code> comes from a naming series, for example <code>ACC-PINV-.YYYY.-</code></p>
 <p class="not">Fields not in version 15: <code>sender</code>, <code>claimed_landed_cost_amount</code>, <code>tax_withholding_group</code>, <code>ignore_tax_withholding_threshold</code>, <code>override_tax_withholding_entries</code></p>
 <p>Primary key: <code>name</code></p>
@@ -200,6 +201,8 @@
 <tr><td><code>name</code></td><td><a href="tabItem_Wise_Tax_Detail.html"><code>tabItem Wise Tax Detail</code></a></td><td>matches parent, parentfield = &#x27;item_wise_tax_details&#x27;</td></tr>
 <tr><td><code>name</code></td><td><a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a></td><td>matches parent, parentfield = &#x27;tax_withholding_entries&#x27;</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Unpaid%20purchase%20invoices">Unpaid purchase invoices</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="tabSales_Invoice.html"><code>tabSales Invoice</code></a>, <a href="tabPurchase_Invoice_Item.html"><code>tabPurchase Invoice Item</code></a>, <a href="tabPurchase_Invoice_Advance.html"><code>tabPurchase Invoice Advance</code></a>, <a href="tabPurchase_Taxes_and_Charges.html"><code>tabPurchase Taxes and Charges</code></a>, <a href="tabItem_Wise_Tax_Detail.html"><code>tabItem Wise Tax Detail</code></a>, <a href="tabTax_Withholding_Entry.html"><code>tabTax Withholding Entry</code></a>, <a href="tabPayment_Schedule.html"><code>tabPayment Schedule</code></a>, <a href="tabPOS_Invoice.html"><code>tabPOS Invoice</code></a>, <a href="tabPricing_Rule_Detail.html"><code>tabPricing Rule Detail</code></a>, <a href="tabPurchase_Receipt_Item_Supplied.html"><code>tabPurchase Receipt Item Supplied</code></a>, <a href="tabPurchase_Receipt_Item.html"><code>tabPurchase Receipt Item</code></a>, <a href="tabLanded_Cost_Vendor_Invoice.html"><code>tabLanded Cost Vendor Invoice</code></a>, <a href="tabAsset.html"><code>tabAsset</code></a>, <a href="tabAsset_Repair_Purchase_Invoice.html"><code>tabAsset Repair Purchase Invoice</code></a></p>
 <p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/02-fatura-vergi.md#tabpurchase-invoice">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
