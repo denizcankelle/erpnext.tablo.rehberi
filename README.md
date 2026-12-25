@@ -46,6 +46,8 @@ Açık kaynaklı ERPNext programının veritabanı (MariaDB) için modüllere ay
 
 Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
+
 ## Okuma notları
 
 - **Tablo adı:** belge türünün adının başına `tab` eklenir ve ters tırnak içinde yazılır: `` `tabSales Invoice` ``.
