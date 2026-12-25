@@ -46,6 +46,8 @@ A reference for the database (MariaDB) of the open source ERPNext, organized by 
 
 Search across all programs and table equivalents: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
+
 ## Reading notes
 
 - **Table name:** the document type with the prefix `tab`, written in backticks: `` `tabSales Invoice` ``.
