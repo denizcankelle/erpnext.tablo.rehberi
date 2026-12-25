@@ -17,6 +17,7 @@
 <nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m14">Projects and Timesheets</a></nav>
 <h1><code>tabTimesheet</code> table</h1>
 <p>Time Sheet. Part of the Projects and Timesheets module in the ERPNext database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not"><code>name</code> comes from a naming series, for example <code>TS-.YYYY.-</code></p>
 <p>Primary key: <code>name</code></p>
 <h2>Fields</h2>
@@ -64,6 +65,8 @@
 <tr><td><code>currency</code></td><td><a href="tabCurrency.html"><code>tabCurrency</code></a></td><td>matches name</td></tr>
 <tr><td><code>name</code></td><td><a href="tabTimesheet_Detail.html"><code>tabTimesheet Detail</code></a></td><td>matches parent, parentfield = &#x27;time_logs&#x27;</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Project%20hours">Project hours</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="tabSales_Invoice_Timesheet.html"><code>tabSales Invoice Timesheet</code></a>, <a href="tabTimesheet_Detail.html"><code>tabTimesheet Detail</code></a></p>
 <p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/15-proje.md#tabtimesheet">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

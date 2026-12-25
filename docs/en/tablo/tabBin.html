@@ -17,6 +17,7 @@
 <nav><a href="../">ERPNext Table Guide</a> / <a href="../tablolar.html#m9">Stock Transactions and Warehouse</a></nav>
 <h1><code>tabBin</code> table</h1>
 <p>Current quantities by item and warehouse. Part of the Stock Transactions and Warehouse module in the ERPNext database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 6</a></p>
 <p class="not"><code>name</code> is random and has no meaning.</p>
 <p class="not">Fields not in version 15: <code>company</code></p>
 <p>Primary key: <code>name</code></p>
@@ -47,6 +48,8 @@
 <tr><td><code>stock_uom</code></td><td><a href="tabUOM.html"><code>tabUOM</code></a></td><td>matches name</td></tr>
 <tr><td><code>company</code></td><td><a href="tabCompany.html"><code>tabCompany</code></a></td><td>matches name</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Stock%20on%20hand">Stock on hand</a></li><li><a href="../?g=sorgular&amp;q=Slow%20moving%20stock">Slow-moving stock</a></li><li><a href="../?g=sorgular&amp;q=Items%20to%20reorder">Items to reorder</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/erpnext-hareketsiz-stok.html">ERPNext: slow-moving stock SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/erpnext-kritik-stok.html">ERPNext: reorder level SQL query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/erpnext-stok-miktari.html">ERPNext: which table holds the stock quantity?</a></li></ul>
 <p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/en/modules/10-stok-hareket.md#tabbin">Open on GitHub</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Based on the DocType definitions in the ERPNext version 16 source code, with differences from version 15 marked. Tables vary by version and installed apps. This is not official ERPNext documentation. ERPNext is a trademark of Frappe Technologies Pvt. Ltd.</p>

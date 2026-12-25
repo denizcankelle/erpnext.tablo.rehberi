@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.1.2 (2026-12-25)
+
+- Table pages now list the ready queries and how-to questions that use the table
+- The home page links to the most used codes
+
 ## 1.1.1 (2026-12-25)
 
 - 2 field descriptions that contradicted their type were corrected

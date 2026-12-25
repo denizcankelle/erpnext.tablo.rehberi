@@ -17,6 +17,7 @@
 <nav><a href="../">ERPNext Tablo Rehberi</a> / <a href="../tablolar.html#m9">Stok Hareketleri ve Depo</a></nav>
 <h1><code>tabStock Entry</code> tablosu</h1>
 <p>Stok fişi (giriş, çıkış, aktarım, üretim). ERPNext veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not"><code>name</code> numara serisinden gelir, örnek seri: <code>MAT-STE-.YYYY.-</code></p>
 <p class="not">Sürüm 15 içinde olmayan alanlar: <code>is_additional_transfer_entry</code>, <code>subcontracting_inward_order</code></p>
 <p>Birincil anahtar: <code>name</code></p>
@@ -111,6 +112,8 @@
 <tr><td><code>name</code></td><td><a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a></td><td>parent ile eşleşir, parentfield = &#x27;items&#x27;</td></tr>
 <tr><td><code>name</code></td><td><a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a></td><td>parent ile eşleşir, parentfield = &#x27;additional_costs&#x27;</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Hareketsiz%20stok">Hareketsiz stok</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/erpnext-hareketsiz-stok.html">ERPNext hareketsiz stok SQL sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="tabJournal_Entry.html"><code>tabJournal Entry</code></a>, <a href="tabStock_Entry_Detail.html"><code>tabStock Entry Detail</code></a>, <a href="tabLanded_Cost_Taxes_and_Charges.html"><code>tabLanded Cost Taxes and Charges</code></a></p>
 <p><a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/blob/main/moduller/10-stok-hareket.md#tabstock-entry">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/erpnext.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
